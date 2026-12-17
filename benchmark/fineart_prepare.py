@@ -3,7 +3,7 @@
     python -m benchmark.fineart_prepare --root ../data/fineart100
 
 FineART-100 is 100 episodes of lerobot/FineART (CC-BY-4.0) over 25 tasks (1 to 10 episodes per task),
-listed in fineart100_episodes.json. Only the files these episodes use are downloaded: the episode table, one
+listed in specs/fineart100_episodes.json. Only the files these episodes use are downloaded: the episode table, one
 top-camera video per episode, and the subtask annotations read from the data files by byte range.
 
 Writes the same layout as wgo_prepare, so label, judge and score work unchanged:
@@ -27,7 +27,7 @@ from typing import Any
 
 from .common import write_jsonl
 
-EPISODES_FILE = Path(__file__).with_name("fineart100_episodes.json")
+EPISODES_FILE = Path(__file__).parent / "specs" / "fineart100_episodes.json"
 SUBSET = "fineart"
 
 

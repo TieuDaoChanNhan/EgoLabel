@@ -1,13 +1,31 @@
-# WGO-Bench subtask labeling: evaluation harness
+# EgoLabel-Bench: subtask labeling evaluation harness
 
-This folder evaluates video captioners that label manipulation subtasks. It runs the subtask labeling task of [WGO-Bench](https://huggingface.co/datasets/macrodata/WGO-Bench) with gold segment boundaries, scores the labels with an open-weight judge model, and compares labelers with paired statistics. Every model runs behind an OpenAI-compatible endpoint (vLLM), so any vision-language model can be evaluated without changing the code.
+This folder evaluates video captioners that label manipulation subtasks. Given the human cut of each subtask, a labeler names the step from 5 frames; an open-weight judge model scores the label against the human one, and labelers are compared with paired statistics. Every model runs behind an OpenAI-compatible endpoint (vLLM), so any vision-language model can be evaluated without changing the code.
+
+**EgoLabel-Bench** scores each labeler in four cells: two test sets, [WGO-Bench](https://huggingface.co/datasets/macrodata/WGO-Bench) (743 segments) and FineART-100 (1,396 segments from [`lerobot/FineART`](https://huggingface.co/datasets/lerobot/FineART)), each with and without the episode task given to the labeler. The **EgoLabel-Bench score** is the mean of the four cells. The design is in [`PROTOCOL.md`](PROTOCOL.md); the sections below describe the task, judge and tools.
+
+## Results
+
+Label accuracy in %, 95% interval in brackets (WGO-Bench: subset average, episode bootstrap; FineART-100: all segments, task bootstrap). The EgoLabel-Bench score is the unweighted mean of the four cells, with a joint bootstrap interval. Full results, paired comparisons and run details: [`results/egolabel-bench/RESULTS.md`](results/egolabel-bench/RESULTS.md).
+
+| Labeler | EgoLabel-Bench score | WGO-Bench, task | WGO-Bench, no task | FineART-100, task | FineART-100, no task |
+|---|---|---|---|---|---|
+| Qwen3.6-27B (teacher) | **34.7** [29.2, 40.5] | 48.7 [42.2, 55.8] | **37.0** [30.7, 43.6] | **31.0** [20.7, 43.3] | 22.1 [14.6, 29.5] |
+| Ours: distill-v2 selected model (4B; not the final model) | 32.9 [28.0, 38.2] | **50.1** [44.4, 56.1] | 28.9 [23.2, 35.2] | 30.5 [20.3, 42.3] | **22.2** [15.4, 28.8] |
+| Qwen3-VL-8B-Instruct | 25.1 [20.7, 30.3] | 39.7 [33.8, 46.2] | 26.1 [20.9, 31.9] | 18.6 [10.6, 28.4] | 16.2 [9.3, 23.7] |
+| Qwen3-VL-4B-Instruct (our base) | 19.1 [16.1, 22.3] | 36.7 [30.8, 43.4] | 26.3 [21.4, 31.3] | 9.4 [4.1, 15.4] | 3.9 [2.1, 6.0] |
+| FLORA captioner, 5 frames | 18.5 [15.6, 21.9] | 38.4 [32.6, 45.2] | 26.4 [21.7, 32.1] | 5.1 [2.0, 8.8] | 4.2 [1.9, 7.3] |
+
+Our labeler is 1.8 points below its 27B teacher on the score (paired interval −4.9 to +1.0, not a clear difference) and clearly above the other three labelers.
+
+The judge agrees with a person on both test sets: Cohen's kappa 0.67 on WGO-Bench and 0.80 on FineART-100, 120 blind pairs, one rater ([`results/egolabel-bench/RESULTS.md`](results/egolabel-bench/RESULTS.md#judge-check)).
 
 ## Contents
 
-1. [Task](#task)
-2. [Protocol](#protocol)
-3. [Judge](#judge)
-4. [Results](#results)
+1. [Results](#results)
+2. [Task](#task)
+3. [Protocol](#protocol)
+4. [Judge](#judge)
 5. [Running the benchmark](#running-the-benchmark)
 6. [Evaluating another model](#evaluating-another-model)
 7. [Choosing a model on the validation set](#choosing-a-model-on-the-validation-set)
@@ -34,30 +52,33 @@ Segment boundaries are given, so the task measures labeling quality alone, indep
 
 | Item | Setting |
 |---|---|
-| Dataset | [`macrodata/WGO-Bench`](https://huggingface.co/datasets/macrodata/WGO-Bench), revision `1c86a62e5302` (pinned; earlier revisions carry older HomER annotations) |
-| Evaluation set | the full labeling set: 100 episodes, 743 segments in three subsets (below) |
+| Test sets | WGO-Bench ([`macrodata/WGO-Bench`](https://huggingface.co/datasets/macrodata/WGO-Bench), revision `1c86a62e5302`, pinned; earlier revisions carry older HomER annotations): 100 episodes, 743 segments. FineART-100 (100 episodes of [`lerobot/FineART`](https://huggingface.co/datasets/lerobot/FineART), listed with the revision in [`specs/fineart100_episodes.json`](specs/fineart100_episodes.json)): 1,396 segments |
+| Task modes | task given (the episode task in the labeler's prompt) and no task (`not given` in its place); the judge sees the real task in both |
 | Frames | 5 per segment, sampled evenly from the first to the last frame of the segment, longest side 640 px, JPEG quality 85 |
 | Labeler prompt | `egoant_raw` (see [`label.py`](label.py)); asks for one imperative phrase with the main object and the destination when visible, returned as JSON |
 | Decoding | temperature 0, at most 256 new tokens, thinking disabled for models that support it |
-| Judge | text only: gold label, predicted label and episode instruction; never the video |
+| Judge | text only: gold label, predicted label and episode task; never the video |
 | Failed outputs | an empty reply or no decodable frames counts as no match; replies that are not valid JSON are kept (first line) and counted separately |
-| Use of the data | evaluation only; no training, prompt tuning or model selection on WGO-Bench; models are chosen on a [separate validation set](#choosing-a-model-on-the-validation-set) |
+| Use of the data | evaluation only; no training, prompt tuning or model selection on either test set; models are chosen on a [separate validation set](#choosing-a-model-on-the-validation-set) |
 
-**Subsets.**
+**Test sets.**
 
-| Subset | Source | Video | Episodes | Segments |
+| Test set | Source | Video | Episodes | Segments |
 |---|---|---|---|---|
-| `homer` | HomER | egocentric human video, household tasks | 25 | 470 |
-| `robointer_droid` | RoboInter-Data (DROID) | single-arm robot, tabletop tasks | 50 | 150 |
-| `galaxea` | RoboCOIN (Galaxea robot) | robot, tabletop arrangement tasks | 25 | 123 |
+| WGO-Bench `homer` | HomER | egocentric human video, household tasks | 25 | 470 |
+| WGO-Bench `robointer_droid` | RoboInter-Data (DROID) | single-arm robot, tabletop tasks | 50 | 150 |
+| WGO-Bench `galaxea` | RoboCOIN (Galaxea robot) | robot, tabletop arrangement tasks | 25 | 123 |
+| FineART-100 | FineART (ALOHA, top camera) | bimanual teleoperation, 25 tasks | 100 | 1,396 |
+
+FineART annotates only the start of each subtask, so each segment ends where the next begins; the 100 segments labeled "Return to Home Position" are excluded (no object or place to name). Details in [`PROTOCOL.md`](PROTOCOL.md).
 
 **Metrics.**
 
-- **Pooled accuracy:** matched segments / gold segments. This is how the Macrodata write-up reports labeling accuracy.
-- **Subset average:** the mean of the three per-subset accuracies, so each source counts equally. This is how the Flora paper reports it, and it is the **main metric** of this harness: pooled accuracy is dominated by HomER (470 of 743 segments).
-- **Per subset:** accuracy on each subset is always reported next to the two full-set numbers.
-- **95% intervals** come from an episode-level bootstrap (2,000 draws, resampling episodes within each subset). Segments of one episode are correlated, so resampling segments would understate the uncertainty.
-- **Comparisons** between two labelers use a paired bootstrap: each draw scores both labelers on the same resampled episodes. A difference is called clear only when its 95% interval excludes zero.
+- **WGO-Bench:** the mean of the three per-subset accuracies (subset average), so each source counts equally; pooled accuracy would be dominated by HomER (470 of 743 segments). 95% intervals from an episode bootstrap (2,000 draws, resampling episodes within each subset).
+- **FineART-100:** matched segments / segments. 95% intervals from a task bootstrap: the episodes of one task are near copies, so the 25 tasks are resampled, each with all its episodes.
+- **EgoLabel-Bench score:** the unweighted mean of the four cells, so each test set and each task mode counts equally (weighting by segments would let FineART-100, with 1,396 segments, outweigh WGO-Bench). It is given only for a labeler with all four cells. Its 95% interval comes from a joint bootstrap: each draw resamples WGO-Bench episodes and FineART-100 tasks once and scores all four cells on it.
+- Pooled and per-subset accuracies are in each `score.json` as diagnostics.
+- **Comparisons** between two labelers use a paired bootstrap: each draw scores both labelers on the same resampled episodes (or tasks). A difference is called clear only when its 95% interval excludes zero. The same holds for the EgoLabel-Bench score, whose paired interval uses the shared draws of all four cells.
 
 ## Judge
 
@@ -74,39 +95,7 @@ The reference protocol uses `gemini-3.5-flash` as judge. This harness uses an op
 | Open judge: match | 52 | 0 |
 | Open judge: no match | 8 | 19 |
 
-Agreement is 89.9% and Cohen's kappa 0.76. Every disagreement goes the same way: the open judge rejects 8 of the 60 labels Gemini accepts and never accepts a label Gemini rejects. Scores from this harness are therefore stricter than Gemini-judged scores and should not be compared with them directly. Qwen3.6-27B, which EgoANT reports at 55.7% on HomER with Gemini, scores 47.7% here with the same prompt and frames, a shift consistent with the agreement table. With 79 pairs, the agreement estimate itself is uncertain by several points.
-
-## Results
-
-Zero-shot, open judge, revision `1c86a62e5302`, all 743 segments labeled with 0 failed replies. Accuracy in %, 95% episode-bootstrap intervals in brackets. The 27B models come first, then the Qwen3-VL family by size.
-
-| Labeler | Full set, subset avg. (main) | Full set, pooled | Throughput (segments/s, higher is faster) |
-|---|---|---|---|
-| [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) | **48.7** [42.2, 55.8] | **48.0** [42.0, 53.9] | 5.1 |
-| [Qwen3.8-27B (AWQ INT4)](https://huggingface.co/cyankiwi/Qwen3.8-27B-AWQ-INT4) | 45.6 [39.0, 52.7] | 43.6 [36.9, 49.9] | 5.4 |
-| [FLORA captioner (27B)](https://huggingface.co/nvidia/flora-captioner) | 38.4 [32.6, 45.2] | 38.8 [33.8, 44.4] | 0.3 (not comparable, see below) |
-| [Qwen3-VL-8B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct) | 39.7 [33.8, 46.2] | 38.2 [32.7, 43.5] | 9.3 |
-| [Qwen3-VL-4B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct) | 36.7 [30.8, 43.4] | 37.8 [31.8, 44.1] | 16.5 |
-| [Qwen3-VL-2B-Instruct](https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct) | 33.9 [28.5, 40.0] | 34.3 [29.8, 39.4] | 16.9 |
-
-**Per subset** (accuracy in %, 95% episode-bootstrap interval of that subset alone):
-
-| Labeler | `homer` (470 segments) | `robointer_droid` (150) | `galaxea` (123) |
-|---|---|---|---|
-| Qwen3.6-27B | **47.7** [40.0, 56.0] | **44.7** [34.6, 55.0] | **53.7** [40.0, 70.4] |
-| Qwen3.8-27B (AWQ INT4) | 41.5 [32.5, 50.2] | 43.3 [34.2, 52.7] | 52.0 [36.0, 68.4] |
-| FLORA captioner (27B) | 39.8 [33.0, 48.1] | 30.0 [22.7, 36.8] | 45.5 [31.3, 62.8] |
-| Qwen3-VL-8B-Instruct | 36.4 [28.9, 43.8] | 42.0 [32.7, 51.8] | 40.7 [28.5, 55.7] |
-| Qwen3-VL-4B-Instruct | 39.1 [30.4, 48.2] | 36.7 [27.1, 46.5] | 34.1 [22.9, 50.5] |
-| Qwen3-VL-2B-Instruct | 34.9 [29.2, 41.2] | 33.3 [25.0, 43.3] | 33.3 [22.8, 48.9] |
-
-Per-subset intervals are computed from the committed verdicts by [`results/per_subset_ci.py`](results/per_subset_ci.py) ([`per_subset_ci.json`](results/per_subset_ci.json)). `robointer_droid` and `galaxea` are small (50 and 25 episodes), so their intervals are wide: on `galaxea` alone a single labeler is uncertain by about ±15 points, and no difference between two labelers there should be read as real without a paired test.
-
-**Serving.** The Qwen models are served with vLLM 0.34 on one NVIDIA GH200 and return valid JSON on every segment. FLORA cannot be loaded correctly by vLLM, so it runs through [`serve_hf.py`](serve_hf.py), a plain `transformers` server that handles one request at a time; its throughput (about 3.5 s per segment) reflects that server, not the model, and is not comparable with the vLLM rows. Its accuracy is comparable: it gets the same input as every other labeler (5 frames and the `egoant_raw` prompt), not its native input format, and its plain-text replies are read from the first line.
-
-Paired comparisons between labelers, per-segment predictions, verdicts and run details are in [`results/zeroshot-v1/`](results/zeroshot-v1/run.md), [`results/zeroshot-small/`](results/zeroshot-small/run.md) and [`results/zeroshot-flora/`](results/zeroshot-flora/run.md).
-
-For context, published numbers on HomER with the Gemini judge: Flora captioner 64.0 and GPT-6 Astra 64.0 (Flora paper, arXiv 2610.31779), Qwen3.6-27B 55.7 and Qwen3.5-397B 50.2 (EgoANT report). These use a different judge (and, for Flora, its native input), so they are not directly comparable with the table above.
+Agreement is 89.9% and Cohen's kappa 0.76. Every disagreement goes the same way: the open judge rejects 8 of the 60 labels Gemini accepts and never accepts a label Gemini rejects. Scores from this harness are therefore stricter than Gemini-judged scores and should not be compared with them directly. With 79 pairs, the agreement estimate itself is uncertain by several points. Against a person, on both test sets (120 blind pairs, one rater), the judge agrees on 86.7% of pairs, kappa 0.73, and leans the other way: it accepts a few labels the person rejects ([`results/egolabel-bench/RESULTS.md`](results/egolabel-bench/RESULTS.md#judge-check)).
 
 ## Running the benchmark
 
@@ -172,7 +161,23 @@ git clone https://github.com/ShuaiZhou302/EgoANT.git egoant && git -C egoant che
 .venv/bin/python -m benchmark.judge_agreement report --pairs runs/agree/pairs.jsonl --judged runs/agree/judged.jsonl
 ```
 
-[`vm/`](vm/) holds the same steps as shell scripts for a single-GPU Ubuntu VM (`setup.sh`, `serve.sh`, `run_zeroshot.sh`). On a Slurm cluster, download weights, data and packages on a node with internet access and set `HF_HUB_OFFLINE=1` in the job; the servers listen on `127.0.0.1`, so compute nodes need no outside network.
+**6. FineART-100, no-task mode and the four-cell table**
+
+```bash
+.venv/bin/python -m benchmark.fineart_prepare --root data/fineart100   # 100 episodes, 1,396 segments
+.venv/bin/python -m benchmark.label --root data/fineart100 --out runs/fineart100/notask/<name>/preds.jsonl \
+    --task-mode none --base-url http://127.0.0.1:8000/v1 --model <model>
+# judge as in step 3, then score and compare with tasks as the bootstrap unit:
+.venv/bin/python -m benchmark.score --root data/fineart100 --cluster task \
+    --judged runs/fineart100/notask/<name>/judged.jsonl --preds runs/fineart100/notask/<name>/preds.jsonl \
+    --out runs/fineart100/notask/<name>/score.json
+.venv/bin/python -m benchmark.report --runs runs \
+    --wgo-root data/wgo --fineart-root data/fineart100 --ref <name>   # score with interval, paired differences
+```
+
+`--task-mode none` replaces the episode task in the labeler's prompt with `not given`; the judge still sees the real task. On a VM, `LABELER=<model> NAME=<name> TESTSET=wgo|fineart100 MODE=task|notask bash benchmark/vm/run_eval.sh` runs label, judge and score for one cell and resumes where it stopped.
+
+[`vm/`](vm/) holds the same steps as shell scripts for a single-GPU Ubuntu VM (`setup.sh`, `serve.sh`, `run_eval.sh`, and `run_zeroshot.sh` for the validation set). On a Slurm cluster, download weights, data and packages on a node with internet access and set `HF_HUB_OFFLINE=1` in the job; the servers listen on `127.0.0.1`, so compute nodes need no outside network.
 
 ## Evaluating another model
 
@@ -184,7 +189,9 @@ To score your own model (for example a fine-tuned checkpoint), you do not need t
 
 Keep the prompt (`egoant_raw`), the frame settings, the judge and the dataset revision unchanged: they define the benchmark, and changing any of them makes the numbers incomparable with the table above. A different prompt can be added to `PROMPTS` in [`label.py`](label.py) under a new name; report results with it as a separate setting.
 
-If vLLM cannot load the model correctly (wrong weight dtypes, or a checkpoint format it rejects), [`serve_hf.py`](serve_hf.py) serves it with `transformers` instead and exposes the two endpoints [`label.py`](label.py) needs. It handles one request at a time, so run [`label.py`](label.py) against it with `--workers 1`. It was written for `nvidia/flora-captioner`; [`results/zeroshot-flora/run.md`](results/zeroshot-flora/run.md) explains why vLLM did not work there.
+If vLLM cannot load the model correctly (wrong weight dtypes, or a checkpoint format it rejects), [`serve_hf.py`](serve_hf.py) serves it with `transformers` instead and exposes the two endpoints [`label.py`](label.py) needs. It handles one request at a time, so run [`label.py`](label.py) against it with `--workers 1`; `--device-map auto` spreads a model that does not fit one GPU over all visible GPUs. It was written for `nvidia/flora-captioner`; [`results/zeroshot-flora/run.md`](results/zeroshot-flora/run.md) explains why vLLM did not work there.
+
+[`flora_native.py`](flora_native.py) runs FLORA with its own input instead (NVIDIA's pipeline: up to 64 frames with context before and after the segment, its own prompt). It writes the same `preds.jsonl` format, so `judge`, `score` and `compare` apply unchanged, but its numbers are a reference with a different input, not a row of the protocol.
 
 ## Choosing a model on the validation set
 
@@ -225,30 +232,119 @@ Two limits: the gold labels here follow the annotation style of each source, whi
 
 ## Code layout
 
-| File | Role |
+```
+benchmark/
+├── README.md                     this page
+├── PROTOCOL.md                   the EgoLabel-Bench design (cells, test sets, statistics, labelers)
+├── THIRD_PARTY.md                code, data and models from others, with versions and licenses
+├── requirements.txt              packages of the harness environment (vLLM has its own)
+├── __init__.py
+│
+├── wgo_prepare.py                ┐ 1. prepare a test set
+├── fineart_prepare.py            ┘
+├── label.py                        2. label every segment
+├── judge.py                        3. judge every label
+├── score.py                        4. score one run
+├── compare.py                      5. compare two runs
+├── report.py                       6. the EgoLabel-Bench score and table
+│
+├── common.py                     shared helpers
+├── serve_hf.py                   transformers server for models vLLM cannot load
+├── flora_native.py               FLORA with its own input (reference only)
+├── judge_agreement.py            judge vs Gemini verdicts
+├── judge_check.py                judge vs a person
+├── wgo_robointer_episodes.py     WGO-Bench episodes to keep out of training data
+│
+├── specs/
+│   ├── fineart100_episodes.json
+│   └── wgo_robointer_episodes.json
+├── tests/
+│   ├── test_harness.py
+│   ├── test_serve_hf.py
+│   ├── test_flora_native.py
+│   └── test_wgo_robointer_episodes.py
+├── vm/
+│   ├── setup.sh
+│   ├── serve.sh
+│   ├── run_eval.sh
+│   └── run_zeroshot.sh
+└── results/
+    ├── README.md
+    ├── egolabel-bench/            ← the benchmark results
+    │   ├── RESULTS.md
+    │   ├── score.json             EgoLabel-Bench score per labeler, paired differences
+    │   ├── wgo/{task,notask}/<labeler>/{preds.jsonl, judged.jsonl, score.json}
+    │   ├── fineart100/{task,notask}/<labeler>/{preds.jsonl, judged.jsonl, score.json}
+    │   ├── compare/
+    │   ├── fineart_clip_check/
+    │   ├── judge_check/
+    │   ├── gce/
+    │   └── slurm/
+    ├── zeroshot-v1/               earlier runs, WGO-Bench with the task given only
+    ├── zeroshot-small/            (kept as run records)
+    ├── zeroshot-flora/
+    ├── per_subset_ci.py
+    └── per_subset_ci.json
+```
+
+**Pipeline**, in the order a run uses it. Every step reads and writes plain files, resumes where it stopped, and runs on a CPU except the model calls.
+
+| File | Input → output | What it does |
+|---|---|---|
+| [`wgo_prepare.py`](wgo_prepare.py) | WGO-Bench on Hugging Face → `<root>/videos/`, `segments.jsonl`, `manifest.json` | downloads the pinned revision; one mp4 per episode; one row per gold segment (`segment_id`, `episode_id`, `subset`, `video`, `start_sec`, `end_sec`, `task`, `label`) |
+| [`fineart_prepare.py`](fineart_prepare.py) | `lerobot/FineART` + [`specs/fineart100_episodes.json`](specs/fineart100_episodes.json) → the same layout | downloads only the files of the 100 episodes; cuts one top-camera (`cam_high`) clip per episode from the shared LeRobot videos; makes contiguous segments from the subtask start times; drops the excluded labels |
+| [`label.py`](label.py) | `segments.jsonl` + a labeler endpoint → `preds.jsonl` | samples 5 frames per segment, removes the gold label, sends frames + `egoant_raw` prompt (+ the task, or `not given` with `--task-mode none`), parses `{"label": ...}`; retries failures; parallel requests (`--workers`) |
+| [`judge.py`](judge.py) | `preds.jsonl` + `segments.jsonl` + the judge endpoint → `judged.jsonl` | asks the judge whether the predicted label matches the gold one under the Macrodata rubric (text only); caches verdicts by judge, prompt and label pair |
+| [`score.py`](score.py) | `judged.jsonl` (+ `preds.jsonl`) → `score.json` | accuracy (pooled, subset average, per subset) with bootstrap intervals; `--cluster episode` for WGO-Bench, `--cluster task` for FineART-100; counts unjudged, failed and non-JSON replies |
+| [`compare.py`](compare.py) | two `judged.jsonl` → `compare.json` | paired bootstrap of the difference between two labelers on the same resampled episodes or tasks; segments only one of them gets right |
+| [`report.py`](report.py) | `results/egolabel-bench/*/*/*/score.json` (+ `judged.jsonl` and both `segments.jsonl` for intervals) → Markdown table, `score.json` | one row per labeler: the EgoLabel-Bench score (mean of the four cells, joint bootstrap interval, paired differences against `--ref`) and the four cells |
+
+**Support code**
+
+| File | What it does |
 |---|---|
-| [`wgo_prepare.py`](wgo_prepare.py) | download the pinned dataset; write one mp4 per episode and one JSONL row per gold segment |
-| [`wgo_robointer_episodes.py`](wgo_robointer_episodes.py) | identify the RoboInter-Data (DROID) episodes behind `robointer_droid`, for exclusion from training data |
-| [`label.py`](label.py) | sample frames, call the labeler, parse `{"label": ...}`; the gold label is removed before the model call |
-| [`judge.py`](judge.py) | judge predicted against gold labels with the rubric; cached verdicts |
-| [`score.py`](score.py) | pooled and subset-average accuracy with episode-bootstrap intervals |
-| [`compare.py`](compare.py) | paired bootstrap comparison of two labelers |
-| [`judge_agreement.py`](judge_agreement.py) | agreement of the judge with the released Gemini verdicts |
-| [`serve_hf.py`](serve_hf.py) | OpenAI-compatible server over `transformers`, for a model vLLM cannot load correctly |
-| [`common.py`](common.py) | JSONL helpers, the chat call, reply parsing |
-| [`tests/`](tests/) | unit tests (no GPU, network or video needed) |
-| [`vm/`](vm/) | scripts for a single-GPU VM |
-| [`results/`](results/) | committed predictions, verdicts and scores of reported runs |
+| [`common.py`](common.py) | JSONL read/append/write, the OpenAI-compatible chat call with retries, reply parsing (JSON label or first line) |
+| [`serve_hf.py`](serve_hf.py) | a small OpenAI-compatible server over `transformers`, one request at a time, for a model vLLM cannot load correctly (written for `nvidia/flora-captioner`: keeps its Gated DeltaNet parameters in FP32, stops at the end of the first line, `--device-map auto` for several GPUs) |
+| [`flora_native.py`](flora_native.py) | runs FLORA through NVIDIA's own pipeline (up to 64 frames with context, its own prompt) on the gold segments, and writes the same `preds.jsonl` format; a reference with a different input, not part of the protocol |
+| [`judge_agreement.py`](judge_agreement.py) | extracts the HomER label pairs with Gemini verdicts released by EgoANT, and reports the open judge's agreement and kappa with them |
+| [`judge_check.py`](judge_check.py) | draws the blinded judge-versus-person sheet (60 pairs per test set, half accepted and half rejected by the judge), and computes kappa per test set from a filled-in sheet |
+| [`wgo_robointer_episodes.py`](wgo_robointer_episodes.py) | finds the RoboInter-Data (DROID) episodes behind the WGO-Bench `robointer_droid` subset, so training data can exclude them |
+
+**Folders**
+
+| Folder / file | Content |
+|---|---|
+| [`specs/fineart100_episodes.json`](specs/fineart100_episodes.json) | FineART-100 definition: dataset, revision, camera, the 100 episode indices, the excluded labels and why |
+| [`specs/wgo_robointer_episodes.json`](specs/wgo_robointer_episodes.json) | the 26 RoboInter-Data episodes behind `robointer_droid` |
+| [`tests/test_harness.py`](tests/test_harness.py) | reply parsing, frame sampling and decoding, removal of the gold label, task modes, resume, FineART segments and episode list, judge prompt and cache, scoring and both bootstraps, comparison, Gemini agreement, judge check, report |
+| [`tests/test_serve_hf.py`](tests/test_serve_hf.py) | image decoding, token limits, end-of-sequence ids and the stop-at-first-line rule of `serve_hf.py` |
+| [`tests/test_flora_native.py`](tests/test_flora_native.py) | profile choice, episode order, resume and target clamping of `flora_native.py` |
+| [`tests/test_wgo_robointer_episodes.py`](tests/test_wgo_robointer_episodes.py) | episode-id matching and the exclusion list of `wgo_robointer_episodes.py` |
+| [`vm/setup.sh`](vm/setup.sh) | one-time setup of an Ubuntu GPU VM: two environments (harness, vLLM), judge weights, WGO-Bench |
+| [`vm/serve.sh`](vm/serve.sh) | starts a vLLM server with the protocol settings and waits until it answers; `stop` stops it |
+| [`vm/run_eval.sh`](vm/run_eval.sh) | one EgoLabel-Bench cell: label, judge and score one labeler on one test set in one task mode |
+| [`vm/run_zeroshot.sh`](vm/run_zeroshot.sh) | a labeler on the validation set (or WGO-Bench with the task), with the tests and the judge-agreement check |
+| [`results/egolabel-bench/RESULTS.md`](results/egolabel-bench/RESULTS.md) | the results: four-cell table, paired comparisons, findings, where each cell was run |
+| `results/egolabel-bench/<testset>/<mode>/<labeler>/` | `preds.jsonl` (label per segment), `judged.jsonl` (verdict per segment), `score.json` (accuracy and intervals); `<testset>` is `wgo` or `fineart100`, `<mode>` is `task` or `notask` |
+| `results/egolabel-bench/score.json` | the EgoLabel-Bench score of each labeler with its interval, and the paired differences against our labeler (written by `report.py --json-out`) |
+| `results/egolabel-bench/compare/` | paired comparisons of our labeler against each other labeler, one file per cell |
+| [`results/egolabel-bench/fineart_clip_check/`](results/egolabel-bench/fineart_clip_check/README.md) | 10 FineART clips checked by a person (camera, action, cut) |
+| [`results/egolabel-bench/judge_check/`](results/egolabel-bench/judge_check/RATING.md) | the blinded rating sheet (`sheet.csv`), the rating page (`rate.html`), the instructions, the filled-in sheet (`sheet_cuong_tran.csv`) and the agreement report (`report.json`); the judge's verdicts for the sheet (`pairs.jsonl`) are kept out of the repository so the sheet stays blind for further raters |
+| `results/egolabel-bench/gce/`, `slurm/` | the scripts behind the runs on 4× A100 and their equivalents for a GH200 cluster |
+| `results/zeroshot-*/` | earlier WGO-Bench runs with the task given only (setup, predictions, verdicts, judge agreement); their WGO-Bench task-given cells are copied into `egolabel-bench/` |
+| [`results/per_subset_ci.py`](results/per_subset_ci.py) | per-subset intervals of those earlier runs (`per_subset_ci.json`) |
 
 ## Limitations
 
-- **Judge.** Scores depend on the judge. The open judge is stricter than the reference Gemini judge; agreement is measured on 79 pairs only. No human evaluation of the judge has been done yet.
+- **Judge.** Scores depend on the judge. The open judge is stricter than the reference Gemini judge; agreement is measured on 79 HomER pairs only. The check against a person on both test sets is pending.
 - **Benchmark size.** The full set has 743 segments from 100 episodes, so 95% intervals on the main metric are about ±6 to ±7 points for a single labeler; differences of a few points are not distinguishable. `robointer_droid` (150 segments) and `galaxea` (123 segments) are much smaller, so per-subset numbers are indicative only.
 - **Domain.** The three subsets cover household human video and tabletop robot manipulation. Results may not carry over to other settings such as workshops or factories.
 - **Fixed inputs.** Five frames per segment without neighbouring context. Longer segments may lose detail; other input choices are possible but are separate settings.
+- **FineART-100.** 25 tasks with near-identical episodes, so its intervals are wide (about ±10 points). It tests both recognition and the level of detail a labeler chooses: its labels name whole steps, so a labeler that describes finer motions scores low even when its descriptions are correct. The exclusion of "Return to Home Position" segments was decided after the first runs, on the ground that the step has no object or place to name.
+- **Overlap with training data.** Our labelers are trained on data from the same robots as two WGO-Bench subsets: RoboInter-Data (DROID), with the WGO-Bench episodes excluded ([`specs/wgo_robointer_episodes.json`](specs/wgo_robointer_episodes.json)), and Galaxea Open-World. FineART-100 shares no source with their training data.
 
 ## Sources and licenses
 
+- FineART data: [lerobot/FineART](https://huggingface.co/datasets/lerobot/FineART), CC-BY-4.0; the revision and episodes are in [`specs/fineart100_episodes.json`](specs/fineart100_episodes.json).
 - WGO-Bench data: [macrodata/WGO-Bench](https://huggingface.co/datasets/macrodata/WGO-Bench), CC-BY-NC-SA-4.0. Protocol and judge rubric: [Macrodata, *Segmenting Robot Video into Actionable Subtasks*](https://macrodata.co/blog/annotating-robot-video-subtasks).
 - Data preparation, the `egoant_raw` prompt and the transcribed rubric are adapted from [EgoANT](https://github.com/ShuaiZhou302/EgoANT), MIT license; the exact version used is listed in [`THIRD_PARTY.md`](THIRD_PARTY.md).
-- Reference numbers: Flora paper (arXiv 2610.31779) and the EgoANT report.

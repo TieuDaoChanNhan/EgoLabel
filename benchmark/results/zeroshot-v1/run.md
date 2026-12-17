@@ -97,9 +97,11 @@ resampling for both labelers so shared per-episode difficulty cancels out.
 | `cyankiwi/Qwen3.8-27B-AWQ-INT4` vs `Qwen3-VL-8B-Instruct` | HomER | +5.1 | [-1.0, +10.9] | **no** | 64 / 40 |
 | `cyankiwi/Qwen3.8-27B-AWQ-INT4` vs `Qwen3-VL-8B-Instruct` | full | +5.4 | [+0.9, +9.6] | yes | 106 / 66 |
 
-`Qwen3.6-27B` is clearly ahead of both other labelers on every slice. The
-8B-vs-AWQ gap is clear on the full set but not on HomER alone (470 segments is
-not quite enough to resolve a ~5-point gap there).
+On pooled accuracy `Qwen3.6-27B` is clearly ahead of both other labelers. On
+the main metric, the subset average, it is clearly ahead of the 8B model (+9.0
+[+4.3, +13.7]) but not of the 3.8 AWQ model (+3.0 [-1.5, +8.0]); the AWQ model
+is clearly ahead of the 8B model (+5.9 [+1.3, +10.1]). On HomER alone the AWQ
+and 8B models are not clearly different.
 
 ## What had to change to run this on the cluster, and why
 

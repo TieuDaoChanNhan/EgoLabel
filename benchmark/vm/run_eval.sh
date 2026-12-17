@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# One EgoLabel-Eval cell: label, judge and score one labeler on one test set in one task mode.
+# One EgoLabel-Bench cell: label, judge and score one labeler on one test set in one task mode.
 #   LABELER=<model id> NAME=<short name> TESTSET=wgo|fineart100 MODE=task|notask bash benchmark/vm/run_eval.sh
 # Test data: $W/data/wgo (wgo_prepare) or $W/data/fineart100 (fineart_prepare).
-# Outputs: $W/runs/egolabel-eval/$TESTSET/$MODE/$NAME/ with preds.jsonl, judged.jsonl, score.json, run.log.
+# Outputs: $W/runs/egolabel-bench/$TESTSET/$MODE/$NAME/ with preds.jsonl, judged.jsonl, score.json, run.log.
 # Rerunning the same command resumes: labelled segments and cached verdicts are not redone.
 # Optional:
 #   STAGES="label judge score" (default all three, in this order)
@@ -30,7 +30,7 @@ esac
 JUDGE_REPO=Qwen/Qwen3-32B-AWQ
 JUDGE_DIR="$W/models/$(basename "$JUDGE_REPO")"
 PY="$W/.venv/bin/python"
-OUT="$W/runs/egolabel-eval/$TESTSET/$MODE/$NAME"
+OUT="$W/runs/egolabel-bench/$TESTSET/$MODE/$NAME"
 mkdir -p "$OUT"
 cd "$W/repo"
 log() { echo "EVAL|$(date '+%F %T')|$TESTSET/$MODE/$NAME|$*" | tee -a "$OUT/run.log"; }
@@ -47,7 +47,7 @@ if [[ " $STAGES " == *" label "* ]]; then
     URL=http://127.0.0.1:8000/v1
   fi
   "$PY" -m benchmark.label --root "$ROOT" --out "$OUT/preds.jsonl" --base-url "$URL" --model "$LABELER" \
-    --task-mode "$TASK_MODE" --frames "${FRAMES:-5}" --workers "${WORKERS:-8}" --limit "${LIMIT:-0}" 2>&1 | tee -a "$OUT/run.log"
+    --task-mode "$TASK_MODE" --workers "${WORKERS:-8}" --limit "${LIMIT:-0}" 2>&1 | tee -a "$OUT/run.log"
   if [ "$STARTED" = 1 ]; then bash benchmark/vm/serve.sh stop; STARTED=0; fi
   log "label done"
 fi

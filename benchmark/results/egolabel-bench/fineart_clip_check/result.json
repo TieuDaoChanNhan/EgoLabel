@@ -1,0 +1,76 @@
+[
+ {
+  "clip": "01_fineart_004039_001.mp4",
+  "label": "Move the black slide to the center of the table",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "off",
+  "note": "slide wasn't placed on the table yet, still in the process of picking and transition"
+ },
+ {
+  "clip": "02_fineart_038321_004.mp4",
+  "label": "Pour the green candy from the green bucket into the white bucket",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok",
+  "note": ""
+ },
+ {
+  "clip": "03_fineart_026470_005.mp4",
+  "label": "Stack the orange bowl on the orange bowl on the shelf",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok"
+ },
+ {
+  "clip": "04_fineart_003904_007.mp4",
+  "label": "Put the blue patterned knife into the white bin",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok"
+ },
+ {
+  "clip": "05_fineart_000965_000.mp4",
+  "label": "Put the right gold candle holder on the shelf",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok"
+ },
+ {
+  "clip": "06_fineart_024838_009.mp4",
+  "label": "Return to Home Position",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok"
+ },
+ {
+  "clip": "07_fineart_005014_010.mp4",
+  "label": "Put the top green food coloring bottle into the bottom yellow bin",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok"
+ },
+ {
+  "clip": "08_fineart_000760_006.mp4",
+  "label": "Put the bottom blue scented candle on the shelf",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "ok"
+ },
+ {
+  "clip": "09_fineart_004991_000.mp4",
+  "label": "Put the top transparent pill bottle into the gray bin",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "off",
+  "note": "still picking, didn't place yet"
+ },
+ {
+  "clip": "10_fineart_008877_012.mp4",
+  "label": "Put the red rubber band into the top black bin",
+  "camera": "yes",
+  "action": "yes",
+  "timing": "off",
+  "note": "still picking, didn't place yet"
+ }
+]

@@ -8,6 +8,8 @@
 | [Macrodata write-up](https://macrodata.co/blog/annotating-robot-video-subtasks) | the judge rubric and the evaluation protocol | — | — |
 | [NVlabs/Flora](https://github.com/NVlabs/Flora) | one line in [`serve_hf.py`](serve_hf.py) that keeps two weight groups of `nvidia/flora-captioner` in fp32 | commit `d8b755ec9a990418b1f31c7f48c75341c7229ea6` | NVIDIA License, non-commercial (text below) |
 | [WGO-Bench](https://huggingface.co/datasets/macrodata/WGO-Bench) | evaluation data | revision `1c86a62e5302` | CC BY-NC-SA 4.0 |
+| [FineART](https://huggingface.co/datasets/lerobot/FineART) (`lerobot/FineART`) | evaluation data (FineART-100: 100 episodes, top camera, subtask annotations) | revision in [`specs/fineart100_episodes.json`](specs/fineart100_episodes.json) | CC BY 4.0 |
+| [`nvidia/Flora-Captioner`](https://huggingface.co/nvidia/Flora-Captioner) `batch_utils` | called (not copied) by [`flora_native.py`](flora_native.py) for FLORA's native input pipeline; downloaded at run time | revision `95afc201` (code), weights as pinned in its `models.json` | see its model card |
 | [`Qwen/Qwen3-32B-AWQ`](https://huggingface.co/Qwen/Qwen3-32B-AWQ) | judge | `0499c3ac83fdef8810b907a23894ba91e95eddd8` | Apache 2.0 |
 | Labelers in [`results/`](results/README.md) | evaluated models | revisions in each `run.md` | see each model card; `nvidia/flora-captioner` is NVIDIA License, non-commercial |
 

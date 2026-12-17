@@ -1,0 +1,36 @@
+{
+  "n": 743,
+  "acc_a": {
+    "pooled": 0.46567967698519513,
+    "subset_avg": 0.5010217378769531
+  },
+  "acc_b": {
+    "pooled": 0.3781965006729475,
+    "subset_avg": 0.36653981433431354
+  },
+  "diff_pooled": 0.08748317631224761,
+  "diff_subset_avg": 0.1344819235426396,
+  "only_a_right": 129,
+  "only_b_right": 64,
+  "bootstrap": {
+    "pooled": {
+      "ci95": [
+        0.033,
+        0.1392
+      ],
+      "clear": true,
+      "share_a_better": 0.9995
+    },
+    "subset_avg": {
+      "ci95": [
+        0.0807,
+        0.1813
+      ],
+      "clear": true,
+      "share_a_better": 1.0
+    }
+  },
+  "a": "benchmark/results/egolabel-bench/wgo/task/ours-distill-v2/judged.jsonl",
+  "b": "benchmark/results/egolabel-bench/wgo/task/qwen3vl4b/judged.jsonl",
+  "subset": "all"
+}

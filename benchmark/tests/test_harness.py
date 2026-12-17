@@ -340,7 +340,32 @@ def test_report_four_cells(tmp_path):
     put("fineart100", "notask", "m", {"pooled": 0.3, "pooled_ci95": [0.25, 0.35], "unjudged": 2})
     text = report.table(report.collect(tmp_path))
     row = text.splitlines()[2]
-    assert row == "| m | 50.0 [44.0, 56.0] | — | — | 30.0 [25.0, 35.0] (2 unjudged) |"
+    assert row == "| m | — | 50.0 [44.0, 56.0] | — | — | 30.0 [25.0, 35.0] (2 unjudged) |"  # no score without 4 cells
+
+
+def test_report_score_is_mean_of_four_cells():
+    from benchmark import report
+    cells = {("wgo", "task"): {"subset_avg": 0.5}, ("wgo", "notask"): {"subset_avg": 0.3},
+             ("fineart100", "task"): {"pooled": 0.2}, ("fineart100", "notask"): {"pooled": 0.1}}
+    assert report.point_score(cells) == pytest.approx(0.275)
+    assert report.point_score({k: v for k, v in cells.items() if k != ("wgo", "notask")}) is None
+
+
+def test_report_score_bootstrap_shared_draws():
+    from benchmark import report
+    wgo = [{"segment_id": f"w{e}/{i}", "episode_id": f"w{e}", "subset": sub, "task": "t"}
+           for e, sub in enumerate(["a", "a", "b", "b"]) for i in range(3)]
+    fa = [{"segment_id": f"f{e}/{i}", "episode_id": f"f{e}", "subset": "fineart", "task": f"T{e % 2}"}
+          for e in range(4) for i in range(3)]
+    segs = {"wgo": wgo, "fineart100": fa}
+    good = {c: {s["segment_id"]: (not s["segment_id"].endswith("/0")) for s in segs[c[0]]} for c in report.CELLS}
+    v = {"a": good, "b": good, "c": {c: {} for c in report.CELLS}}
+    out = report.score_bootstrap(segs, v, draws=200, seed=1, ref="a")
+    assert out["paired"]["b"] == {"diff": 0.0, "ci95": [0.0, 0.0], "clear": False}  # same labels, same draws
+    assert out["labelers"]["c"]["score"] == 0.0 and out["paired"]["c"]["clear"] is True
+    lo, hi = out["labelers"]["a"]["ci95"]
+    assert lo <= out["labelers"]["a"]["score"] <= hi
+    assert report.score_bootstrap(segs, v, draws=200, seed=1, ref="a") == out  # deterministic
 
 
 def test_fineart_drop_excluded_keeps_ids():
@@ -354,5 +379,5 @@ def test_fineart_drop_excluded_keeps_ids():
 
 
 def test_fineart_spec_excludes_home_position():
-    spec = json.loads((Path(__file__).resolve().parents[1] / "fineart100_episodes.json").read_text(encoding="utf-8"))
+    spec = json.loads((Path(__file__).resolve().parents[1] / "specs" / "fineart100_episodes.json").read_text(encoding="utf-8"))
     assert spec["excluded_labels"] == ["Return to Home Position"]

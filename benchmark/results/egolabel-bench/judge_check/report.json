@@ -1,0 +1,41 @@
+{
+  "fineart100": {
+    "sheet_cuong_tran": {
+      "n": 60,
+      "agreement": 0.9,
+      "kappa": 0.8,
+      "table": {
+        "ref_true_ours_true": 25,
+        "ref_true_ours_false": 1,
+        "ref_false_ours_true": 5,
+        "ref_false_ours_false": 29
+      }
+    }
+  },
+  "wgo": {
+    "sheet_cuong_tran": {
+      "n": 60,
+      "agreement": 0.8333,
+      "kappa": 0.6667,
+      "table": {
+        "ref_true_ours_true": 24,
+        "ref_true_ours_false": 4,
+        "ref_false_ours_true": 6,
+        "ref_false_ours_false": 26
+      }
+    }
+  },
+  "all": {
+    "sheet_cuong_tran": {
+      "n": 120,
+      "agreement": 0.8667,
+      "kappa": 0.7333,
+      "table": {
+        "ref_true_ours_true": 49,
+        "ref_true_ours_false": 5,
+        "ref_false_ours_true": 11,
+        "ref_false_ours_false": 55
+      }
+    }
+  }
+}

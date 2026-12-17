@@ -1,7 +1,15 @@
 # Results
 
 Every number in [`../README.md`](../README.md) can be recomputed from the files here, on a CPU.
-All runs: WGO-Bench revision `1c86a62e5302`, prompt `egoant_raw`, judge `Qwen/Qwen3-32B-AWQ`.
+All runs: prompt `egoant_raw`, judge `Qwen/Qwen3-32B-AWQ`; WGO-Bench revision `1c86a62e5302`.
+
+**Main results:** [`egolabel-bench/`](egolabel-bench/RESULTS.md), the four EgoLabel-Bench cells (WGO-Bench and
+FineART-100, task given and no task) for every labeler, laid out as
+`egolabel-bench/<testset>/<mode>/<labeler>/`, with paired comparisons, the FineART clip check and the
+judge-check sheet. Except for our labeler, its WGO-Bench task-given cells are copies of the earlier runs below.
+
+Earlier runs, WGO-Bench with the task given only. They are kept as run records and are not part of the
+benchmark tables, which report only labelers with all four cells:
 
 | Folder | Models |
 |---|---|
@@ -20,7 +28,7 @@ Inside each folder:
 | `compare*.json` | paired comparison of two models | [`compare.py`](../compare.py) |
 | `slurm/` | batch scripts of the run, cluster names replaced by placeholders | — |
 
-Two more files sit at this level:
+Also:
 
-- [`per_subset_ci.py`](per_subset_ci.py) → [`per_subset_ci.json`](per_subset_ci.json): accuracy and interval for each subset, from the committed verdicts.
-- [`wgo_robointer_episodes.json`](wgo_robointer_episodes.json): the 26 RoboInter-Data (DROID) episodes behind the `robointer_droid` subset. Anyone training on RoboInter-Data should exclude them. Written by [`wgo_robointer_episodes.py`](../wgo_robointer_episodes.py).
+- [`per_subset_ci.py`](per_subset_ci.py) → [`per_subset_ci.json`](per_subset_ci.json): accuracy and interval for each subset of the earlier runs, from their committed verdicts.
+- [`../specs/wgo_robointer_episodes.json`](../specs/wgo_robointer_episodes.json): the 26 RoboInter-Data (DROID) episodes behind the `robointer_droid` subset. Anyone training on RoboInter-Data should exclude them. Written by [`wgo_robointer_episodes.py`](../wgo_robointer_episodes.py).

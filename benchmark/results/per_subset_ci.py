@@ -6,8 +6,8 @@ Reads only the committed `judged.jsonl` files, so it needs neither the dataset n
 segment id has the form `<episode_id>/<index>` and the subset is the episode id without its
 number (`galaxea_002/004` -> episode `galaxea_002`, subset `galaxea`), exactly as
 `wgo_prepare.py` builds them. Each subset is scored with `benchmark.score` unchanged, which is
-the same as running `python -m benchmark.score --subset <name>`; with episodes in numeric order
-this reproduces the committed HomER intervals digit for digit. Writes `per_subset_ci.json`
+the same as running `python -m benchmark.score --subset <name>`. Segments are ordered as in the dataset
+(subsets, then episodes by number), which reproduces the committed intervals digit for digit. Writes `per_subset_ci.json`
 next to this file.
 """
 
@@ -30,7 +30,7 @@ RUNS = {
     "Qwen/Qwen3-VL-4B-Instruct": "zeroshot-small/judged/zs-qwen3vl4b_judged.jsonl",
     "Qwen/Qwen3-VL-2B-Instruct": "zeroshot-small/judged/zs-qwen3vl2b_judged.jsonl",
 }
-SUBSETS = ["homer", "robointer_droid", "galaxea"]
+SUBSETS = ["homer", "robointer_droid", "galaxea"]  # order of the subsets in the dataset
 
 
 def segments_from_ids(ids: list[str]) -> list[dict[str, str]]:
@@ -38,7 +38,9 @@ def segments_from_ids(ids: list[str]) -> list[dict[str, str]]:
     for sid in ids:
         episode = sid.split("/")[0]
         rows.append({"segment_id": sid, "episode_id": episode, "subset": episode.rpartition("_")[0]})
-    return sorted(rows, key=lambda r: (r["subset"], int(r["episode_id"].rpartition("_")[2]), r["segment_id"]))
+    # Same order as `wgo_prepare.py` writes segments.jsonl (subsets in dataset order, episodes
+    # by number). Bootstrap draws depend on this order, so it must match the original runs.
+    return sorted(rows, key=lambda r: (SUBSETS.index(r["subset"]), int(r["episode_id"].rpartition("_")[2]), r["segment_id"]))
 
 
 def main() -> int:

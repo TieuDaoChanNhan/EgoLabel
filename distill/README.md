@@ -118,7 +118,7 @@ distill/
 ├── v3/         distill-v3 jobs, decisions (decide.py), reproduction (reproduce.py), speed (speed.sh), results/
 ├── vm/         job scripts for plain GPU machines
 ├── tests/      unit tests (no GPU, network or video)
-└── results/, analysis/   distill-v2 outputs and tables (see branch distill-v2)
+└── results/, analysis/   outputs and tables of the earlier distill-v2 study (its training code is not part of this release)
 ```
 
 The labeling prompt (`egoant_raw`), the judge and the scoring code are those of [`benchmark/`](../benchmark/).

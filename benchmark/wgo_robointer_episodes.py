@@ -10,7 +10,7 @@ rows whose `id` starts with "robointer_droid", and for each pulls:
                                         source_camera_view, source_subset, source_video_member
   perception_state.source_revision  -> source_revision (the HF revision of source_dataset used)
 
-Writes benchmark/results/wgo_robointer_episodes.json: one entry per row, sorted by episode_index,
+Writes benchmark/specs/wgo_robointer_episodes.json: one entry per row, sorted by episode_index,
 plus a top-level exclude_droid_episodes list of every distinct RoboInter-Data episode referenced --
 the numeric id before the camera view in source_episode_id, e.g. "10010" from
 "10010_exterior_image_2_left" (droid_episode_root below). This is the list to exclude by when sourcing
@@ -30,7 +30,7 @@ from huggingface_hub import hf_hub_download
 
 from .wgo_prepare import DATASET, PARQUET, REVISION
 
-OUT_PATH = Path(__file__).resolve().parent / "results" / "wgo_robointer_episodes.json"
+OUT_PATH = Path(__file__).resolve().parent / "specs" / "wgo_robointer_episodes.json"
 
 
 def droid_episode_root(source_episode_id: str, source_camera_view: str) -> str:

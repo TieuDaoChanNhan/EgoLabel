@@ -135,6 +135,7 @@ class FloraModel:
         max_new_tokens_cap: int = 512,
         device: str = "cuda:0",
         stop_at_newline: bool = False,
+        device_map: str | None = None,
     ):
         import torch
         from transformers import AutoModelForImageTextToText, AutoProcessor
@@ -155,9 +156,14 @@ class FloraModel:
         self.lock = threading.Lock()
 
         self.processor = AutoProcessor.from_pretrained(model_dir)
-        self.model = AutoModelForImageTextToText.from_pretrained(
-            model_dir, dtype=torch.bfloat16, attn_implementation="sdpa"
-        ).to(device).eval()
+        if device_map:  # spread over the visible GPUs when one GPU is too small
+            self.model = AutoModelForImageTextToText.from_pretrained(
+                model_dir, dtype=torch.bfloat16, attn_implementation="sdpa", device_map=device_map
+            ).eval()
+        else:
+            self.model = AutoModelForImageTextToText.from_pretrained(
+                model_dir, dtype=torch.bfloat16, attn_implementation="sdpa"
+            ).to(device).eval()
 
         im_end_id = self.processor.tokenizer.convert_tokens_to_ids("<|im_end|>")
         self.eos_token_ids = combine_eos_token_ids(self.model.generation_config.eos_token_id, im_end_id)
@@ -263,9 +269,15 @@ def main() -> int:
         default=False,
         help="stop generation right after the first line of content (see should_stop_at_newline docstring)",
     )
+    ap.add_argument("--device-map", default=None, help="e.g. auto: spread the model over the visible GPUs")
     args = ap.parse_args()
 
-    model = FloraModel(args.model_dir, max_new_tokens_cap=args.max_new_tokens, stop_at_newline=args.stop_at_newline)
+    model = FloraModel(
+        args.model_dir,
+        max_new_tokens_cap=args.max_new_tokens,
+        stop_at_newline=args.stop_at_newline,
+        device_map=args.device_map,
+    )
     server = ThreadingHTTPServer((args.host, args.port), make_handler(model, args.served_model_name))
     print(f"READY|{args.served_model_name} on {args.host}:{args.port}", flush=True)
     server.serve_forever()

@@ -46,3 +46,9 @@ from in the development repository; the copies are committed under `paper/result
 - GPU runs depend on library and driver versions; versions are recorded in the READMEs, `requirements.txt` files
   and `outside_labelers/env/`. Scores of independent runs differ by about one point between seeds (paper, Limitations).
 - Job scripts under `*/vm/` assume the directory layout of our machines and may need path edits.
+
+## Earlier study (distill-v2)
+
+The paper also uses a few result files of an earlier, smaller study (`distill-v2`, listed as `v2_*` in
+`paper/sources.json`). Those files are committed under `paper/results/`; the code of that study is superseded by
+`distill/` and is not part of this release.
