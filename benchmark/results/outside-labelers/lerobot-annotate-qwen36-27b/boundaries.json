@@ -1,0 +1,35 @@
+{
+  "galaxea": {
+    "episodes": 25,
+    "episodes_without_spans": 0,
+    "gold_segments": 123,
+    "pred_segments": 100,
+    "mean_iou": 0.467,
+    "mean_gold_covered": 0.851,
+    "boundary_f1@0.5s": 0.22,
+    "boundary_f1@1.0s": 0.451,
+    "boundary_f1@2.0s": 0.636
+  },
+  "homer": {
+    "episodes": 25,
+    "episodes_without_spans": 0,
+    "gold_segments": 470,
+    "pred_segments": 404,
+    "mean_iou": 0.421,
+    "mean_gold_covered": 0.83,
+    "boundary_f1@0.5s": 0.257,
+    "boundary_f1@1.0s": 0.415,
+    "boundary_f1@2.0s": 0.59
+  },
+  "robointer_droid": {
+    "episodes": 50,
+    "episodes_without_spans": 5,
+    "gold_segments": 150,
+    "pred_segments": 154,
+    "mean_iou": 0.494,
+    "mean_gold_covered": 0.762,
+    "boundary_f1@0.5s": 0.086,
+    "boundary_f1@1.0s": 0.22,
+    "boundary_f1@2.0s": 0.354
+  }
+}

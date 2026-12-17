@@ -1,0 +1,17 @@
+\begin{figure}[h]
+\centering
+\begin{tikzpicture}
+\begin{axis}[
+  width=0.92\linewidth, height=55mm, xmode=log, xmin=0.006, xmax=80, ymin=0, ymax=70,
+  xlabel={US dollars per 1{,}000 labels (log scale)}, ylabel={test score},
+  label style={font=\scriptsize}, tick label style={font=\scriptsize}, ymajorgrids, grid style={black!10},
+  ourbar/.style={blue!70!black, line width=2.5pt, mark=|, mark size=4pt},
+  otherbar/.style={black!45, line width=2.5pt, mark=|, mark size=4pt},
+  teacherpt/.style={only marks, mark=diamond*, mark size=3.5pt, orange!85!black}]
+\input{tables/cost_quality.tex}
+\end{axis}
+\end{tikzpicture}
+\caption{Quality against price of labeling. The private teacher's price is measured from its API bill. The small
+models run on our own RTX 5090 at the measured speed; their bars span a GPU price from \$0.25 to \$4 per hour.}
+\label{fig:cost}
+\end{figure}

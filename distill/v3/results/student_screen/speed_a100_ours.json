@@ -1,0 +1,1 @@
+{"model": "ours", "gpu": 0, "segments": 1600, "failed": 0, "seconds": 228.5, "segments_per_s": 7.003, "gen_tokens_per_segment": 14.9, "label_words": 8.0}

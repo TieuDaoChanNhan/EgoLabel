@@ -1,0 +1,107 @@
+{
+  "fineart100": {
+    "sheet_cuong_tran": {
+      "n": 60,
+      "agreement": 0.9,
+      "kappa": 0.8,
+      "table": {
+        "ref_true_ours_true": 25,
+        "ref_true_ours_false": 1,
+        "ref_false_ours_true": 5,
+        "ref_false_ours_false": 29
+      }
+    },
+    "sheet_the_vi_chau": {
+      "n": 60,
+      "agreement": 0.8167,
+      "kappa": 0.6333,
+      "table": {
+        "ref_true_ours_true": 20,
+        "ref_true_ours_false": 1,
+        "ref_false_ours_true": 10,
+        "ref_false_ours_false": 29
+      }
+    },
+    "rater_vs_rater": {
+      "n": 60,
+      "agreement": 0.8833,
+      "kappa": 0.7569,
+      "table": {
+        "ref_true_ours_true": 20,
+        "ref_true_ours_false": 6,
+        "ref_false_ours_true": 1,
+        "ref_false_ours_false": 33
+      }
+    }
+  },
+  "wgo": {
+    "sheet_cuong_tran": {
+      "n": 60,
+      "agreement": 0.8333,
+      "kappa": 0.6667,
+      "table": {
+        "ref_true_ours_true": 24,
+        "ref_true_ours_false": 4,
+        "ref_false_ours_true": 6,
+        "ref_false_ours_false": 26
+      }
+    },
+    "sheet_the_vi_chau": {
+      "n": 60,
+      "agreement": 0.8667,
+      "kappa": 0.7333,
+      "table": {
+        "ref_true_ours_true": 23,
+        "ref_true_ours_false": 1,
+        "ref_false_ours_true": 7,
+        "ref_false_ours_false": 29
+      }
+    },
+    "rater_vs_rater": {
+      "n": 60,
+      "agreement": 0.8,
+      "kappa": 0.5946,
+      "table": {
+        "ref_true_ours_true": 20,
+        "ref_true_ours_false": 8,
+        "ref_false_ours_true": 4,
+        "ref_false_ours_false": 28
+      }
+    }
+  },
+  "all": {
+    "sheet_cuong_tran": {
+      "n": 120,
+      "agreement": 0.8667,
+      "kappa": 0.7333,
+      "table": {
+        "ref_true_ours_true": 49,
+        "ref_true_ours_false": 5,
+        "ref_false_ours_true": 11,
+        "ref_false_ours_false": 55
+      }
+    },
+    "sheet_the_vi_chau": {
+      "n": 120,
+      "agreement": 0.8417,
+      "kappa": 0.6833,
+      "table": {
+        "ref_true_ours_true": 43,
+        "ref_true_ours_false": 2,
+        "ref_false_ours_true": 17,
+        "ref_false_ours_false": 58
+      }
+    },
+    "rater_vs_rater": {
+      "n": 120,
+      "agreement": 0.8417,
+      "kappa": 0.6752,
+      "table": {
+        "ref_true_ours_true": 40,
+        "ref_true_ours_false": 14,
+        "ref_false_ours_true": 5,
+        "ref_false_ours_false": 61
+      }
+    }
+  }
+}

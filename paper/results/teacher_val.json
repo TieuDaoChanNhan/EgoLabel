@@ -1,0 +1,132 @@
+{
+ "source": "branch teacher-val @ 9e54ea0",
+ "runs": {
+  "neon_medium": {
+   "score": 0.7071111111111111,
+   "ci95": [
+    0.6747,
+    0.7369
+   ],
+   "subsets": {
+    "galaxea": 0.6966666666666667,
+    "hdepic": 0.628,
+    "robointer": 0.7966666666666666
+   },
+   "n": 1600,
+   "cost_usd": 42.456363,
+   "judge": "gemini-3.6-flash"
+  },
+  "neon_high": {
+   "score": 0.7072222222222222,
+   "ci95": [
+    0.6758,
+    0.7379
+   ],
+   "subsets": {
+    "galaxea": 0.6733333333333333,
+    "hdepic": 0.645,
+    "robointer": 0.8033333333333333
+   },
+   "n": 1600,
+   "cost_usd": 68.904783,
+   "judge": "gemini-3.6-flash"
+  },
+  "astra_high": {
+   "score": 0.6943333333333334,
+   "ci95": [
+    0.6638,
+    0.7222
+   ],
+   "subsets": {
+    "galaxea": 0.6733333333333333,
+    "hdepic": 0.613,
+    "robointer": 0.7966666666666666
+   },
+   "n": 1600,
+   "cost_usd": 32.639192,
+   "judge": "gemini-3.6-flash"
+  },
+  "astra_xhigh": {
+   "score": 0.6863333333333334,
+   "ci95": [
+    0.6561,
+    0.7144
+   ],
+   "subsets": {
+    "galaxea": 0.68,
+    "hdepic": 0.609,
+    "robointer": 0.77
+   },
+   "n": 1600,
+   "cost_usd": 41.369072,
+   "judge": "gemini-3.6-flash"
+  },
+  "astra_medium": {
+   "score": 0.6667777777777778,
+   "ci95": [
+    0.6368,
+    0.697
+   ],
+   "subsets": {
+    "galaxea": 0.6433333333333333,
+    "hdepic": 0.577,
+    "robointer": 0.78
+   },
+   "n": 1600,
+   "cost_usd": 26.218992,
+   "judge": "gemini-3.6-flash"
+  },
+  "flash38": {
+   "score": 0.5607777777777777,
+   "ci95": [
+    0.5294,
+    0.5936
+   ],
+   "subsets": {
+    "galaxea": 0.5633333333333334,
+    "hdepic": 0.499,
+    "robointer": 0.62
+   },
+   "n": 1600,
+   "cost_usd": 12.729658,
+   "judge": "gemini-3.6-flash"
+  },
+  "qwen38": {
+   "score": 0.43944444444444447,
+   "ci95": [
+    0.408,
+    0.4718
+   ],
+   "subsets": {
+    "galaxea": 0.38666666666666666,
+    "hdepic": 0.335,
+    "robointer": 0.5966666666666667
+   },
+   "n": 1600,
+   "cost_usd": null,
+   "judge": "gemini-3.6-flash"
+  },
+  "qwen36": {
+   "score": 0.40477777777777774,
+   "ci95": [
+    0.3713,
+    0.4382
+   ],
+   "subsets": {
+    "galaxea": 0.35,
+    "hdepic": 0.351,
+    "robointer": 0.5133333333333333
+   },
+   "n": 1600,
+   "cost_usd": null,
+   "judge": "gemini-3.6-flash"
+  }
+ },
+ "astra_high_minus_neon_medium": {
+  "diff": -0.012777777777777777,
+  "ci95": [
+   -0.0384,
+   0.0121
+  ]
+ }
+}

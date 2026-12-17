@@ -1,0 +1,48 @@
+{
+  "train_pool": {
+    "rows": 40000,
+    "kept": 40000
+  },
+  "train": {
+    "rows": 12000,
+    "kept": 12000,
+    "dropped": 0,
+    "by_source": {
+      "hdepic": 4000,
+      "robointer": 4000,
+      "galaxea": 4000
+    }
+  },
+  "val_hdepic": {
+    "rows": 1000,
+    "kept": 1000,
+    "dropped": 0,
+    "by_source": {
+      "hdepic": 1000
+    }
+  },
+  "val_robointer": {
+    "rows": 300,
+    "kept": 300,
+    "dropped": 0,
+    "by_source": {
+      "robointer": 300
+    }
+  },
+  "val_galaxea": {
+    "rows": 300,
+    "kept": 300,
+    "dropped": 0,
+    "by_source": {
+      "galaxea": 300
+    }
+  },
+  "test_hdepic": {
+    "rows": 1500,
+    "kept": 1500,
+    "dropped": 0,
+    "by_source": {
+      "hdepic": 1500
+    }
+  }
+}

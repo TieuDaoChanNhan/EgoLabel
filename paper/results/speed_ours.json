@@ -1,0 +1,1 @@
+{"model": "ours", "segments": 743, "failed": 0, "seconds": 105.2, "segments_per_s": 7.061, "gen_tokens_per_segment": 15.2, "prompt_tokens_per_segment": 1057.1, "label_words": 8.1}

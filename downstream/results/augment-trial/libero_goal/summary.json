@@ -1,0 +1,58 @@
+{
+ "test": "LIBERO-Goal",
+ "successes": 51,
+ "episodes": 500,
+ "success_rate": 10.2,
+ "per_task": {
+  "open the middle drawer of the cabinet": {
+   "successes": 2,
+   "episodes": 50,
+   "success_rate": 4.0
+  },
+  "open the top drawer and put the bowl inside": {
+   "successes": 5,
+   "episodes": 50,
+   "success_rate": 10.0
+  },
+  "push the plate to the front of the stove": {
+   "successes": 3,
+   "episodes": 50,
+   "success_rate": 6.0
+  },
+  "put the bowl on the plate": {
+   "successes": 9,
+   "episodes": 50,
+   "success_rate": 18.0
+  },
+  "put the bowl on the stove": {
+   "successes": 3,
+   "episodes": 50,
+   "success_rate": 6.0
+  },
+  "put the bowl on top of the cabinet": {
+   "successes": 5,
+   "episodes": 50,
+   "success_rate": 10.0
+  },
+  "put the cream cheese in the bowl": {
+   "successes": 10,
+   "episodes": 50,
+   "success_rate": 20.0
+  },
+  "put the wine bottle on the rack": {
+   "successes": 0,
+   "episodes": 50,
+   "success_rate": 0.0
+  },
+  "put the wine bottle on top of the cabinet": {
+   "successes": 3,
+   "episodes": 50,
+   "success_rate": 6.0
+  },
+  "turn on the stove": {
+   "successes": 11,
+   "episodes": 50,
+   "success_rate": 22.0
+  }
+ }
+}

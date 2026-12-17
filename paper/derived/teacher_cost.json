@@ -1,0 +1,7 @@
+{
+ "training_labels": 39990,
+ "training_usd": 1027.55,
+ "benchmark_labels": 4278,
+ "benchmark_usd": 121.27,
+ "benchmark_usd_per_1000": 28.35
+}

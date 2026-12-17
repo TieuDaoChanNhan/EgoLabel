@@ -1,0 +1,28 @@
+{
+  "pooled": 0.46808510638297873,
+  "subset_avg": 0.46808510638297873,
+  "match": 220,
+  "n": 470,
+  "per_subset": {
+    "homer": {
+      "match": 220,
+      "n": 470,
+      "acc": 0.46808510638297873
+    }
+  },
+  "pooled_ci95": [
+    0.3935,
+    0.5436
+  ],
+  "subset_avg_ci95": [
+    0.3935,
+    0.5436
+  ],
+  "judge_model": "Qwen/Qwen3-32B-AWQ",
+  "unjudged": 0,
+  "preds": {
+    "n": 470,
+    "failed": 0,
+    "not_json": 0
+  }
+}

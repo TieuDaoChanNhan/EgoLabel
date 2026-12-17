@@ -1,0 +1,36 @@
+{
+  "n": 743,
+  "acc_a": {
+    "pooled": 0.3728129205921938,
+    "subset_avg": 0.4185100616963617
+  },
+  "acc_b": {
+    "pooled": 0.4549125168236878,
+    "subset_avg": 0.47323992388860053
+  },
+  "diff_pooled": -0.08209959623149399,
+  "diff_subset_avg": -0.054729862192238854,
+  "only_a_right": 63,
+  "only_b_right": 124,
+  "bootstrap": {
+    "pooled": {
+      "ci95": [
+        -0.1226,
+        -0.0387
+      ],
+      "clear": true,
+      "share_a_better": 0.0
+    },
+    "subset_avg": {
+      "ci95": [
+        -0.0959,
+        -0.0147
+      ],
+      "clear": true,
+      "share_a_better": 0.0045
+    }
+  },
+  "a": "/content/work/main/4b/test_wgo/judged_human_s0_16000.jsonl",
+  "b": "/content/work/main/4b/test_wgo/judged_cleaned_s0_16000.jsonl",
+  "subset": "all"
+}

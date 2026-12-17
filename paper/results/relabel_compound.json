@@ -1,0 +1,9 @@
+{
+ "what": "Private-teacher training captions before and after the student relabeled them (v4/labels rewrite_full on the Hugging Face dataset, 31,819 segments). Same PICK and PLACE rules as analysis_relabel.py; 'teacher_already_placed' means the teacher's sentence already contained a placing verb. changed_beyond_punctuation_pct ignores case and punctuation.",
+ "segments": 31819,
+ "changed_beyond_punctuation_pct": 28.4,
+ "teacher_starts_pick": 8428,
+ "pick_to_place": 1138,
+ "teacher_already_placed": 718,
+ "teacher_pick_only": 420
+}

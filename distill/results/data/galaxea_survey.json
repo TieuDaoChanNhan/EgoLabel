@@ -1,0 +1,43 @@
+{
+  "repo": "OpenGalaxea/Galaxea-Open-World-Dataset",
+  "revision": "df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+  "gated": "auto",
+  "card_license": "cc-by-nc-sa-4.0",
+  "n_files": 231,
+  "total_gb": 2867.67,
+  "by_top_folder": {
+    ".gitattributes": {
+      "files": 1,
+      "gb": 0.001
+    },
+    "README.md": {
+      "files": 1,
+      "gb": 0.0
+    },
+    "demo.mp4": {
+      "files": 1,
+      "gb": 0.085
+    },
+    "lerobot": {
+      "files": 227,
+      "gb": 2867.586
+    },
+    "lerobot_info.json": {
+      "files": 1,
+      "gb": 0.0
+    }
+  },
+  "by_extension": {
+    ".gz": 227,
+    "(none)": 1,
+    ".md": 1,
+    ".mp4": 1,
+    ".json": 1
+  },
+  "meta_files": {
+    "README.md": {
+      "bytes": 8589,
+      "head": "---\nlicense: cc-by-nc-sa-4.0\nlanguage:\n- en\n- zh\nsize_categories:\n- n>1T\ntags:\n- robotics\n- real-world\n- dual-arm\n- whole body control\n- manipulation\n- lerobot\n\nextra_gated_prompt: >-\n  ### GALAXEA COMMUNITY LICENSE AGREEMENT: All the data and code\n  within this repo are under [CC BY-NC-SA\n  4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).\nextra_gated_fields:\n  First Name: text\n  Last Name: text\n  Email: text\n  Country: country\n  Affiliation: text\n  Phone: text\n  Job title:\n    type: select\n    options:\n    - Student\n    - Research Graduate\n    - AI researcher\n    - AI developer/engineer\n    - Reporter\n    - Other\n  geo: ip_location\n  By clicking Submit below I accept the terms of the license and acknowledge that the information I provide will be collected stored processed and shared in accordance with the Galaxea Privacy Policy: checkbox\nextra_gated_description: >-\n  The information you provide will be collected, stored, processed and shared in\n  accordance with the Galaxea Privacy Policy.\nextra_gated_button_content: Submit\n---\n\n# Galaxea Open-World Dataset\n[![Project Page](https://img.shields.io/badge/Project%20Page-000000?style=for-the-badge&logo=github)](https://opengalaxea.github.io/G0/)\n[![Paper](https://img.shields.io/badge/Paper-8A2BE2?style=for-the-badge&logo=arxiv)](https://arxiv.org/abs/2509.00576)\n[![Videos](https://img.shields.io/badge/Videos-FF0000?style=for-the-badge&logo=youtube)](https://opengalaxea.github.io/G0/)\n[![Visualizer](https://img.shields.io/badge/Visualizer-FF8C00?style=for-the-badge&logo=airplayvideo)](https://opengalaxea.github.io/G0/visualizer/index.html)\n[![Modelscope](https://img.shields.io/badge/Modelscope-1890FF?style=for-the-badge&logo=alibabacloud)](https://www.modelscope.cn/organization/Galaxea)\n[![Twitter](https://img.shields.io/badge/Twitter-FF6B35?style=for-the-badge&logo=x)](https://x.com/Galaxea_x)\n[![Linkedin](https://img.shields.io/badge/Linkedin-5865F2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/company/galaxeadynamics/posts/?feedView=all&viewAsMember=true)\n[![Discord](https://img.shields.io/badge/Discord-1890FF?style=for-the-badge&logo=discord)](https://discord.gg/hB6BuUWZZA)\n\n## Key Features\n- **500+ hours** of real-world mobile manipulation data.\n- All data collected using **one uniform robotic embodiment** (R1-Lite) for consistency.\n- Fine-grained **subtask language annotations** (bilingual Chinese/English).\n- Covers **residential**, **kitchen**, **retail**, and **office** settings.\n- Dataset in **LeRobot v2.1** format.\n\n## Dataset Structure\n\nThe dataset is organized as **227 task-level tar.gz archives** under the `lerobot/` directory. Each archive contains a self-contained LeRobot dataset for one task:\n\n```\nlerobot/\n\u251c\u2500\u2500 Adjust_The_Air_Conditioner_Temperature_20250711_006.tar.gz\n\u251c\u2500\u2500 Arrange_Fruits_20250819_011.tar.gz\n\u251c\u2500\u2500 Clean_The_Mirror_20250714_006.tar.gz\n\u251c\u2500\u2500 ...\n\u2514\u2500\u2500 Wipe_The_Sewage_Stains_With_A_Ground_Cloth_20250801_012.tar.gz\n```\n\nAfter extracting a task archive, the directory follows the standard LeRobot v2.1 layout:\n\n```\n<task_name>/\n\u251c\u2500\u2500 meta/\n\u2502   \u251c\u2500\u2500 info.json              # Dataset metadata (features, fps, splits, etc.)\n\u2502   \u251c\u2500\u2500 episodes.jsonl         # Per-episode info (tasks, length, source file)\n\u2502   \u2514\u2500\u2500 episodes_stats.jsonl   # Per-episode statistics\n\u251c\u2500\u2500 data/\n\u2502   \u2514\u2500\u2500 chunk-000/\n\u2502       \u251c\u2500\u2500 episode_000000.parquet\n\u2502       \u251c\u2500\u2500 episode_000001.parquet\n\u2502       \u2514\u2500\u2500 ...\n\u2514\u2500\u2500 videos/\n    \u2514\u2500\u2500 chunk-000/\n        \u251c\u2500\u2500 observation.images.head_rgb/\n        \u2502   \u251c\u2500\u2500 episode_000000.mp4\n        \u2502   \u2514\u2500\u2500 ...\n        \u251c\u2500\u2500 observation.images.head_right_rgb/\n        \u251c\u2500\u2500 observation.images.left_wrist_rgb/\n        \u2514\u2500\u2500 observation.images.right_wrist_rgb/\n```\n\n## LeRobot Dataset Schema\n\nA detailed schema is available in [lerobot_info.json](https://huggingface.co/datasets/OpenGalaxea/Galaxea-Open-World-Dataset/blob/main/lerobot_info.json). Below is a summary of all features:\n\n### Observations\n\n| Feature | Dtype | Shape | Description |\n|---|---|---|---|\n| `observation.ima"
+    }
+  }
+}

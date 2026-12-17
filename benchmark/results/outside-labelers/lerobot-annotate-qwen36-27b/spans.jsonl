@@ -1,0 +1,658 @@
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "pick up the letter b", "start": 0.0, "end": 6.5}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "place the letter b", "start": 6.5, "end": 10.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "pick up the first letter a", "start": 10.0, "end": 13.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "place the first letter a", "start": 13.0, "end": 16.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "pick up the second letter a", "start": 16.0, "end": 19.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "place the second letter a", "start": 19.0, "end": 22.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "pick up the letter i", "start": 22.0, "end": 25.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "place the letter i", "start": 25.0, "end": 30.0}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "pick up the letter P", "start": 30.0, "end": 33.5}
+{"episode_id": "galaxea_002", "subset": "galaxea", "text": "place the letter P between A and I", "start": 33.5, "end": 43.70000076293945}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the food package in the right basket", "start": 0.0, "end": 4.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the blue spoon in the left basket", "start": 4.5, "end": 7.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the white spoon in the right basket", "start": 7.5, "end": 10.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the black cylindrical object in the left basket", "start": 10.5, "end": 14.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the small white rectangular object in the right basket", "start": 14.5, "end": 17.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the small white rectangular object in the left basket", "start": 17.5, "end": 20.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the small white rectangular object in the right basket", "start": 20.5, "end": 24.5}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the small white rectangular object in the left basket", "start": 24.5, "end": 30.0}
+{"episode_id": "galaxea_007", "subset": "galaxea", "text": "place the white packet in the black basket", "start": 30.0, "end": 35.400001525878906}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "place the red cup in the right basket", "start": 0.0, "end": 14.5}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "place the blue cloth in the left basket", "start": 14.5, "end": 20.0}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "place the yellow ball in the left basket", "start": 20.0, "end": 25.0}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "place the white bottle in the left basket", "start": 25.0, "end": 30.0}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "place the yellow ball in the right basket", "start": 30.0, "end": 34.5}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "pick up the white bottle", "start": 34.5, "end": 36.0}
+{"episode_id": "galaxea_009", "subset": "galaxea", "text": "place the white bottle in the right basket", "start": 36.0, "end": 40.0}
+{"episode_id": "galaxea_011", "subset": "galaxea", "text": "place the yellow food item in the right basket", "start": 0.0, "end": 10.0}
+{"episode_id": "galaxea_011", "subset": "galaxea", "text": "place the blue non-food item in the left basket", "start": 10.0, "end": 19.5}
+{"episode_id": "galaxea_011", "subset": "galaxea", "text": "place the yellow non-food item in the left basket", "start": 19.5, "end": 29.0}
+{"episode_id": "galaxea_013", "subset": "galaxea", "text": "pick up the blue cup", "start": 0.0, "end": 6.5}
+{"episode_id": "galaxea_013", "subset": "galaxea", "text": "place the blue cup in the left basket", "start": 6.5, "end": 12.5}
+{"episode_id": "galaxea_013", "subset": "galaxea", "text": "pick up the black bottle", "start": 12.5, "end": 16.5}
+{"episode_id": "galaxea_013", "subset": "galaxea", "text": "place the black bottle in the left basket", "start": 16.5, "end": 19.5}
+{"episode_id": "galaxea_013", "subset": "galaxea", "text": "pick up the red apple", "start": 19.5, "end": 22.0}
+{"episode_id": "galaxea_028", "subset": "galaxea", "text": "pick up the red test tube", "start": 0.0, "end": 16.0}
+{"episode_id": "galaxea_028", "subset": "galaxea", "text": "put the red test tube back in the rack", "start": 16.0, "end": 24.0}
+{"episode_id": "galaxea_028", "subset": "galaxea", "text": "pick up the clear test tube", "start": 24.0, "end": 33.5}
+{"episode_id": "galaxea_028", "subset": "galaxea", "text": "pick up the test tube with red pigment", "start": 33.5, "end": 34.5}
+{"episode_id": "galaxea_028", "subset": "galaxea", "text": "pour the red pigment into the container", "start": 34.5, "end": 36.0}
+{"episode_id": "galaxea_028", "subset": "galaxea", "text": "put the test tube on the table", "start": 36.0, "end": 38.5}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "pick up the red test tube", "start": 0.0, "end": 5.5}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "pour the red pigment into the container", "start": 5.5, "end": 7.5}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "put the red test tube back", "start": 7.5, "end": 10.0}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "pick up the blue test tube", "start": 10.0, "end": 14.5}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "pour the blue pigment into the container", "start": 14.5, "end": 17.5}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "put the blue test tube back", "start": 17.5, "end": 30.0}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "pick up the test tube with red pigment", "start": 30.0, "end": 31.399999618530273}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "pour the red pigment into the container", "start": 31.399999618530273, "end": 32.599998474121094}
+{"episode_id": "galaxea_033", "subset": "galaxea", "text": "put the test tube with red pigment on the table", "start": 32.599998474121094, "end": 34.70000076293945}
+{"episode_id": "galaxea_037", "subset": "galaxea", "text": "pick up the test tube with yellow pigment", "start": 0.0, "end": 6.5}
+{"episode_id": "galaxea_037", "subset": "galaxea", "text": "pour the yellow pigment into the beaker", "start": 6.5, "end": 14.5}
+{"episode_id": "galaxea_037", "subset": "galaxea", "text": "put the test tube with yellow pigment on the table", "start": 14.5, "end": 16.5}
+{"episode_id": "galaxea_037", "subset": "galaxea", "text": "pick up the test tube with red pigment", "start": 16.5, "end": 18.5}
+{"episode_id": "galaxea_039", "subset": "galaxea", "text": "pick up the test tube with yellow pigment", "start": 0.0, "end": 9.699999809265137}
+{"episode_id": "galaxea_039", "subset": "galaxea", "text": "pour the yellow pigment into the beaker", "start": 9.699999809265137, "end": 19.799999237060547}
+{"episode_id": "galaxea_039", "subset": "galaxea", "text": "put the test tube with yellow pigment back in the rack", "start": 19.799999237060547, "end": 24.899999618530273}
+{"episode_id": "galaxea_039", "subset": "galaxea", "text": "pick up the test tube with red pigment", "start": 24.899999618530273, "end": 42.5}
+{"episode_id": "galaxea_039", "subset": "galaxea", "text": "pick up the test tube with yellow pigment", "start": 42.5, "end": 51.29999923706055}
+{"episode_id": "galaxea_041", "subset": "galaxea", "text": "pick up the orange object", "start": 0.0, "end": 7.5}
+{"episode_id": "galaxea_041", "subset": "galaxea", "text": "put the orange object into the beaker", "start": 7.5, "end": 15.0}
+{"episode_id": "galaxea_041", "subset": "galaxea", "text": "pick up the yellow object", "start": 15.0, "end": 17.5}
+{"episode_id": "galaxea_041", "subset": "galaxea", "text": "put the yellow object into the beaker", "start": 17.5, "end": 27.200000762939453}
+{"episode_id": "galaxea_043", "subset": "galaxea", "text": "pick up the mouse", "start": 0.0, "end": 5.5}
+{"episode_id": "galaxea_043", "subset": "galaxea", "text": "place the mouse on the mouse pad", "start": 5.5, "end": 9.0}
+{"episode_id": "galaxea_045", "subset": "galaxea", "text": "pick up the cup", "start": 0.0, "end": 5.5}
+{"episode_id": "galaxea_045", "subset": "galaxea", "text": "pour the liquid into the bowl", "start": 5.5, "end": 8.5}
+{"episode_id": "galaxea_045", "subset": "galaxea", "text": "put the cup on the table", "start": 8.5, "end": 12.5}
+{"episode_id": "galaxea_047", "subset": "galaxea", "text": "pick up the cup", "start": 0.0, "end": 3.9000000953674316}
+{"episode_id": "galaxea_047", "subset": "galaxea", "text": "pour the powder into the tray", "start": 3.9000000953674316, "end": 9.399999618530273}
+{"episode_id": "galaxea_047", "subset": "galaxea", "text": "put the cup back", "start": 9.399999618530273, "end": 13.300000190734863}
+{"episode_id": "galaxea_049", "subset": "galaxea", "text": "pick up the blue cup", "start": 0.0, "end": 7.0}
+{"episode_id": "galaxea_049", "subset": "galaxea", "text": "pour the contents into the pink bowl", "start": 7.0, "end": 8.5}
+{"episode_id": "galaxea_049", "subset": "galaxea", "text": "put the blue cup on the table", "start": 8.5, "end": 13.0}
+{"episode_id": "galaxea_050", "subset": "galaxea", "text": "pick up the grey cup", "start": 0.0, "end": 5.900000095367432}
+{"episode_id": "galaxea_050", "subset": "galaxea", "text": "pour the solid into the blue bowl", "start": 5.900000095367432, "end": 8.800000190734863}
+{"episode_id": "galaxea_050", "subset": "galaxea", "text": "put the cup back on the table", "start": 8.800000190734863, "end": 12.800000190734863}
+{"episode_id": "galaxea_052", "subset": "galaxea", "text": "pick up the blue cup", "start": 0.0, "end": 3.5}
+{"episode_id": "galaxea_052", "subset": "galaxea", "text": "pour water into the white cup", "start": 3.5, "end": 4.5}
+{"episode_id": "galaxea_052", "subset": "galaxea", "text": "pour water into the second blue cup", "start": 4.5, "end": 6.5}
+{"episode_id": "galaxea_052", "subset": "galaxea", "text": "put the blue cup back on the table", "start": 6.5, "end": 13.399999618530273}
+{"episode_id": "galaxea_058", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 3.5}
+{"episode_id": "galaxea_058", "subset": "galaxea", "text": "place the banana in the bowl", "start": 3.5, "end": 11.600000381469727}
+{"episode_id": "galaxea_060", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 3.9000000953674316}
+{"episode_id": "galaxea_060", "subset": "galaxea", "text": "place the banana on the brown plate", "start": 3.9000000953674316, "end": 6.400000095367432}
+{"episode_id": "galaxea_062", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 5.5}
+{"episode_id": "galaxea_062", "subset": "galaxea", "text": "place the banana on the dish", "start": 5.5, "end": 10.5}
+{"episode_id": "galaxea_065", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 2.4000000953674316}
+{"episode_id": "galaxea_065", "subset": "galaxea", "text": "place the banana on the gray plate", "start": 2.4000000953674316, "end": 4.300000190734863}
+{"episode_id": "galaxea_067", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 4.5}
+{"episode_id": "galaxea_067", "subset": "galaxea", "text": "place the banana in the pink bowl", "start": 4.5, "end": 6.5}
+{"episode_id": "galaxea_069", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 3.5}
+{"episode_id": "galaxea_069", "subset": "galaxea", "text": "place the banana in the cup", "start": 3.5, "end": 8.0}
+{"episode_id": "galaxea_071", "subset": "galaxea", "text": "pick up the banana", "start": 0.0, "end": 2.0}
+{"episode_id": "galaxea_071", "subset": "galaxea", "text": "place the banana in the basket", "start": 2.0, "end": 4.199999809265137}
+{"episode_id": "galaxea_073", "subset": "galaxea", "text": "open the red drawer", "start": 0.0, "end": 7.0}
+{"episode_id": "galaxea_073", "subset": "galaxea", "text": "close the red drawer", "start": 7.0, "end": 14.699999809265137}
+{"episode_id": "galaxea_075", "subset": "galaxea", "text": "open the yellow drawer", "start": 0.0, "end": 3.4000000953674316}
+{"episode_id": "galaxea_075", "subset": "galaxea", "text": "close the yellow drawer", "start": 3.4000000953674316, "end": 7.400000095367432}
+{"episode_id": "galaxea_075", "subset": "galaxea", "text": "open the yellow drawer", "start": 7.400000095367432, "end": 11.300000190734863}
+{"episode_id": "galaxea_075", "subset": "galaxea", "text": "close the yellow drawer", "start": 11.300000190734863, "end": 13.300000190734863}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the white shelf", "start": 0.0, "end": 30.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the left side of the shelf", "start": 30.0, "end": 40.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the center of the shelf", "start": 40.0, "end": 49.5}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the right side of the shelf", "start": 49.5, "end": 60.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the top shelf", "start": 60.0, "end": 65.0999984741211}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the second shelf", "start": 65.0999984741211, "end": 67.5999984741211}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the top shelf", "start": 67.5999984741211, "end": 70.19999694824219}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the second shelf", "start": 70.19999694824219, "end": 72.69999694824219}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the top shelf", "start": 72.69999694824219, "end": 75.19999694824219}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the second shelf", "start": 75.19999694824219, "end": 77.80000305175781}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the top shelf", "start": 77.80000305175781, "end": 80.30000305175781}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the second shelf", "start": 80.30000305175781, "end": 82.9000015258789}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the top shelf", "start": 82.9000015258789, "end": 85.4000015258789}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the second shelf", "start": 85.4000015258789, "end": 88.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the top shelf", "start": 88.0, "end": 90.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the shelf near the blue bowl", "start": 90.0, "end": 100.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the shelf near the glasses", "start": 100.0, "end": 107.5}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the shelf near the blue bowl", "start": 107.5, "end": 112.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the shelf between the bowl and figurine", "start": 112.0, "end": 120.0}
+{"episode_id": "homer_5", "subset": "homer", "text": "wipe the white shelf with a cloth", "start": 120.0, "end": 129.3000030517578}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the countertop", "start": 0.0, "end": 17.799999237060547}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the stovetop", "start": 17.799999237060547, "end": 25.399999618530273}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the dining table", "start": 25.399999618530273, "end": 30.0}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the table with a cloth", "start": 30.0, "end": 44.20000076293945}
+{"episode_id": "homer_10", "subset": "homer", "text": "reposition the placemat", "start": 44.20000076293945, "end": 45.79999923706055}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the table with a cloth", "start": 45.79999923706055, "end": 60.0}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the countertop", "start": 60.0, "end": 90.0}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the table with the cloth", "start": 90.0, "end": 110.30000305175781}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the stovetop with the cloth", "start": 110.30000305175781, "end": 120.0}
+{"episode_id": "homer_10", "subset": "homer", "text": "wipe the stovetop with a cloth", "start": 120.0, "end": 120.69999694824219}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw a circle", "start": 0.0, "end": 20.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw radiating lines", "start": 20.0, "end": 25.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw a horizontal line", "start": 25.0, "end": 28.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw a rectangular shape", "start": 28.0, "end": 30.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw vertical wavy lines", "start": 30.0, "end": 49.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw horizontal line", "start": 49.0, "end": 60.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the base line", "start": 60.0, "end": 70.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the sun", "start": 70.0, "end": 79.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the waves", "start": 79.0, "end": 90.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the sun", "start": 90.0, "end": 91.5}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the cloud", "start": 91.5, "end": 93.5}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the palm tree", "start": 93.5, "end": 100.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the shoreline", "start": 100.0, "end": 109.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw the ocean waves", "start": 109.0, "end": 120.0}
+{"episode_id": "homer_7", "subset": "homer", "text": "draw a beach and ocean scene", "start": 120.0, "end": 139.6999969482422}
+{"episode_id": "homer_7", "subset": "homer", "text": "lift pencil away from paper", "start": 139.6999969482422, "end": 143.6999969482422}
+{"episode_id": "homer_3", "subset": "homer", "text": "pour powder into the bowl", "start": 0.0, "end": 12.199999809265137}
+{"episode_id": "homer_3", "subset": "homer", "text": "pour liquid into the bowl", "start": 12.199999809265137, "end": 20.299999237060547}
+{"episode_id": "homer_3", "subset": "homer", "text": "stir the mixture", "start": 20.299999237060547, "end": 30.0}
+{"episode_id": "homer_3", "subset": "homer", "text": "stir the liquid in the bowl", "start": 30.0, "end": 60.0}
+{"episode_id": "homer_3", "subset": "homer", "text": "stir contents in a bowl", "start": 60.0, "end": 90.0}
+{"episode_id": "homer_3", "subset": "homer", "text": "stir contents in a bowl", "start": 90.0, "end": 120.0}
+{"episode_id": "homer_3", "subset": "homer", "text": "stir the contents in the bowl", "start": 120.0, "end": 137.3000030517578}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the first jar", "start": 0.0, "end": 2.4000000953674316}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the first jar", "start": 2.4000000953674316, "end": 5.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the second jar", "start": 5.5, "end": 12.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the second jar", "start": 12.5, "end": 17.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the third jar", "start": 17.5, "end": 24.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the third jar", "start": 24.5, "end": 30.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the small glass jar", "start": 30.0, "end": 32.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the small glass jar", "start": 32.5, "end": 34.599998474121094}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the black bottle", "start": 34.599998474121094, "end": 36.099998474121094}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the black bottle", "start": 36.099998474121094, "end": 42.20000076293945}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the black bottle", "start": 42.20000076293945, "end": 49.79999923706055}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the large plastic jar", "start": 49.79999923706055, "end": 52.400001525878906}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the large plastic jar", "start": 52.400001525878906, "end": 60.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the orange lid", "start": 60.0, "end": 62.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "stir the contents with the scoop", "start": 62.5, "end": 66.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the orange lid", "start": 66.5, "end": 69.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "shake the jar", "start": 69.5, "end": 72.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "put the jar on the table", "start": 72.5, "end": 75.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the green lid jar", "start": 75.5, "end": 79.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the green lid", "start": 79.5, "end": 82.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "stir the contents with the spoon", "start": 82.5, "end": 87.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the green lid", "start": 87.5, "end": 90.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the white jar", "start": 90.0, "end": 95.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the white jar on the tray", "start": 95.0, "end": 97.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the small jar", "start": 97.5, "end": 102.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the small jar on the tray", "start": 102.5, "end": 105.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "open the small jar", "start": 105.0, "end": 107.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "inspect the small jar", "start": 107.5, "end": 110.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "close the small jar", "start": 110.0, "end": 112.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the small jar on the tray", "start": 112.5, "end": 115.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the second small jar", "start": 115.0, "end": 117.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the second small jar on the tray", "start": 117.5, "end": 120.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the first jar", "start": 120.0, "end": 121.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the first jar on the tray", "start": 121.5, "end": 122.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the second jar", "start": 122.5, "end": 124.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the second jar on the tray", "start": 124.5, "end": 125.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the third jar", "start": 125.0, "end": 127.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the third jar on the tray", "start": 127.0, "end": 128.0}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the fourth jar", "start": 128.0, "end": 129.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "place the fourth jar on the tray", "start": 129.5, "end": 130.5}
+{"episode_id": "homer_11", "subset": "homer", "text": "pick up the fifth jar", "start": 130.5, "end": 131.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the blue tub", "start": 0.0, "end": 2.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the blue tub", "start": 2.5, "end": 7.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the blue tub", "start": 7.5, "end": 11.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the red jar", "start": 11.5, "end": 14.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the red jar", "start": 14.5, "end": 17.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the red jar", "start": 17.5, "end": 20.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the black jar", "start": 20.5, "end": 24.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the black jar", "start": 24.5, "end": 27.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the black jar", "start": 27.5, "end": 30.0}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the pink container", "start": 30.0, "end": 33.599998474121094}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the pink container", "start": 33.599998474121094, "end": 34.70000076293945}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the pink container", "start": 34.70000076293945, "end": 36.099998474121094}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the blue container", "start": 36.099998474121094, "end": 39.599998474121094}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the blue container", "start": 39.599998474121094, "end": 42.20000076293945}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the blue container", "start": 42.20000076293945, "end": 46.79999923706055}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the silver container", "start": 46.79999923706055, "end": 51.400001525878906}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the silver container", "start": 51.400001525878906, "end": 54.0}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the silver container", "start": 54.0, "end": 60.0}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the pink bottle", "start": 60.0, "end": 61.400001525878906}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the pink bottle", "start": 61.400001525878906, "end": 64.5999984741211}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the pink bottle", "start": 64.5999984741211, "end": 67.0999984741211}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the pink bottle", "start": 67.0999984741211, "end": 71.69999694824219}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the green bottle", "start": 71.69999694824219, "end": 73.19999694824219}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the green bottle", "start": 73.19999694824219, "end": 76.69999694824219}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the green bottle", "start": 76.69999694824219, "end": 79.80000305175781}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the green bottle", "start": 79.80000305175781, "end": 83.9000015258789}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the blue container", "start": 83.9000015258789, "end": 85.4000015258789}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the blue container", "start": 85.4000015258789, "end": 87.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the blue container", "start": 87.5, "end": 89.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the blue container", "start": 89.5, "end": 92.4000015258789}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the blue rectangular container", "start": 92.4000015258789, "end": 94.69999694824219}
+{"episode_id": "homer_12", "subset": "homer", "text": "place the blue rectangular container on the table", "start": 94.69999694824219, "end": 95.9000015258789}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the pink cylindrical container", "start": 95.9000015258789, "end": 97.0999984741211}
+{"episode_id": "homer_12", "subset": "homer", "text": "place the pink cylindrical container on the table", "start": 97.0999984741211, "end": 101.69999694824219}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the grey cylindrical container", "start": 101.69999694824219, "end": 104.69999694824219}
+{"episode_id": "homer_12", "subset": "homer", "text": "place the grey cylindrical container on the table", "start": 104.69999694824219, "end": 107.80000305175781}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the large red jar", "start": 107.80000305175781, "end": 113.9000015258789}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the large red jar", "start": 113.9000015258789, "end": 117.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the white cylindrical container", "start": 117.5, "end": 120.0}
+{"episode_id": "homer_12", "subset": "homer", "text": "open the silver jar", "start": 120.0, "end": 121.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "inspect the silver jar", "start": 121.5, "end": 122.5}
+{"episode_id": "homer_12", "subset": "homer", "text": "close the silver jar", "start": 122.5, "end": 124.0}
+{"episode_id": "homer_12", "subset": "homer", "text": "pick up the white bottle", "start": 124.0, "end": 124.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "unfold and smooth the white cloth", "start": 0.0, "end": 10.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the bottom edge of the cloth up", "start": 10.0, "end": 14.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the top edge of the cloth down", "start": 14.5, "end": 19.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the left side of the cloth in", "start": 19.5, "end": 22.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the right side of the cloth in", "start": 22.5, "end": 24.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the cloth in half", "start": 24.5, "end": 27.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "pick up the folded cloth", "start": 27.5, "end": 29.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "place the folded cloth on the right", "start": 29.0, "end": 30.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "unfold the fabric", "start": 30.0, "end": 40.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the left side of the fabric", "start": 40.0, "end": 45.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the right side of the fabric", "start": 45.0, "end": 50.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the bottom edge of the fabric", "start": 50.0, "end": 55.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the top edge of the fabric", "start": 55.0, "end": 58.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "lift the folded fabric", "start": 58.0, "end": 60.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "shake out the patterned cloth", "start": 60.0, "end": 62.400001525878906}
+{"episode_id": "homer_15", "subset": "homer", "text": "pick up the teal garment", "start": 62.400001525878906, "end": 65.80000305175781}
+{"episode_id": "homer_15", "subset": "homer", "text": "stretch the garment horizontally", "start": 65.80000305175781, "end": 71.9000015258789}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the bottom edge upwards", "start": 71.9000015258789, "end": 79.80000305175781}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the left side inwards", "start": 79.80000305175781, "end": 82.4000015258789}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the right side inwards", "start": 82.4000015258789, "end": 88.4000015258789}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the bottom edge upwards", "start": 88.4000015258789, "end": 90.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "press the blue pillow", "start": 90.0, "end": 95.9000015258789}
+{"episode_id": "homer_15", "subset": "homer", "text": "remove the blue pillow", "start": 95.9000015258789, "end": 100.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "place the striped cloth", "start": 100.0, "end": 103.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "unfold the striped cloth", "start": 103.0, "end": 109.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the striped cloth", "start": 109.0, "end": 112.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the striped cloth", "start": 112.0, "end": 115.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the striped cloth", "start": 115.0, "end": 117.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "press the folded cloth", "start": 117.0, "end": 120.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the top edge of the cloth down", "start": 120.0, "end": 122.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the bottom edge of the cloth up", "start": 122.5, "end": 124.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the cloth in half lengthwise", "start": 124.5, "end": 126.0}
+{"episode_id": "homer_15", "subset": "homer", "text": "fold the cloth in half again", "start": 126.0, "end": 127.5}
+{"episode_id": "homer_15", "subset": "homer", "text": "hold the folded cloth", "start": 127.5, "end": 132.1999969482422}
+{"episode_id": "homer_50", "subset": "homer", "text": "assemble the black and yellow plastic components", "start": 0.0, "end": 8.100000381469727}
+{"episode_id": "homer_50", "subset": "homer", "text": "tighten the first screw with the green screwdriver", "start": 8.100000381469727, "end": 17.799999237060547}
+{"episode_id": "homer_50", "subset": "homer", "text": "tighten the second screw with the green screwdriver", "start": 17.799999237060547, "end": 26.399999618530273}
+{"episode_id": "homer_50", "subset": "homer", "text": "adjust the assembled toy", "start": 26.399999618530273, "end": 30.0}
+{"episode_id": "homer_50", "subset": "homer", "text": "tighten first screw on truck", "start": 30.0, "end": 34.5}
+{"episode_id": "homer_50", "subset": "homer", "text": "tighten second screw on truck", "start": 34.5, "end": 36.900001525878906}
+{"episode_id": "homer_50", "subset": "homer", "text": "tighten third screw on truck", "start": 36.900001525878906, "end": 39.400001525878906}
+{"episode_id": "homer_50", "subset": "homer", "text": "tighten fourth screw on truck", "start": 39.400001525878906, "end": 46.29999923706055}
+{"episode_id": "homer_1", "subset": "homer", "text": "pick up the pitcher", "start": 0.0, "end": 10.5}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the tall glass", "start": 10.5, "end": 12.5}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the wine glass", "start": 12.5, "end": 17.5}
+{"episode_id": "homer_1", "subset": "homer", "text": "put the pitcher on the table", "start": 17.5, "end": 30.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "hold pitcher and glass", "start": 30.0, "end": 58.5}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the glass", "start": 58.5, "end": 60.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "pick up the pitcher", "start": 60.0, "end": 62.5}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the tall glass", "start": 62.5, "end": 67.0999984741211}
+{"episode_id": "homer_1", "subset": "homer", "text": "put the pitcher on the table", "start": 67.0999984741211, "end": 69.69999694824219}
+{"episode_id": "homer_1", "subset": "homer", "text": "pick up the pitcher", "start": 69.69999694824219, "end": 72.69999694824219}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the wine glass", "start": 72.69999694824219, "end": 79.80000305175781}
+{"episode_id": "homer_1", "subset": "homer", "text": "put the pitcher on the table", "start": 79.80000305175781, "end": 82.9000015258789}
+{"episode_id": "homer_1", "subset": "homer", "text": "pick up the pitcher", "start": 82.9000015258789, "end": 85.4000015258789}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the wine glass", "start": 85.4000015258789, "end": 90.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the glass", "start": 90.0, "end": 120.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the tall glass", "start": 120.0, "end": 134.1999969482422}
+{"episode_id": "homer_1", "subset": "homer", "text": "place the pitcher on the table", "start": 134.1999969482422, "end": 137.8000030517578}
+{"episode_id": "homer_1", "subset": "homer", "text": "pick up the pitcher", "start": 137.8000030517578, "end": 140.39999389648438}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the wine glass", "start": 140.39999389648438, "end": 142.39999389648438}
+{"episode_id": "homer_1", "subset": "homer", "text": "place the pitcher on the table", "start": 142.39999389648438, "end": 144.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "adjust the wine glass", "start": 144.0, "end": 150.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "pick up the pitcher", "start": 150.0, "end": 155.0}
+{"episode_id": "homer_1", "subset": "homer", "text": "pour water into the tall glass", "start": 155.0, "end": 157.5}
+{"episode_id": "homer_1", "subset": "homer", "text": "put the pitcher on the table", "start": 157.5, "end": 161.0}
+{"episode_id": "homer_29", "subset": "homer", "text": "pick up the knife", "start": 0.0, "end": 4.5}
+{"episode_id": "homer_29", "subset": "homer", "text": "chop the onion", "start": 4.5, "end": 30.0}
+{"episode_id": "homer_29", "subset": "homer", "text": "chop the onion", "start": 30.0, "end": 33.5}
+{"episode_id": "homer_29", "subset": "homer", "text": "move the knife away", "start": 33.5, "end": 40.0}
+{"episode_id": "homer_29", "subset": "homer", "text": "chop the onion", "start": 40.0, "end": 60.0}
+{"episode_id": "homer_29", "subset": "homer", "text": "chop the onion", "start": 60.0, "end": 74.4000015258789}
+{"episode_id": "homer_29", "subset": "homer", "text": "lift the cutting board", "start": 74.4000015258789, "end": 76.5999984741211}
+{"episode_id": "homer_29", "subset": "homer", "text": "scrape the onion into the bowl", "start": 76.5999984741211, "end": 82.19999694824219}
+{"episode_id": "homer_29", "subset": "homer", "text": "place the cutting board on the counter", "start": 82.19999694824219, "end": 83.30000305175781}
+{"episode_id": "homer_29", "subset": "homer", "text": "wipe the cutting board", "start": 83.30000305175781, "end": 84.80000305175781}
+{"episode_id": "homer_56", "subset": "homer", "text": "pick up the cloth", "start": 0.0, "end": 4.5}
+{"episode_id": "homer_56", "subset": "homer", "text": "stretch the cloth", "start": 4.5, "end": 12.5}
+{"episode_id": "homer_56", "subset": "homer", "text": "place the cloth on the table", "start": 12.5, "end": 15.5}
+{"episode_id": "homer_56", "subset": "homer", "text": "smooth the cloth", "start": 15.5, "end": 18.0}
+{"episode_id": "homer_56", "subset": "homer", "text": "fold the bottom edge up", "start": 18.0, "end": 21.5}
+{"episode_id": "homer_56", "subset": "homer", "text": "fold the top edge down", "start": 21.5, "end": 25.0}
+{"episode_id": "homer_56", "subset": "homer", "text": "fold the left side inward", "start": 25.0, "end": 28.0}
+{"episode_id": "homer_56", "subset": "homer", "text": "fold the right side inward", "start": 28.0, "end": 30.0}
+{"episode_id": "homer_56", "subset": "homer", "text": "smooth the fabric", "start": 30.0, "end": 40.0}
+{"episode_id": "homer_56", "subset": "homer", "text": "roll the fabric", "start": 40.0, "end": 53.0}
+{"episode_id": "homer_56", "subset": "homer", "text": "release the fabric", "start": 53.0, "end": 55.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "pick up the green glass", "start": 0.0, "end": 10.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "wash the green glass", "start": 10.0, "end": 30.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "scrub the glass with the sponge", "start": 30.0, "end": 54.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "place the glass in the drying rack", "start": 54.0, "end": 60.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "wash the glass", "start": 60.0, "end": 90.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "scrub the first glass", "start": 90.0, "end": 106.5}
+{"episode_id": "homer_9", "subset": "homer", "text": "place the first glass in the sink", "start": 106.5, "end": 109.5}
+{"episode_id": "homer_9", "subset": "homer", "text": "pick up the second glass", "start": 109.5, "end": 111.5}
+{"episode_id": "homer_9", "subset": "homer", "text": "scrub the second glass", "start": 111.5, "end": 120.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "wash the first glass", "start": 120.0, "end": 130.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "place the first glass in the drying rack", "start": 130.0, "end": 133.5}
+{"episode_id": "homer_9", "subset": "homer", "text": "pick up the second glass", "start": 133.5, "end": 134.5}
+{"episode_id": "homer_9", "subset": "homer", "text": "wash the second glass", "start": 134.5, "end": 140.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "place the second glass in the drying rack", "start": 140.0, "end": 150.0}
+{"episode_id": "homer_9", "subset": "homer", "text": "wash the glass in the sink", "start": 150.0, "end": 168.39999389648438}
+{"episode_id": "homer_9", "subset": "homer", "text": "place the glass in the drying rack", "start": 168.39999389648438, "end": 170.89999389648438}
+{"episode_id": "homer_2", "subset": "homer", "text": "wet the sponge", "start": 0.0, "end": 2.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "scrub the white bowl", "start": 2.5, "end": 12.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "rinse the sponge", "start": 12.0, "end": 14.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "scrub the white bowl", "start": 14.5, "end": 17.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "rinse the sponge", "start": 17.5, "end": 20.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "scrub the black bowl", "start": 20.0, "end": 22.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "rinse the sponge", "start": 22.5, "end": 25.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "scrub the black bowl", "start": 25.0, "end": 27.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "rinse the sponge", "start": 27.5, "end": 30.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the glass jar", "start": 30.0, "end": 47.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "put the glass jar in the sink", "start": 47.5, "end": 48.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the black mug", "start": 48.5, "end": 60.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the black mug", "start": 60.0, "end": 61.400001525878906}
+{"episode_id": "homer_2", "subset": "homer", "text": "scrub the sink basin", "start": 61.400001525878906, "end": 63.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the small glass jar", "start": 63.0, "end": 65.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the brown bowl", "start": 65.0, "end": 70.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the clear glass", "start": 70.0, "end": 78.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white bowl", "start": 78.0, "end": 82.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the dark bowl", "start": 82.0, "end": 88.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white bowl", "start": 88.0, "end": 90.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white bowl", "start": 90.0, "end": 100.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "put the white bowl in the sink", "start": 100.0, "end": 102.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the clear glass bowl", "start": 102.0, "end": 115.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "put the clear glass bowl in the sink", "start": 115.0, "end": 117.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white ladle", "start": 117.0, "end": 120.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white bowl", "start": 120.0, "end": 134.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the orange object", "start": 134.0, "end": 137.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the black utensil", "start": 137.5, "end": 141.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white ladle", "start": 141.5, "end": 144.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the white spoon", "start": 144.5, "end": 147.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the red utensil", "start": 147.5, "end": 150.0}
+{"episode_id": "homer_2", "subset": "homer", "text": "rinse the utensil", "start": 150.0, "end": 151.5}
+{"episode_id": "homer_2", "subset": "homer", "text": "wash the lid", "start": 151.5, "end": 154.10000610351562}
+{"episode_id": "homer_40", "subset": "homer", "text": "spray the table", "start": 0.0, "end": 4.0}
+{"episode_id": "homer_40", "subset": "homer", "text": "wipe the table", "start": 4.0, "end": 28.5}
+{"episode_id": "homer_40", "subset": "homer", "text": "fold the cloth", "start": 28.5, "end": 30.0}
+{"episode_id": "homer_40", "subset": "homer", "text": "wipe the dining table", "start": 30.0, "end": 59.5}
+{"episode_id": "homer_40", "subset": "homer", "text": "put the spray bottle on the table", "start": 59.5, "end": 61.400001525878906}
+{"episode_id": "homer_33", "subset": "homer", "text": "pick up the onion", "start": 0.0, "end": 6.0}
+{"episode_id": "homer_33", "subset": "homer", "text": "slice off the top of the onion", "start": 6.0, "end": 11.5}
+{"episode_id": "homer_33", "subset": "homer", "text": "place the onion tip on the cutting board", "start": 11.5, "end": 12.5}
+{"episode_id": "homer_33", "subset": "homer", "text": "slice off the root end of the onion", "start": 12.5, "end": 19.5}
+{"episode_id": "homer_33", "subset": "homer", "text": "place the onion root on the cutting board", "start": 19.5, "end": 20.5}
+{"episode_id": "homer_33", "subset": "homer", "text": "peel the onion skin", "start": 20.5, "end": 30.0}
+{"episode_id": "homer_33", "subset": "homer", "text": "cut the onion in half", "start": 30.0, "end": 48.0}
+{"episode_id": "homer_33", "subset": "homer", "text": "place the onion on the cutting board", "start": 48.0, "end": 50.0}
+{"episode_id": "homer_33", "subset": "homer", "text": "slice the onion vertically", "start": 50.0, "end": 60.0}
+{"episode_id": "homer_33", "subset": "homer", "text": "slice the onion", "start": 60.0, "end": 72.0999984741211}
+{"episode_id": "homer_37", "subset": "homer", "text": "chop the left tomato into dices", "start": 0.0, "end": 30.0}
+{"episode_id": "homer_37", "subset": "homer", "text": "chop the tomato into dices", "start": 30.0, "end": 60.0}
+{"episode_id": "homer_37", "subset": "homer", "text": "chop the tomato", "start": 60.0, "end": 64.5}
+{"episode_id": "homer_37", "subset": "homer", "text": "chop the tomato", "start": 64.5, "end": 66.0}
+{"episode_id": "homer_38", "subset": "homer", "text": "pick up the stack of plates", "start": 0.0, "end": 2.5}
+{"episode_id": "homer_38", "subset": "homer", "text": "place the stack of plates on the table", "start": 2.5, "end": 10.0}
+{"episode_id": "homer_38", "subset": "homer", "text": "separate the plates on the table", "start": 10.0, "end": 22.799999237060547}
+{"episode_id": "homer_38", "subset": "homer", "text": "pick up the glasses", "start": 22.799999237060547, "end": 25.399999618530273}
+{"episode_id": "homer_38", "subset": "homer", "text": "place the glasses on the table", "start": 25.399999618530273, "end": 30.0}
+{"episode_id": "homer_38", "subset": "homer", "text": "adjust the drinking glasses", "start": 30.0, "end": 33.5}
+{"episode_id": "homer_38", "subset": "homer", "text": "adjust the white plates", "start": 33.5, "end": 47.5}
+{"episode_id": "homer_38", "subset": "homer", "text": "open the drawer", "start": 47.5, "end": 50.0}
+{"episode_id": "homer_38", "subset": "homer", "text": "pick up a fork", "start": 50.0, "end": 55.0}
+{"episode_id": "homer_38", "subset": "homer", "text": "pick up a second fork", "start": 55.0, "end": 60.0}
+{"episode_id": "homer_38", "subset": "homer", "text": "pick up silverware from drawer", "start": 60.0, "end": 70.69999694824219}
+{"episode_id": "homer_38", "subset": "homer", "text": "place silverware on left side of plate", "start": 70.69999694824219, "end": 77.80000305175781}
+{"episode_id": "homer_38", "subset": "homer", "text": "place silverware on right side of plate", "start": 77.80000305175781, "end": 83.9000015258789}
+{"episode_id": "homer_38", "subset": "homer", "text": "place spoon above plate", "start": 83.9000015258789, "end": 90.5999984741211}
+{"episode_id": "homer_39", "subset": "homer", "text": "pick up the spray bottle", "start": 0.0, "end": 1.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "spray the countertop", "start": 1.5, "end": 3.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "put the spray bottle on the counter", "start": 3.5, "end": 5.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "pick up the cloth", "start": 5.5, "end": 7.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "wipe the countertop", "start": 7.5, "end": 15.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "put the cloth on the counter", "start": 15.0, "end": 17.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "pick up the metal bowl", "start": 17.5, "end": 20.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "put the metal bowl in the sink", "start": 20.0, "end": 22.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "pick up the sponge", "start": 22.5, "end": 25.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "scrub the metal bowl", "start": 25.0, "end": 27.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "put the sponge on the counter", "start": 27.5, "end": 28.5}
+{"episode_id": "homer_39", "subset": "homer", "text": "pick up the metal bowl", "start": 28.5, "end": 30.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "wipe the countertop", "start": 30.0, "end": 49.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "wipe the stovetop", "start": 49.0, "end": 55.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "wipe the backsplash", "start": 55.0, "end": 60.0}
+{"episode_id": "homer_39", "subset": "homer", "text": "spray the countertop", "start": 60.0, "end": 61.0}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the top surface of the nightstand", "start": 0.0, "end": 22.399999618530273}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the front face of the nightstand", "start": 22.399999618530273, "end": 24.5}
+{"episode_id": "homer_4", "subset": "homer", "text": "open the top drawer", "start": 24.5, "end": 27.5}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the interior of the drawer", "start": 27.5, "end": 30.0}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the inside of the drawer", "start": 30.0, "end": 46.29999923706055}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the top of the furniture", "start": 46.29999923706055, "end": 54.900001525878906}
+{"episode_id": "homer_4", "subset": "homer", "text": "manipulate the cloth", "start": 54.900001525878906, "end": 60.0}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the top surface of the nightstand", "start": 60.0, "end": 70.0}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the front of the nightstand", "start": 70.0, "end": 79.5}
+{"episode_id": "homer_4", "subset": "homer", "text": "manipulate the cloth", "start": 79.5, "end": 87.5}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the top surface of the nightstand", "start": 87.5, "end": 90.0}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the table surface", "start": 90.0, "end": 120.0}
+{"episode_id": "homer_4", "subset": "homer", "text": "wipe the table with a cloth", "start": 120.0, "end": 129.89999389648438}
+{"episode_id": "homer_41", "subset": "homer", "text": "pick up the water bottles", "start": 0.0, "end": 10.0}
+{"episode_id": "homer_41", "subset": "homer", "text": "place the water bottles on the stove", "start": 10.0, "end": 17.5}
+{"episode_id": "homer_41", "subset": "homer", "text": "pick up the water bottles", "start": 17.5, "end": 20.5}
+{"episode_id": "homer_41", "subset": "homer", "text": "place the water bottles on the stove", "start": 20.5, "end": 27.5}
+{"episode_id": "homer_41", "subset": "homer", "text": "pick up the water bottles", "start": 27.5, "end": 30.0}
+{"episode_id": "homer_41", "subset": "homer", "text": "pick up the red bottle", "start": 30.0, "end": 40.0}
+{"episode_id": "homer_41", "subset": "homer", "text": "pour the red liquid into the pan", "start": 40.0, "end": 45.0}
+{"episode_id": "homer_41", "subset": "homer", "text": "place the red bottle on the stove", "start": 45.0, "end": 54.20000076293945}
+{"episode_id": "homer_48", "subset": "homer", "text": "pick up the green container", "start": 0.0, "end": 3.5}
+{"episode_id": "homer_48", "subset": "homer", "text": "put the green container on the cutting board", "start": 3.5, "end": 7.5}
+{"episode_id": "homer_48", "subset": "homer", "text": "place the green container in the dish rack", "start": 7.5, "end": 12.5}
+{"episode_id": "homer_48", "subset": "homer", "text": "stack the green container in the dish rack", "start": 12.5, "end": 17.5}
+{"episode_id": "homer_48", "subset": "homer", "text": "pick up the white container", "start": 17.5, "end": 22.5}
+{"episode_id": "homer_48", "subset": "homer", "text": "place the white container in the dish rack", "start": 22.5, "end": 27.5}
+{"episode_id": "homer_48", "subset": "homer", "text": "stack the yellow container in the dish rack", "start": 27.5, "end": 30.0}
+{"episode_id": "homer_48", "subset": "homer", "text": "remove the yellow lid from the large white container", "start": 30.0, "end": 32.900001525878906}
+{"episode_id": "homer_48", "subset": "homer", "text": "pick up the small white tub from the large container", "start": 32.900001525878906, "end": 36.900001525878906}
+{"episode_id": "homer_48", "subset": "homer", "text": "pick up the yellow cylindrical jar from the large container", "start": 36.900001525878906, "end": 41.099998474121094}
+{"episode_id": "homer_48", "subset": "homer", "text": "pick up the white tub with red lid from the large container", "start": 41.099998474121094, "end": 44.79999923706055}
+{"episode_id": "homer_48", "subset": "homer", "text": "stack the yellow cylindrical jar on the large white container", "start": 44.79999923706055, "end": 49.29999923706055}
+{"episode_id": "homer_48", "subset": "homer", "text": "stack the white tub with red lid on the yellow jar", "start": 49.29999923706055, "end": 55.79999923706055}
+{"episode_id": "homer_52", "subset": "homer", "text": "pull shoelaces taut", "start": 0.0, "end": 10.0}
+{"episode_id": "homer_52", "subset": "homer", "text": "tie initial knot", "start": 10.0, "end": 15.0}
+{"episode_id": "homer_52", "subset": "homer", "text": "form first loop", "start": 15.0, "end": 20.0}
+{"episode_id": "homer_52", "subset": "homer", "text": "wrap lace around loop", "start": 20.0, "end": 25.0}
+{"episode_id": "homer_52", "subset": "homer", "text": "tighten bow", "start": 25.0, "end": 30.0}
+{"episode_id": "homer_52", "subset": "homer", "text": "tie the shoe laces", "start": 30.0, "end": 36.29999923706055}
+{"episode_id": "homer_52", "subset": "homer", "text": "untie the shoe laces", "start": 36.29999923706055, "end": 37.79999923706055}
+{"episode_id": "homer_53", "subset": "homer", "text": "tie the left shoe", "start": 0.0, "end": 22.5}
+{"episode_id": "homer_53", "subset": "homer", "text": "tie the right shoe", "start": 22.5, "end": 30.0}
+{"episode_id": "homer_53", "subset": "homer", "text": "tie the left shoe laces", "start": 30.0, "end": 47.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "place the yellow box on the shelf", "start": 0.0, "end": 10.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "place the stack of books on the shelf", "start": 10.0, "end": 19.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "place the book on the shelf", "start": 19.0, "end": 25.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "place the book on the shelf", "start": 25.0, "end": 30.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "adjust the stack of books", "start": 30.0, "end": 35.5}
+{"episode_id": "homer_60", "subset": "homer", "text": "adjust the stack of books", "start": 35.5, "end": 45.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "adjust the stack of books", "start": 45.0, "end": 55.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "pick up the colorful book", "start": 55.0, "end": 57.5}
+{"episode_id": "homer_60", "subset": "homer", "text": "place the colorful book on the shelf", "start": 57.5, "end": 60.0}
+{"episode_id": "homer_60", "subset": "homer", "text": "insert the stack of books into the shelf", "start": 60.0, "end": 64.5}
+{"episode_id": "homer_60", "subset": "homer", "text": "adjust the books on the shelf", "start": 64.5, "end": 67.5}
+{"episode_id": "homer_60", "subset": "homer", "text": "release the books", "start": 67.5, "end": 71.0999984741211}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 0.0, "end": 1.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the book on the shelf", "start": 1.5, "end": 4.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 4.5, "end": 6.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the book on the shelf", "start": 6.0, "end": 9.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 9.0, "end": 12.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the book on the shelf", "start": 12.0, "end": 15.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 15.0, "end": 16.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the book on the shelf", "start": 16.5, "end": 19.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 19.5, "end": 21.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the book on the shelf", "start": 21.0, "end": 24.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 24.0, "end": 25.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the book on the shelf", "start": 25.5, "end": 28.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the book", "start": 28.5, "end": 30.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the green book", "start": 30.0, "end": 32.29999923706055}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the green book on the shelf", "start": 32.29999923706055, "end": 34.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the green book", "start": 34.5, "end": 37.099998474121094}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the green book on the shelf", "start": 37.099998474121094, "end": 40.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the green book", "start": 40.0, "end": 42.70000076293945}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the green book on the shelf", "start": 42.70000076293945, "end": 45.400001525878906}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the green book", "start": 45.400001525878906, "end": 48.099998474121094}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the green book on the shelf", "start": 48.099998474121094, "end": 50.79999923706055}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the green book", "start": 50.79999923706055, "end": 53.5}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the green book on the shelf", "start": 53.5, "end": 56.20000076293945}
+{"episode_id": "homer_59", "subset": "homer", "text": "pick up the green book", "start": 56.20000076293945, "end": 58.900001525878906}
+{"episode_id": "homer_59", "subset": "homer", "text": "put the green book on the shelf", "start": 58.900001525878906, "end": 60.0}
+{"episode_id": "homer_59", "subset": "homer", "text": "hold the flat object", "start": 60.0, "end": 60.5}
+{"episode_id": "robointer_droid_000001", "subset": "robointer_droid", "text": "pick up the bowl", "start": 0.0, "end": 7.300000190734863}
+{"episode_id": "robointer_droid_000001", "subset": "robointer_droid", "text": "move the bowl to the right", "start": 7.300000190734863, "end": 9.300000190734863}
+{"episode_id": "robointer_droid_000001", "subset": "robointer_droid", "text": "put the bowl on the table", "start": 9.300000190734863, "end": 10.300000190734863}
+{"episode_id": "robointer_droid_000002", "subset": "robointer_droid", "text": "pick up the black lid", "start": 0.0, "end": 11.199999809265137}
+{"episode_id": "robointer_droid_000003", "subset": "robointer_droid", "text": "pick up the bowl", "start": 0.0, "end": 6.800000190734863}
+{"episode_id": "robointer_droid_000003", "subset": "robointer_droid", "text": "put the bowl on the board", "start": 6.800000190734863, "end": 10.300000190734863}
+{"episode_id": "robointer_droid_000004", "subset": "robointer_droid", "text": "pick up the black lid", "start": 0.0, "end": 10.199999809265137}
+{"episode_id": "robointer_droid_000004", "subset": "robointer_droid", "text": "put the black lid on the table", "start": 10.199999809265137, "end": 11.199999809265137}
+{"episode_id": "robointer_droid_000005", "subset": "robointer_droid", "text": "pick up the pen from the mug", "start": 0.0, "end": 9.0}
+{"episode_id": "robointer_droid_000005", "subset": "robointer_droid", "text": "put the pen on the table", "start": 9.0, "end": 12.5}
+{"episode_id": "robointer_droid_000006", "subset": "robointer_droid", "text": "pick up the pen from the mug", "start": 0.0, "end": 9.5}
+{"episode_id": "robointer_droid_000006", "subset": "robointer_droid", "text": "put the pen on the table", "start": 9.5, "end": 12.5}
+{"episode_id": "robointer_droid_000007", "subset": "robointer_droid", "text": "pick up the green bottle", "start": 0.0, "end": 9.699999809265137}
+{"episode_id": "robointer_droid_000007", "subset": "robointer_droid", "text": "put the green bottle in the mug", "start": 9.699999809265137, "end": 13.699999809265137}
+{"episode_id": "robointer_droid_000009", "subset": "robointer_droid", "text": "pick up the cloth", "start": 0.0, "end": 10.0}
+{"episode_id": "robointer_droid_000009", "subset": "robointer_droid", "text": "hold the cloth", "start": 10.0, "end": 15.300000190734863}
+{"episode_id": "robointer_droid_000010", "subset": "robointer_droid", "text": "pick up the blue object", "start": 0.0, "end": 7.5}
+{"episode_id": "robointer_droid_000010", "subset": "robointer_droid", "text": "put the blue object inside the drawer", "start": 7.5, "end": 15.100000381469727}
+{"episode_id": "robointer_droid_000011", "subset": "robointer_droid", "text": "grasp the jar", "start": 0.0, "end": 12.399999618530273}
+{"episode_id": "robointer_droid_000011", "subset": "robointer_droid", "text": "release the jar", "start": 12.399999618530273, "end": 16.399999618530273}
+{"episode_id": "robointer_droid_000012", "subset": "robointer_droid", "text": "pick up the blue object", "start": 0.0, "end": 10.5}
+{"episode_id": "robointer_droid_000012", "subset": "robointer_droid", "text": "put the blue object inside the drawer", "start": 10.5, "end": 15.100000381469727}
+{"episode_id": "robointer_droid_000014", "subset": "robointer_droid", "text": "pick up the cloth", "start": 0.0, "end": 5.5}
+{"episode_id": "robointer_droid_000014", "subset": "robointer_droid", "text": "put the cloth on the countertop shield", "start": 5.5, "end": 15.300000190734863}
+{"episode_id": "robointer_droid_000015", "subset": "robointer_droid", "text": "pick up the silver cup", "start": 0.0, "end": 14.300000190734863}
+{"episode_id": "robointer_droid_000015", "subset": "robointer_droid", "text": "place the silver cup to the right", "start": 14.300000190734863, "end": 16.299999237060547}
+{"episode_id": "robointer_droid_000016", "subset": "robointer_droid", "text": "pick up the jar", "start": 0.0, "end": 16.399999618530273}
+{"episode_id": "robointer_droid_000017", "subset": "robointer_droid", "text": "move the arm up", "start": 0.0, "end": 17.100000381469727}
+{"episode_id": "robointer_droid_000019", "subset": "robointer_droid", "text": "pick up the marker from the pot", "start": 0.0, "end": 13.0}
+{"episode_id": "robointer_droid_000019", "subset": "robointer_droid", "text": "put the marker on the table", "start": 13.0, "end": 17.100000381469727}
+{"episode_id": "robointer_droid_000021", "subset": "robointer_droid", "text": "pick up the tomato", "start": 0.0, "end": 9.5}
+{"episode_id": "robointer_droid_000021", "subset": "robointer_droid", "text": "put the tomato in the silver bowl", "start": 9.5, "end": 17.899999618530273}
+{"episode_id": "robointer_droid_000022", "subset": "robointer_droid", "text": "pick up the stuffed pineapple", "start": 0.0, "end": 7.5}
+{"episode_id": "robointer_droid_000022", "subset": "robointer_droid", "text": "put the stuffed pineapple beside the oven", "start": 7.5, "end": 18.600000381469727}
+{"episode_id": "robointer_droid_000023", "subset": "robointer_droid", "text": "pick up the cup lid", "start": 0.0, "end": 14.5}
+{"episode_id": "robointer_droid_000023", "subset": "robointer_droid", "text": "move the cup lid to the right", "start": 14.5, "end": 18.0}
+{"episode_id": "robointer_droid_000024", "subset": "robointer_droid", "text": "pick up the tomato", "start": 0.0, "end": 6.5}
+{"episode_id": "robointer_droid_000024", "subset": "robointer_droid", "text": "put the tomato in the silver bowl", "start": 6.5, "end": 17.899999618530273}
+{"episode_id": "robointer_droid_000025", "subset": "robointer_droid", "text": "pick up the cup lid", "start": 0.0, "end": 14.0}
+{"episode_id": "robointer_droid_000025", "subset": "robointer_droid", "text": "place the cup lid to the right", "start": 14.0, "end": 18.0}
+{"episode_id": "robointer_droid_000027", "subset": "robointer_droid", "text": "pick up the stuffed pineapple", "start": 0.0, "end": 14.5}
+{"episode_id": "robointer_droid_000027", "subset": "robointer_droid", "text": "put the stuffed pineapple beside the oven", "start": 14.5, "end": 18.600000381469727}
+{"episode_id": "robointer_droid_000029", "subset": "robointer_droid", "text": "pick up the bottle from the tray", "start": 0.0, "end": 15.5}
+{"episode_id": "robointer_droid_000029", "subset": "robointer_droid", "text": "put the bottle on the table", "start": 15.5, "end": 23.100000381469727}
+{"episode_id": "robointer_droid_000030", "subset": "robointer_droid", "text": "pick up the bottle from the tray", "start": 0.0, "end": 17.5}
+{"episode_id": "robointer_droid_000030", "subset": "robointer_droid", "text": "put the bottle on the table", "start": 17.5, "end": 23.100000381469727}
+{"episode_id": "robointer_droid_000032", "subset": "robointer_droid", "text": "pick up the measuring spoon from the drawer", "start": 0.0, "end": 10.0}
+{"episode_id": "robointer_droid_000032", "subset": "robointer_droid", "text": "put the measuring spoon on the counter", "start": 10.0, "end": 27.600000381469727}
+{"episode_id": "robointer_droid_000033", "subset": "robointer_droid", "text": "pick up the measuring spoon from the drawer", "start": 0.0, "end": 15.0}
+{"episode_id": "robointer_droid_000033", "subset": "robointer_droid", "text": "put the measuring spoon on the counter", "start": 15.0, "end": 27.600000381469727}
+{"episode_id": "robointer_droid_000036", "subset": "robointer_droid", "text": "approach the white lid", "start": 0.0, "end": 27.600000381469727}
+{"episode_id": "robointer_droid_000037", "subset": "robointer_droid", "text": "pick up the small white drawer", "start": 0.0, "end": 10.5}
+{"episode_id": "robointer_droid_000037", "subset": "robointer_droid", "text": "put the small white drawer in the top drawer", "start": 10.5, "end": 28.399999618530273}
+{"episode_id": "robointer_droid_000038", "subset": "robointer_droid", "text": "approach the white lid", "start": 0.0, "end": 4.5}
+{"episode_id": "robointer_droid_000038", "subset": "robointer_droid", "text": "hover over the white lid", "start": 4.5, "end": 27.600000381469727}
+{"episode_id": "robointer_droid_000039", "subset": "robointer_droid", "text": "pick up the small white drawer", "start": 0.0, "end": 28.399999618530273}
+{"episode_id": "robointer_droid_000042", "subset": "robointer_droid", "text": "pick up the glass cup", "start": 0.0, "end": 15.0}
+{"episode_id": "robointer_droid_000042", "subset": "robointer_droid", "text": "put the glass cup in the clear container", "start": 15.0, "end": 31.100000381469727}
+{"episode_id": "robointer_droid_000043", "subset": "robointer_droid", "text": "pick up the glass lid", "start": 0.0, "end": 17.0}
+{"episode_id": "robointer_droid_000043", "subset": "robointer_droid", "text": "place the glass lid on the pot", "start": 17.0, "end": 32.099998474121094}
+{"episode_id": "robointer_droid_000044", "subset": "robointer_droid", "text": "pick up the glass lid", "start": 0.0, "end": 15.5}
+{"episode_id": "robointer_droid_000044", "subset": "robointer_droid", "text": "cover the pot with the lid", "start": 15.5, "end": 32.099998474121094}
+{"episode_id": "robointer_droid_000045", "subset": "robointer_droid", "text": "pick up the orange box", "start": 0.0, "end": 4.5}
+{"episode_id": "robointer_droid_000045", "subset": "robointer_droid", "text": "put the orange box in the drawer", "start": 4.5, "end": 13.5}
+{"episode_id": "robointer_droid_000045", "subset": "robointer_droid", "text": "pick up the black object", "start": 13.5, "end": 16.5}
+{"episode_id": "robointer_droid_000045", "subset": "robointer_droid", "text": "put the black object in the drawer", "start": 16.5, "end": 25.5}
+{"episode_id": "robointer_droid_000045", "subset": "robointer_droid", "text": "pick up the silver object", "start": 25.5, "end": 30.0}
+{"episode_id": "robointer_droid_000045", "subset": "robointer_droid", "text": "put the cylindrical object into the drawer", "start": 30.0, "end": 36.400001525878906}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "pick up the white mug", "start": 0.0, "end": 3.5}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "put the white mug in the drawer", "start": 3.5, "end": 7.5}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "pick up the green bowl", "start": 7.5, "end": 13.5}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "put the green bowl in the drawer", "start": 13.5, "end": 17.5}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "pick up the orange object", "start": 17.5, "end": 23.5}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "put the orange object in the drawer", "start": 23.5, "end": 30.0}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "pick up the green object", "start": 30.0, "end": 34.400001525878906}
+{"episode_id": "robointer_droid_000046", "subset": "robointer_droid", "text": "put the green object into the drawer", "start": 34.400001525878906, "end": 36.400001525878906}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "pick up the blue block", "start": 0.0, "end": 8.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "put the blue block in the black bowl", "start": 8.5, "end": 14.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "pick up the green block", "start": 14.5, "end": 17.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "put the green block in the black bowl", "start": 17.5, "end": 23.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "pick up the red block", "start": 23.5, "end": 26.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "put the red block in the black bowl", "start": 26.5, "end": 30.0}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "put the yellow block in the black bowl", "start": 30.0, "end": 32.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "pick up the wooden block", "start": 32.5, "end": 36.5}
+{"episode_id": "robointer_droid_000047", "subset": "robointer_droid", "text": "put the wooden block in the black bowl", "start": 36.5, "end": 43.0}
+{"episode_id": "robointer_droid_000050", "subset": "robointer_droid", "text": "pick up the blue block", "start": 0.0, "end": 9.0}
+{"episode_id": "robointer_droid_000050", "subset": "robointer_droid", "text": "put the blue block in the black bowl", "start": 9.0, "end": 14.0}
+{"episode_id": "robointer_droid_000050", "subset": "robointer_droid", "text": "pick up the green block", "start": 14.0, "end": 19.0}
+{"episode_id": "robointer_droid_000050", "subset": "robointer_droid", "text": "put the green block in the black bowl", "start": 19.0, "end": 24.0}
+{"episode_id": "robointer_droid_000050", "subset": "robointer_droid", "text": "pick up the red block", "start": 24.0, "end": 40.0}
+{"episode_id": "robointer_droid_000050", "subset": "robointer_droid", "text": "pick up the wooden block", "start": 40.0, "end": 43.0}
+{"episode_id": "robointer_droid_000055", "subset": "robointer_droid", "text": "approach the blue bowl", "start": 0.0, "end": 40.0}
+{"episode_id": "robointer_droid_000055", "subset": "robointer_droid", "text": "approach the blue bowl", "start": 40.0, "end": 64.5999984741211}
+{"episode_id": "robointer_droid_000056", "subset": "robointer_droid", "text": "pick up the blue bowl", "start": 0.0, "end": 20.0}
+{"episode_id": "robointer_droid_000056", "subset": "robointer_droid", "text": "put the blue bowl aside", "start": 20.0, "end": 24.5}
+{"episode_id": "robointer_droid_000056", "subset": "robointer_droid", "text": "insert gripper into the crate", "start": 24.5, "end": 58.0}
+{"episode_id": "robointer_droid_000056", "subset": "robointer_droid", "text": "dip gripper into the blue bowl", "start": 58.0, "end": 60.0}
+{"episode_id": "robointer_droid_000056", "subset": "robointer_droid", "text": "hover over the blue bowl", "start": 60.0, "end": 63.599998474121094}
+{"episode_id": "robointer_droid_000056", "subset": "robointer_droid", "text": "lift the gripper away from the blue bowl", "start": 63.599998474121094, "end": 64.5999984741211}
+{"episode_id": "robointer_droid_000057", "subset": "robointer_droid", "text": "pick up the black object", "start": 0.0, "end": 12.5}
+{"episode_id": "robointer_droid_000057", "subset": "robointer_droid", "text": "put the black object in the box", "start": 12.5, "end": 30.0}
+{"episode_id": "robointer_droid_000057", "subset": "robointer_droid", "text": "wipe the table with the yellow cloth", "start": 30.0, "end": 56.0}
+{"episode_id": "robointer_droid_000057", "subset": "robointer_droid", "text": "lift the yellow cloth and retract", "start": 56.0, "end": 60.0}
+{"episode_id": "robointer_droid_000057", "subset": "robointer_droid", "text": "move the object into the box", "start": 60.0, "end": 74.4000015258789}
+{"episode_id": "robointer_droid_000058", "subset": "robointer_droid", "text": "pick up the object", "start": 0.0, "end": 4.5}
+{"episode_id": "robointer_droid_000058", "subset": "robointer_droid", "text": "put the object in the box", "start": 4.5, "end": 40.0}
+{"episode_id": "robointer_droid_000058", "subset": "robointer_droid", "text": "pick up the black object", "start": 40.0, "end": 49.0}
+{"episode_id": "robointer_droid_000058", "subset": "robointer_droid", "text": "put the black object into the box", "start": 49.0, "end": 66.4000015258789}
+{"episode_id": "robointer_droid_000058", "subset": "robointer_droid", "text": "pick up the yellow cloth", "start": 66.4000015258789, "end": 74.4000015258789}
+{"episode_id": "robointer_droid_000059", "subset": "robointer_droid", "text": "pick up the plug", "start": 0.0, "end": 14.0}
+{"episode_id": "robointer_droid_000059", "subset": "robointer_droid", "text": "insert the plug into the power strip", "start": 14.0, "end": 33.5}
+{"episode_id": "robointer_droid_000059", "subset": "robointer_droid", "text": "pick up the cable", "start": 33.5, "end": 40.0}
+{"episode_id": "robointer_droid_000059", "subset": "robointer_droid", "text": "manipulate the cable", "start": 40.0, "end": 60.0}
+{"episode_id": "robointer_droid_000059", "subset": "robointer_droid", "text": "pick up the plug", "start": 60.0, "end": 65.5}
+{"episode_id": "robointer_droid_000059", "subset": "robointer_droid", "text": "move the plug to the power strip", "start": 65.5, "end": 75.80000305175781}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "pick up the plug", "start": 0.0, "end": 27.5}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "insert the plug into the power strip", "start": 27.5, "end": 30.0}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "pick up the plug", "start": 30.0, "end": 36.0}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "insert the plug into the power strip", "start": 36.0, "end": 60.0}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "pick up the plug", "start": 60.0, "end": 64.4000015258789}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "move the plug to the power strip", "start": 64.4000015258789, "end": 70.4000015258789}
+{"episode_id": "robointer_droid_000060", "subset": "robointer_droid", "text": "insert the plug into the power strip", "start": 70.4000015258789, "end": 75.80000305175781}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pick up the white bowl", "start": 0.0, "end": 17.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents into the green bowl", "start": 17.0, "end": 23.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "put the white bowl on the table", "start": 23.0, "end": 26.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pick up the white bowl", "start": 26.0, "end": 29.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents into the green bowl", "start": 29.0, "end": 33.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pick up the spoon", "start": 33.5, "end": 36.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "scoop contents from the white bowl", "start": 36.5, "end": 40.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents into the green bowl", "start": 40.5, "end": 49.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "scoop contents from the white bowl", "start": 49.5, "end": 54.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents into the green bowl", "start": 54.5, "end": 61.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pick up the spoon from the white bowl", "start": 61.5, "end": 64.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents from the spoon into the green bowl", "start": 64.5, "end": 70.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pick up contents from the white bowl with the spoon", "start": 70.0, "end": 75.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents from the spoon into the green bowl", "start": 75.0, "end": 80.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "place the spoon into the white bowl", "start": 80.0, "end": 90.0}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pick up the spoon from the white bowl", "start": 90.0, "end": 94.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents from the spoon into the green bowl", "start": 94.5, "end": 97.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "scoop contents from the white bowl with the spoon", "start": 97.5, "end": 101.5}
+{"episode_id": "robointer_droid_000061", "subset": "robointer_droid", "text": "pour contents from the spoon into the green bowl", "start": 101.5, "end": 107.19999694824219}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pick up contents from the white bowl", "start": 0.0, "end": 7.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "put contents into the green bowl", "start": 7.5, "end": 15.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pick up contents from the white bowl", "start": 15.5, "end": 19.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "put contents into the green bowl", "start": 19.5, "end": 40.0}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pick up the spoon", "start": 40.0, "end": 49.0}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pour contents into the green bowl", "start": 49.0, "end": 57.0}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "scoop contents from the white bowl", "start": 57.0, "end": 79.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pick up the spoon", "start": 79.5, "end": 81.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pour contents into the green bowl", "start": 81.5, "end": 85.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "put the spoon in the white bowl", "start": 85.5, "end": 87.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "scoop contents from the white bowl", "start": 87.5, "end": 94.5}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pour contents from white bowl into green bowl", "start": 94.5, "end": 100.0}
+{"episode_id": "robointer_droid_000062", "subset": "robointer_droid", "text": "pour contents from white bowl into green bowl", "start": 100.0, "end": 107.19999694824219}

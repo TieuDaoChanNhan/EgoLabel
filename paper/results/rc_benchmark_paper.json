@@ -1,0 +1,60 @@
+{
+ "_source": "Han et al., RoboCerebra, arXiv 2506.06677, Table 3 (first four rows) and Table 6 (GT-plan-OpenVLA)",
+ "rows": {
+  "libero": {
+   "avg": 2.0,
+   "Random_Disturbance": 4.59,
+   "Observation_Mismatching": 1.35,
+   "Memory_Exploration": 0.18,
+   "Memory_Execution": 1.86,
+   "Mix": 0.0,
+   "Ideal": 4.05
+  },
+  "tuned": {
+   "avg": 4.57,
+   "Random_Disturbance": 7.84,
+   "Observation_Mismatching": 8.65,
+   "Memory_Exploration": 1.06,
+   "Memory_Execution": 2.06,
+   "Mix": 0.0,
+   "Ideal": 7.84
+  },
+  "planner": {
+   "avg": 16.04,
+   "Random_Disturbance": 18.63,
+   "Observation_Mismatching": 19.45,
+   "Memory_Exploration": 8.04,
+   "Memory_Execution": 16.69,
+   "Mix": 11.48,
+   "Ideal": 21.92
+  },
+  "hier": {
+   "avg": 16.55,
+   "Random_Disturbance": 18.63,
+   "Observation_Mismatching": 19.18,
+   "Memory_Exploration": 9.06,
+   "Memory_Execution": 17.83,
+   "Mix": 13.21,
+   "Ideal": 21.1
+  },
+  "gtplan": {
+   "avg": 25.16,
+   "Random_Disturbance": 26.85,
+   "Observation_Mismatching": 30.68,
+   "Memory_Exploration": 19.47,
+   "Memory_Execution": 23.48,
+   "Mix": 19.26,
+   "Ideal": 31.23
+  }
+ },
+ "_note": "their Avg is quoted as reported; for the full hierarchical system the six values average 16.50, reported 16.55",
+ "their_training": {
+  "demonstrations_sampled": 100,
+  "steps": 200000,
+  "batch": 64
+ },
+ "our_training": {
+  "steps": 30000,
+  "batch": 16
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "pooled": 0.39030955585464333,
+  "subset_avg": 0.3546675892290838,
+  "match": 290,
+  "n": 743,
+  "per_subset": {
+    "galaxea": {
+      "match": 48,
+      "n": 123,
+      "acc": 0.3902439024390244
+    },
+    "homer": {
+      "match": 207,
+      "n": 470,
+      "acc": 0.44042553191489364
+    },
+    "robointer_droid": {
+      "match": 35,
+      "n": 150,
+      "acc": 0.23333333333333334
+    }
+  },
+  "pooled_ci95": [
+    0.3324,
+    0.452
+  ],
+  "subset_avg_ci95": [
+    0.2984,
+    0.413
+  ],
+  "judge_model": "Qwen/Qwen3-32B-AWQ",
+  "unjudged": 0,
+  "preds": {
+    "n": 743,
+    "failed": 0,
+    "not_json": 0
+  }
+}

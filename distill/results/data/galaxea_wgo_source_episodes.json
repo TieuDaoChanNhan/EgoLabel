@@ -1,0 +1,2245 @@
+{
+  "dataset": "macrodata/WGO-Bench",
+  "revision": "1c86a62e5302",
+  "summary": {
+    "galaxea": {
+      "n_episodes": 25,
+      "metadata_keys": [
+        "bench_id",
+        "camera",
+        "duration_sec",
+        "fps",
+        "notes",
+        "num_frames",
+        "num_segments",
+        "original_instruction",
+        "saved_at_unix",
+        "source_dataset",
+        "source_episode_index",
+        "source_family",
+        "source_video_path",
+        "source_video_size"
+      ],
+      "source_like_values": {
+        "original_instruction": [
+          "on the green table,place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+          "pick up the test tube with red pigment and the test tube with blue pigment by grippers and pour them into the container.",
+          "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+          "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+          "rearrange the word baai as brain.",
+          "use a gripper to pick the target object and place on the brown bowl.",
+          "use a gripper to pick the target object and place on the brown plate.",
+          "use a gripper to pick the target object and place on the dish.",
+          "use a gripper to pick the target object and place on the gray plate.",
+          "use a gripper to pick the target object and place on the pink bowl.",
+          "use a gripper to pick the target object and place on the white box.",
+          "use a gripper to pick the target object and place on the yellow basket.",
+          "use a gripper to pick up the cup and pour the liquid into a bowl or tray.",
+          "use a gripper to pick up the cup and pour the powder into a bowl or tray.",
+          "use a gripper to pick up the cup and pour the solid into a bowl or tray.",
+          "use the gripper to open the drawer and close the red drawer.",
+          "use the gripper to open the drawer and close the yellow drawer.",
+          "use the gripper to pour the water into the other two cups on black table.",
+          "use the left gripper to place the mouse on the left side of the table onto the mouse pad on the right side."
+        ],
+        "source_dataset": [
+          "RoboCOIN/Galaxea_R1_Lite_change_baai_into_brain",
+          "RoboCOIN/Galaxea_R1_Lite_classify_object_four",
+          "RoboCOIN/Galaxea_R1_Lite_classify_object_green_tablecloth",
+          "RoboCOIN/Galaxea_R1_Lite_classify_object_six",
+          "RoboCOIN/Galaxea_R1_Lite_classify_object_three",
+          "RoboCOIN/Galaxea_R1_Lite_mix_color_small_test_tube",
+          "RoboCOIN/Galaxea_R1_Lite_mix_red_blue_left_large_test_tube",
+          "RoboCOIN/Galaxea_R1_Lite_mix_red_yellow_large_test_tube",
+          "RoboCOIN/Galaxea_R1_Lite_mix_red_yellow_left_large_test_tube",
+          "RoboCOIN/Galaxea_R1_Lite_mix_red_yellow_right",
+          "RoboCOIN/Galaxea_R1_Lite_move_mouse",
+          "RoboCOIN/Galaxea_R1_Lite_pour_liquid_mrable_bar_counter",
+          "RoboCOIN/Galaxea_R1_Lite_pour_powder_marble_bar_counter",
+          "RoboCOIN/Galaxea_R1_Lite_pour_solid",
+          "RoboCOIN/Galaxea_R1_Lite_pour_solid_marble_bar_counter",
+          "RoboCOIN/Galaxea_R1_Lite_pour_water_black_tablecloth",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_brown_bowl",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_brown_plate",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_dish",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_gray_plate",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_pink_bowl",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_white_box",
+          "RoboCOIN/Galaxea_R1_Lite_storage_object_yellow_basket",
+          "RoboCOIN/Galaxea_R1_Lite_toggle_drawer_red",
+          "RoboCOIN/Galaxea_R1_Lite_toggle_drawer_yellow"
+        ],
+        "source_episode_index": [
+          "0",
+          "1"
+        ],
+        "source_family": [
+          "galaxea"
+        ],
+        "source_video_path": [
+          "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4"
+        ],
+        "source_video_size": [
+          "1093776",
+          "12928674",
+          "1310633",
+          "13320316",
+          "13397729",
+          "13714340",
+          "16021934",
+          "17645937",
+          "1947724",
+          "2098127",
+          "2271401",
+          "2610861",
+          "3519862",
+          "3706181",
+          "3931579",
+          "4505053",
+          "4753675",
+          "4839373",
+          "4989900",
+          "53385694",
+          "5356109",
+          "5654705",
+          "6058007",
+          "8140193",
+          "8237639"
+        ]
+      }
+    },
+    "homer": {
+      "n_episodes": 25,
+      "metadata_keys": [
+        "local_reannotation_line",
+        "local_reannotation_saved_at_unix",
+        "num_segments",
+        "source_artifact",
+        "source_dataset",
+        "source_family",
+        "source_video_url",
+        "updated_from_local_reannotations"
+      ],
+      "source_like_values": {
+        "source_artifact": [
+          "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet"
+        ],
+        "source_dataset": [
+          "toloka/HomER"
+        ],
+        "source_family": [
+          "homer"
+        ],
+        "source_video_url": [
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/103_Dusting%20surfaces_WhatsApp%20Video%202026-03-07%20at%2014.04.56.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/201_Drawing%20or%20sketching_WhatsApp%20Video%202026-03-05%20at%2009.33.34.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/21_Washing%20dishes%20by%20hand_222.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/22_Washing%20dishes%20by%20hand_washing%20plate.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/25_Picking%20a%20single%20item%20off%20a%20shelf%20%28home%29_20260307_135932.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/27_Wiping%20kitchen%20surfaces_Mindrift.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/28_Tying%20shoelaces_20260307_123827_001.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/2_Pick%20up%20a%20bottle%20and%20place%20it%20in%20a%20different%20location_IMG_6206.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/31_Tying%20shoelaces_IMG_1388.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/38_Placing%20items%20back%20onto%20shelves_Untitled%20design%202.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/44_Handling%20cloth%20%28folding%2C%20smoothing%2C%20pinching%29_V4.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/46_Stack%20food%20storage%20containers_IMG_7487.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/48_Opening%20and%20closing%20containers_jar.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/54_Opening%20and%20closing%20containers_submission01.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/59_Stirring%20or%20mixing%20in%20a%20bowl_WhatsApp%20Video%202026-03-06%20at%208.03.59%20PM.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/5_Pouring%20liquids_Video%20Pw.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/72_Folding%20clothes%20or%20towels_WhatsApp%20Video%202026-03-04%20at%208.17.26%20PM.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/79_Wiping%20and%20cleaning%20surfaces_VID_20260303_225021%20%281%29%20%281%29.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/9_Assembling%20small%20parts%20%28LEGO%2C%20screws%2C%20connector%20pins%29_small%20toy.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_002_Chopping%20vegetables%20or%20fruit_Dicing%20Onions.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_006_Chopping%20vegetables%20or%20fruit_chopping%20onion%20%281%29.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_024_Combined%20sequence%20%28chop%20%2B%20stir%20%2B%20pour%29_Video%20Project%201%20%281%29.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_027_Setting%20a%20table%20%28plates%2C%20cutlery%2C%20glasses%29_PXL_20260307_105048596.TS~3.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_035_Cleaning%20_%20wiping%20a%20surface_20251205_173347_1_2.mp4",
+          "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_036_Cleaning%20_%20wiping%20a%20surface_wipe_surface.mp4"
+        ]
+      }
+    },
+    "robointer_droid": {
+      "n_episodes": 50,
+      "metadata_keys": [
+        "bench_id",
+        "duration_sec",
+        "episode_index",
+        "fps",
+        "notes",
+        "num_frames",
+        "num_segments",
+        "original_instruction",
+        "saved_at_unix",
+        "source_camera_view",
+        "source_dataset",
+        "source_episode_id",
+        "source_family",
+        "source_subset",
+        "source_video_member",
+        "source_video_tar"
+      ],
+      "source_like_values": {
+        "episode_index": [
+          "1",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "19",
+          "2",
+          "21",
+          "22",
+          "23",
+          "24",
+          "25",
+          "27",
+          "28",
+          "29",
+          "3",
+          "30",
+          "32",
+          "33",
+          "34",
+          "35",
+          "36",
+          "37",
+          "38",
+          "39",
+          "4",
+          "42",
+          "43",
+          "44",
+          "45",
+          "46",
+          "47",
+          "5",
+          "50",
+          "55",
+          "56",
+          "57",
+          "58",
+          "59",
+          "6",
+          "60",
+          "61",
+          "62",
+          "7",
+          "8",
+          "9"
+        ],
+        "original_instruction": [
+          "Clean the white lid",
+          "Cover the pot",
+          "Move the bowl to the right",
+          "Move the cup lid to the right",
+          "Move the silver cup to the right",
+          "Pick the bottle on the table and put it in the mug",
+          "Pick the marker from the pot and put it on the table",
+          "Pick the stuffed pineapple and put it beside the oven",
+          "Pick up a bottle from the tray and put it on the table",
+          "Pick up the building block toys from the top of the cabinet and put them in the black bowl.",
+          "Pick up the piece of paper from the edge of the table and move it forward.",
+          "Pick up the pink and silver measuring spoon from the open drawer and put it on the kitchen counter",
+          "Put half a spoon of the blue bowl's contents into the small crate",
+          "Put the blue object inside the drawer.",
+          "Put the cloth on the countertop shield",
+          "Put the rubber band around the jar.",
+          "Put the small white drawer in the top drawer and then close the drawer",
+          "Put the tomato inside the silver bowl",
+          "Remove the glass cup from the grey plate.",
+          "Remove the gray toy from the bowl and put in it in the toy sink",
+          "Remove the pen from the mug and put it on the table",
+          "Spoon some contents from the white bowl into the green bowl twice",
+          "Take the black lid from the top of the can and put it on the table",
+          "move the object into the box",
+          "moving the plug from the table and inserting it into the power strip",
+          "put the desktop items into the drawer and close the drawer"
+        ],
+        "source_camera_view": [
+          "exterior_image_1_left",
+          "exterior_image_2_left"
+        ],
+        "source_dataset": [
+          "InternRobotics/RoboInter-Data"
+        ],
+        "source_episode_id": [
+          "10000_exterior_image_1_left",
+          "10000_exterior_image_2_left",
+          "10002_exterior_image_1_left",
+          "10002_exterior_image_2_left",
+          "10006_exterior_image_1_left",
+          "10006_exterior_image_2_left",
+          "10008_exterior_image_1_left",
+          "10008_exterior_image_2_left",
+          "1000_exterior_image_1_left",
+          "1000_exterior_image_2_left",
+          "10010_exterior_image_1_left",
+          "10010_exterior_image_2_left",
+          "10011_exterior_image_1_left",
+          "10011_exterior_image_2_left",
+          "10013_exterior_image_1_left",
+          "10013_exterior_image_2_left",
+          "10014_exterior_image_1_left",
+          "10014_exterior_image_2_left",
+          "10016_exterior_image_1_left",
+          "10016_exterior_image_2_left",
+          "10017_exterior_image_1_left",
+          "10017_exterior_image_2_left",
+          "10018_exterior_image_1_left",
+          "10018_exterior_image_2_left",
+          "10019_exterior_image_1_left",
+          "10019_exterior_image_2_left",
+          "1001_exterior_image_1_left",
+          "1001_exterior_image_2_left",
+          "10020_exterior_image_1_left",
+          "10020_exterior_image_2_left",
+          "10021_exterior_image_1_left",
+          "10021_exterior_image_2_left",
+          "10022_exterior_image_1_left",
+          "10022_exterior_image_2_left",
+          "10023_exterior_image_1_left",
+          "10023_exterior_image_2_left",
+          "10024_exterior_image_1_left",
+          "10024_exterior_image_2_left",
+          "10026_exterior_image_1_left",
+          "10026_exterior_image_2_left",
+          "10027_exterior_image_1_left",
+          "10027_exterior_image_2_left",
+          "10028_exterior_image_1_left",
+          "10029_exterior_image_1_left",
+          "10029_exterior_image_2_left",
+          "1002_exterior_image_1_left",
+          "1002_exterior_image_2_left",
+          "10031_exterior_image_1_left",
+          "10031_exterior_image_2_left",
+          "10033_exterior_image_1_left"
+        ],
+        "source_family": [
+          "droid"
+        ],
+        "source_subset": [
+          "Annotation_with_action_lerobotv21/lerobot_droid_anno"
+        ],
+        "source_video_member": [
+          "chunk-000/observation.images.primary/episode_000001.mp4",
+          "chunk-000/observation.images.primary/episode_000002.mp4",
+          "chunk-000/observation.images.primary/episode_000003.mp4",
+          "chunk-000/observation.images.primary/episode_000004.mp4",
+          "chunk-000/observation.images.primary/episode_000005.mp4",
+          "chunk-000/observation.images.primary/episode_000006.mp4",
+          "chunk-000/observation.images.primary/episode_000007.mp4",
+          "chunk-000/observation.images.primary/episode_000008.mp4",
+          "chunk-000/observation.images.primary/episode_000009.mp4",
+          "chunk-000/observation.images.primary/episode_000010.mp4",
+          "chunk-000/observation.images.primary/episode_000011.mp4",
+          "chunk-000/observation.images.primary/episode_000012.mp4",
+          "chunk-000/observation.images.primary/episode_000013.mp4",
+          "chunk-000/observation.images.primary/episode_000014.mp4",
+          "chunk-000/observation.images.primary/episode_000015.mp4",
+          "chunk-000/observation.images.primary/episode_000016.mp4",
+          "chunk-000/observation.images.primary/episode_000017.mp4",
+          "chunk-000/observation.images.primary/episode_000019.mp4",
+          "chunk-000/observation.images.primary/episode_000021.mp4",
+          "chunk-000/observation.images.primary/episode_000022.mp4",
+          "chunk-000/observation.images.primary/episode_000023.mp4",
+          "chunk-000/observation.images.primary/episode_000024.mp4",
+          "chunk-000/observation.images.primary/episode_000025.mp4",
+          "chunk-000/observation.images.primary/episode_000027.mp4",
+          "chunk-000/observation.images.primary/episode_000028.mp4",
+          "chunk-000/observation.images.primary/episode_000029.mp4",
+          "chunk-000/observation.images.primary/episode_000030.mp4",
+          "chunk-000/observation.images.primary/episode_000032.mp4",
+          "chunk-000/observation.images.primary/episode_000033.mp4",
+          "chunk-000/observation.images.primary/episode_000034.mp4",
+          "chunk-000/observation.images.primary/episode_000035.mp4",
+          "chunk-000/observation.images.primary/episode_000036.mp4",
+          "chunk-000/observation.images.primary/episode_000037.mp4",
+          "chunk-000/observation.images.primary/episode_000038.mp4",
+          "chunk-000/observation.images.primary/episode_000039.mp4",
+          "chunk-000/observation.images.primary/episode_000042.mp4",
+          "chunk-000/observation.images.primary/episode_000043.mp4",
+          "chunk-000/observation.images.primary/episode_000044.mp4",
+          "chunk-000/observation.images.primary/episode_000045.mp4",
+          "chunk-000/observation.images.primary/episode_000046.mp4",
+          "chunk-000/observation.images.primary/episode_000047.mp4",
+          "chunk-000/observation.images.primary/episode_000050.mp4",
+          "chunk-000/observation.images.primary/episode_000055.mp4",
+          "chunk-000/observation.images.primary/episode_000056.mp4",
+          "chunk-000/observation.images.primary/episode_000057.mp4",
+          "chunk-000/observation.images.primary/episode_000058.mp4",
+          "chunk-000/observation.images.primary/episode_000059.mp4",
+          "chunk-000/observation.images.primary/episode_000060.mp4",
+          "chunk-000/observation.images.primary/episode_000061.mp4",
+          "chunk-000/observation.images.primary/episode_000062.mp4"
+        ],
+        "source_video_tar": [
+          "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        ]
+      }
+    }
+  },
+  "episodes": {
+    "homer": [
+      {
+        "id": "homer_1",
+        "metadata": {
+          "local_reannotation_line": 62,
+          "local_reannotation_saved_at_unix": 1782483511.842509,
+          "num_segments": 20,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/5_Pouring%20liquids_Video%20Pw.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_2",
+        "metadata": {
+          "local_reannotation_line": 63,
+          "local_reannotation_saved_at_unix": 1782483513.340191,
+          "num_segments": 30,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/21_Washing%20dishes%20by%20hand_222.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_3",
+        "metadata": {
+          "local_reannotation_line": 64,
+          "local_reannotation_saved_at_unix": 1782483515.3551092,
+          "num_segments": 9,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/59_Stirring%20or%20mixing%20in%20a%20bowl_WhatsApp%20Video%202026-03-06%20at%208.03.59%20PM.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_4",
+        "metadata": {
+          "local_reannotation_line": 66,
+          "local_reannotation_saved_at_unix": 1782483781.602892,
+          "num_segments": 15,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/79_Wiping%20and%20cleaning%20surfaces_VID_20260303_225021%20%281%29%20%281%29.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_5",
+        "metadata": {
+          "local_reannotation_line": 59,
+          "local_reannotation_saved_at_unix": 1782483133.715023,
+          "num_segments": 10,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/103_Dusting%20surfaces_WhatsApp%20Video%202026-03-07%20at%2014.04.56.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_7",
+        "metadata": {
+          "local_reannotation_line": 68,
+          "local_reannotation_saved_at_unix": 1782483887.59743,
+          "num_segments": 10,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/201_Drawing%20or%20sketching_WhatsApp%20Video%202026-03-05%20at%2009.33.34.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_9",
+        "metadata": {
+          "local_reannotation_line": 70,
+          "local_reannotation_saved_at_unix": 1782484600.948663,
+          "num_segments": 20,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/22_Washing%20dishes%20by%20hand_washing%20plate.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_10",
+        "metadata": {
+          "local_reannotation_line": 71,
+          "local_reannotation_saved_at_unix": 1782485062.921957,
+          "num_segments": 10,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/27_Wiping%20kitchen%20surfaces_Mindrift.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_11",
+        "metadata": {
+          "local_reannotation_line": 73,
+          "local_reannotation_saved_at_unix": 1782486078.376809,
+          "num_segments": 41,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/48_Opening%20and%20closing%20containers_jar.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_12",
+        "metadata": {
+          "local_reannotation_line": 75,
+          "local_reannotation_saved_at_unix": 1782486638.407902,
+          "num_segments": 58,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/54_Opening%20and%20closing%20containers_submission01.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_15",
+        "metadata": {
+          "local_reannotation_line": 77,
+          "local_reannotation_saved_at_unix": 1782487665.1281831,
+          "num_segments": 26,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/72_Folding%20clothes%20or%20towels_WhatsApp%20Video%202026-03-04%20at%208.17.26%20PM.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_29",
+        "metadata": {
+          "local_reannotation_line": 79,
+          "local_reannotation_saved_at_unix": 1782487865.816689,
+          "num_segments": 13,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_002_Chopping%20vegetables%20or%20fruit_Dicing%20Onions.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_33",
+        "metadata": {
+          "local_reannotation_line": 80,
+          "local_reannotation_saved_at_unix": 1782488081.982856,
+          "num_segments": 8,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_006_Chopping%20vegetables%20or%20fruit_chopping%20onion%20%281%29.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_37",
+        "metadata": {
+          "local_reannotation_line": 82,
+          "local_reannotation_saved_at_unix": 1782488190.443876,
+          "num_segments": 6,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_024_Combined%20sequence%20%28chop%20%2B%20stir%20%2B%20pour%29_Video%20Project%201%20%281%29.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_38",
+        "metadata": {
+          "local_reannotation_line": 83,
+          "local_reannotation_saved_at_unix": 1782488915.839794,
+          "num_segments": 19,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_027_Setting%20a%20table%20%28plates%2C%20cutlery%2C%20glasses%29_PXL_20260307_105048596.TS~3.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_39",
+        "metadata": {
+          "local_reannotation_line": 97,
+          "local_reannotation_saved_at_unix": 1782502195.811711,
+          "num_segments": 36,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_035_Cleaning%20_%20wiping%20a%20surface_20251205_173347_1_2.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_40",
+        "metadata": {
+          "local_reannotation_line": 30,
+          "local_reannotation_saved_at_unix": 1781796273.625887,
+          "num_segments": 13,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/task_036_Cleaning%20_%20wiping%20a%20surface_wipe_surface.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_41",
+        "metadata": {
+          "local_reannotation_line": 29,
+          "local_reannotation_saved_at_unix": 1781795400.049995,
+          "num_segments": 7,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/2_Pick%20up%20a%20bottle%20and%20place%20it%20in%20a%20different%20location_IMG_6206.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_48",
+        "metadata": {
+          "local_reannotation_line": 96,
+          "local_reannotation_saved_at_unix": 1782499246.7128909,
+          "num_segments": 27,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/46_Stack%20food%20storage%20containers_IMG_7487.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_50",
+        "metadata": {
+          "local_reannotation_line": 95,
+          "local_reannotation_saved_at_unix": 1782493555.065303,
+          "num_segments": 27,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/9_Assembling%20small%20parts%20%28LEGO%2C%20screws%2C%20connector%20pins%29_small%20toy.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_52",
+        "metadata": {
+          "local_reannotation_line": 92,
+          "local_reannotation_saved_at_unix": 1782490479.8023329,
+          "num_segments": 6,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/28_Tying%20shoelaces_20260307_123827_001.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_53",
+        "metadata": {
+          "local_reannotation_line": 94,
+          "local_reannotation_saved_at_unix": 1782490569.137565,
+          "num_segments": 12,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/31_Tying%20shoelaces_IMG_1388.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_56",
+        "metadata": {
+          "local_reannotation_line": 88,
+          "local_reannotation_saved_at_unix": 1782490302.1059608,
+          "num_segments": 9,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/44_Handling%20cloth%20%28folding%2C%20smoothing%2C%20pinching%29_V4.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_59",
+        "metadata": {
+          "local_reannotation_line": 87,
+          "local_reannotation_saved_at_unix": 1782490208.327112,
+          "num_segments": 20,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/25_Picking%20a%20single%20item%20off%20a%20shelf%20%28home%29_20260307_135932.mp4",
+          "updated_from_local_reannotations": true
+        }
+      },
+      {
+        "id": "homer_60",
+        "metadata": {
+          "local_reannotation_line": 86,
+          "local_reannotation_saved_at_unix": 1782489681.657105,
+          "num_segments": 18,
+          "source_artifact": "/Users/user/Projects/carton_marketing/datasets/wasup_homer_gold/wasup_homer_gold.parquet",
+          "source_dataset": "toloka/HomER",
+          "source_family": "homer",
+          "source_video_url": "https://prodtlkcsafiles.blob.core.windows.net/ego-centric/38_Placing%20items%20back%20onto%20shelves_Untitled%20design%202.mp4",
+          "updated_from_local_reannotations": true
+        }
+      }
+    ],
+    "robointer_droid": [
+      {
+        "id": "robointer_droid_000001",
+        "metadata": {
+          "bench_id": "robointer_droid_000001",
+          "duration_sec": 10.4,
+          "episode_index": 1,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 104,
+          "num_segments": 2,
+          "original_instruction": "Move the bowl to the right",
+          "saved_at_unix": 1781988774.983278,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10010_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000001.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000002",
+        "metadata": {
+          "bench_id": "robointer_droid_000002",
+          "duration_sec": 11.3,
+          "episode_index": 2,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 113,
+          "num_segments": 2,
+          "original_instruction": "Take the black lid from the top of the can and put it on the table",
+          "saved_at_unix": 1781988891.5271869,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10020_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000002.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000003",
+        "metadata": {
+          "bench_id": "robointer_droid_000003",
+          "duration_sec": 10.4,
+          "episode_index": 3,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 104,
+          "num_segments": 2,
+          "original_instruction": "Move the bowl to the right",
+          "saved_at_unix": 1781988965.406188,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10010_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000003.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000004",
+        "metadata": {
+          "bench_id": "robointer_droid_000004",
+          "duration_sec": 11.3,
+          "episode_index": 4,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 113,
+          "num_segments": 2,
+          "original_instruction": "Take the black lid from the top of the can and put it on the table",
+          "saved_at_unix": 1781989062.029099,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10020_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000004.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000005",
+        "metadata": {
+          "bench_id": "robointer_droid_000005",
+          "duration_sec": 12.6,
+          "episode_index": 5,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 126,
+          "num_segments": 2,
+          "original_instruction": "Remove the pen from the mug and put it on the table",
+          "saved_at_unix": 1781989092.954887,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10006_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000005.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000006",
+        "metadata": {
+          "bench_id": "robointer_droid_000006",
+          "duration_sec": 12.6,
+          "episode_index": 6,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 126,
+          "num_segments": 2,
+          "original_instruction": "Remove the pen from the mug and put it on the table",
+          "saved_at_unix": 1781989121.119753,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10006_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000006.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000007",
+        "metadata": {
+          "bench_id": "robointer_droid_000007",
+          "duration_sec": 13.8,
+          "episode_index": 7,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 138,
+          "num_segments": 2,
+          "original_instruction": "Pick the bottle on the table and put it in the mug",
+          "saved_at_unix": 1781989133.055624,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10027_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000007.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000008",
+        "metadata": {
+          "bench_id": "robointer_droid_000008",
+          "duration_sec": 13.8,
+          "episode_index": 8,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 138,
+          "num_segments": 2,
+          "original_instruction": "Pick the bottle on the table and put it in the mug",
+          "saved_at_unix": 1781989179.57816,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10027_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000008.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000009",
+        "metadata": {
+          "bench_id": "robointer_droid_000009",
+          "duration_sec": 15.4,
+          "episode_index": 9,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 154,
+          "num_segments": 2,
+          "original_instruction": "Put the cloth on the countertop shield",
+          "saved_at_unix": 1781989258.623499,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10002_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000009.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000010",
+        "metadata": {
+          "bench_id": "robointer_droid_000010",
+          "duration_sec": 15.2,
+          "episode_index": 10,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 152,
+          "num_segments": 3,
+          "original_instruction": "Put the blue object inside the drawer.",
+          "saved_at_unix": 1781989432.322345,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10014_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000010.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000011",
+        "metadata": {
+          "bench_id": "robointer_droid_000011",
+          "duration_sec": 16.5,
+          "episode_index": 11,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 165,
+          "num_segments": 2,
+          "original_instruction": "Put the rubber band around the jar.",
+          "saved_at_unix": 1781989508.79487,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10017_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000011.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000012",
+        "metadata": {
+          "bench_id": "robointer_droid_000012",
+          "duration_sec": 15.2,
+          "episode_index": 12,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 152,
+          "num_segments": 3,
+          "original_instruction": "Put the blue object inside the drawer.",
+          "saved_at_unix": 1781989676.491641,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10014_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000012.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000013",
+        "metadata": {
+          "bench_id": "robointer_droid_000013",
+          "duration_sec": 16.4,
+          "episode_index": 13,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 164,
+          "num_segments": 2,
+          "original_instruction": "Move the silver cup to the right",
+          "saved_at_unix": 1781989817.499224,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10031_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000013.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000014",
+        "metadata": {
+          "bench_id": "robointer_droid_000014",
+          "duration_sec": 15.4,
+          "episode_index": 14,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 154,
+          "num_segments": 2,
+          "original_instruction": "Put the cloth on the countertop shield",
+          "saved_at_unix": 1781989972.081722,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10002_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000014.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000015",
+        "metadata": {
+          "bench_id": "robointer_droid_000015",
+          "duration_sec": 16.4,
+          "episode_index": 15,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 164,
+          "num_segments": 2,
+          "original_instruction": "Move the silver cup to the right",
+          "saved_at_unix": 1782026462.4116852,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10031_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000015.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000016",
+        "metadata": {
+          "bench_id": "robointer_droid_000016",
+          "duration_sec": 16.5,
+          "episode_index": 16,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 165,
+          "num_segments": 2,
+          "original_instruction": "Put the rubber band around the jar.",
+          "saved_at_unix": 1782026837.9342499,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10017_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000016.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000017",
+        "metadata": {
+          "bench_id": "robointer_droid_000017",
+          "duration_sec": 17.2,
+          "episode_index": 17,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 172,
+          "num_segments": 2,
+          "original_instruction": "Pick the marker from the pot and put it on the table",
+          "saved_at_unix": 1782026995.080075,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10024_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000017.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000019",
+        "metadata": {
+          "bench_id": "robointer_droid_000019",
+          "duration_sec": 17.2,
+          "episode_index": 19,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 172,
+          "num_segments": 2,
+          "original_instruction": "Pick the marker from the pot and put it on the table",
+          "saved_at_unix": 1782027159.0795069,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10024_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000019.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000021",
+        "metadata": {
+          "bench_id": "robointer_droid_000021",
+          "duration_sec": 18.0,
+          "episode_index": 21,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 180,
+          "num_segments": 2,
+          "original_instruction": "Put the tomato inside the silver bowl",
+          "saved_at_unix": 1782027508.68737,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "1000_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000021.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000022",
+        "metadata": {
+          "bench_id": "robointer_droid_000022",
+          "duration_sec": 18.7,
+          "episode_index": 22,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 187,
+          "num_segments": 2,
+          "original_instruction": "Pick the stuffed pineapple and put it beside the oven",
+          "saved_at_unix": 1782027724.6844218,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10021_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000022.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000023",
+        "metadata": {
+          "bench_id": "robointer_droid_000023",
+          "duration_sec": 18.1,
+          "episode_index": 23,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 181,
+          "num_segments": 2,
+          "original_instruction": "Move the cup lid to the right",
+          "saved_at_unix": 1782028121.440753,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10019_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000023.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000024",
+        "metadata": {
+          "bench_id": "robointer_droid_000024",
+          "duration_sec": 18.0,
+          "episode_index": 24,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 180,
+          "num_segments": 2,
+          "original_instruction": "Put the tomato inside the silver bowl",
+          "saved_at_unix": 1782028129.418151,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "1000_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000024.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000025",
+        "metadata": {
+          "bench_id": "robointer_droid_000025",
+          "duration_sec": 18.1,
+          "episode_index": 25,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 181,
+          "num_segments": 2,
+          "original_instruction": "Move the cup lid to the right",
+          "saved_at_unix": 1782028247.6688828,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10019_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000025.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000027",
+        "metadata": {
+          "bench_id": "robointer_droid_000027",
+          "duration_sec": 18.7,
+          "episode_index": 27,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 187,
+          "num_segments": 2,
+          "original_instruction": "Pick the stuffed pineapple and put it beside the oven",
+          "saved_at_unix": 1782028249.932068,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10021_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000027.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000028",
+        "metadata": {
+          "bench_id": "robointer_droid_000028",
+          "duration_sec": 19.4,
+          "episode_index": 28,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 194,
+          "num_segments": 2,
+          "original_instruction": "Pick up the piece of paper from the edge of the table and move it forward.",
+          "saved_at_unix": 1782028251.0510771,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10028_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000028.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000029",
+        "metadata": {
+          "bench_id": "robointer_droid_000029",
+          "duration_sec": 23.2,
+          "episode_index": 29,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 232,
+          "num_segments": 2,
+          "original_instruction": "Pick up a bottle from the tray and put it on the table",
+          "saved_at_unix": 1781989026.641641,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10013_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000029.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000030",
+        "metadata": {
+          "bench_id": "robointer_droid_000030",
+          "duration_sec": 23.2,
+          "episode_index": 30,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 232,
+          "num_segments": 2,
+          "original_instruction": "Pick up a bottle from the tray and put it on the table",
+          "saved_at_unix": 1781989235.3920598,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10013_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000030.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000032",
+        "metadata": {
+          "bench_id": "robointer_droid_000032",
+          "duration_sec": 27.7,
+          "episode_index": 32,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 277,
+          "num_segments": 2,
+          "original_instruction": "Pick up the pink and silver measuring spoon from the open drawer and put it on the kitchen counter",
+          "saved_at_unix": 1781989406.861372,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10023_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000032.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000033",
+        "metadata": {
+          "bench_id": "robointer_droid_000033",
+          "duration_sec": 27.7,
+          "episode_index": 33,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 277,
+          "num_segments": 2,
+          "original_instruction": "Pick up the pink and silver measuring spoon from the open drawer and put it on the kitchen counter",
+          "saved_at_unix": 1781989548.587629,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10023_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000033.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000034",
+        "metadata": {
+          "bench_id": "robointer_droid_000034",
+          "duration_sec": 28.6,
+          "episode_index": 34,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 286,
+          "num_segments": 2,
+          "original_instruction": "Remove the gray toy from the bowl and put in it in the toy sink",
+          "saved_at_unix": 1781989703.87392,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10000_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000034.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000035",
+        "metadata": {
+          "bench_id": "robointer_droid_000035",
+          "duration_sec": 28.6,
+          "episode_index": 35,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 286,
+          "num_segments": 2,
+          "original_instruction": "Remove the gray toy from the bowl and put in it in the toy sink",
+          "saved_at_unix": 1781989832.922223,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10000_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000035.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000036",
+        "metadata": {
+          "bench_id": "robointer_droid_000036",
+          "duration_sec": 27.7,
+          "episode_index": 36,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 277,
+          "num_segments": 3,
+          "original_instruction": "Clean the white lid",
+          "saved_at_unix": 1781989958.760268,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10029_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000036.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000037",
+        "metadata": {
+          "bench_id": "robointer_droid_000037",
+          "duration_sec": 28.5,
+          "episode_index": 37,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 285,
+          "num_segments": 3,
+          "original_instruction": "Put the small white drawer in the top drawer and then close the drawer",
+          "saved_at_unix": 1782026799.073227,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10008_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000037.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000038",
+        "metadata": {
+          "bench_id": "robointer_droid_000038",
+          "duration_sec": 27.7,
+          "episode_index": 38,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 277,
+          "num_segments": 3,
+          "original_instruction": "Clean the white lid",
+          "saved_at_unix": 1782027776.682038,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10029_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000038.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000039",
+        "metadata": {
+          "bench_id": "robointer_droid_000039",
+          "duration_sec": 28.5,
+          "episode_index": 39,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 285,
+          "num_segments": 3,
+          "original_instruction": "Put the small white drawer in the top drawer and then close the drawer",
+          "saved_at_unix": 1782028392.3024828,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10008_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000039.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000042",
+        "metadata": {
+          "bench_id": "robointer_droid_000042",
+          "duration_sec": 31.2,
+          "episode_index": 42,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 312,
+          "num_segments": 2,
+          "original_instruction": "Remove the glass cup from the grey plate.",
+          "saved_at_unix": 1782028910.240899,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10033_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000042.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000043",
+        "metadata": {
+          "bench_id": "robointer_droid_000043",
+          "duration_sec": 32.2,
+          "episode_index": 43,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 322,
+          "num_segments": 2,
+          "original_instruction": "Cover the pot",
+          "saved_at_unix": 1782029502.427871,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "1001_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000043.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000044",
+        "metadata": {
+          "bench_id": "robointer_droid_000044",
+          "duration_sec": 32.2,
+          "episode_index": 44,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 322,
+          "num_segments": 2,
+          "original_instruction": "Cover the pot",
+          "saved_at_unix": 1782029690.059648,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "1001_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000044.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000045",
+        "metadata": {
+          "bench_id": "robointer_droid_000045",
+          "duration_sec": 36.5,
+          "episode_index": 45,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 365,
+          "num_segments": 5,
+          "original_instruction": "put the desktop items into the drawer and close the drawer",
+          "saved_at_unix": 1782035074.98603,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "1002_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000045.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000046",
+        "metadata": {
+          "bench_id": "robointer_droid_000046",
+          "duration_sec": 36.5,
+          "episode_index": 46,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 365,
+          "num_segments": 5,
+          "original_instruction": "put the desktop items into the drawer and close the drawer",
+          "saved_at_unix": 1782035076.611066,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "1002_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000046.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000047",
+        "metadata": {
+          "bench_id": "robointer_droid_000047",
+          "duration_sec": 43.1,
+          "episode_index": 47,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 431,
+          "num_segments": 8,
+          "original_instruction": "Pick up the building block toys from the top of the cabinet and put them in the black bowl.",
+          "saved_at_unix": 1782035293.285214,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10018_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000047.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000050",
+        "metadata": {
+          "bench_id": "robointer_droid_000050",
+          "duration_sec": 43.1,
+          "episode_index": 50,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 431,
+          "num_segments": 8,
+          "original_instruction": "Pick up the building block toys from the top of the cabinet and put them in the black bowl.",
+          "saved_at_unix": 1782035600.186691,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10018_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000050.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000055",
+        "metadata": {
+          "bench_id": "robointer_droid_000055",
+          "duration_sec": 64.7,
+          "episode_index": 55,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 647,
+          "num_segments": 4,
+          "original_instruction": "Put half a spoon of the blue bowl's contents into the small crate",
+          "saved_at_unix": 1782036208.821965,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10026_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000055.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000056",
+        "metadata": {
+          "bench_id": "robointer_droid_000056",
+          "duration_sec": 64.7,
+          "episode_index": 56,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 647,
+          "num_segments": 4,
+          "original_instruction": "Put half a spoon of the blue bowl's contents into the small crate",
+          "saved_at_unix": 1782037226.568701,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10026_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000056.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000057",
+        "metadata": {
+          "bench_id": "robointer_droid_000057",
+          "duration_sec": 74.5,
+          "episode_index": 57,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 745,
+          "num_segments": 8,
+          "original_instruction": "move the object into the box",
+          "saved_at_unix": 1782037424.365624,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10016_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000057.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000058",
+        "metadata": {
+          "bench_id": "robointer_droid_000058",
+          "duration_sec": 74.5,
+          "episode_index": 58,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 745,
+          "num_segments": 8,
+          "original_instruction": "move the object into the box",
+          "saved_at_unix": 1782037593.163038,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10016_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000058.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000059",
+        "metadata": {
+          "bench_id": "robointer_droid_000059",
+          "duration_sec": 75.9,
+          "episode_index": 59,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 759,
+          "num_segments": 3,
+          "original_instruction": "moving the plug from the table and inserting it into the power strip",
+          "saved_at_unix": 1782037804.261682,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10022_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000059.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000060",
+        "metadata": {
+          "bench_id": "robointer_droid_000060",
+          "duration_sec": 75.9,
+          "episode_index": 60,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 759,
+          "num_segments": 3,
+          "original_instruction": "moving the plug from the table and inserting it into the power strip",
+          "saved_at_unix": 1782037814.4746292,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10022_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000060.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000061",
+        "metadata": {
+          "bench_id": "robointer_droid_000061",
+          "duration_sec": 107.3,
+          "episode_index": 61,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 1073,
+          "num_segments": 6,
+          "original_instruction": "Spoon some contents from the white bowl into the green bowl twice",
+          "saved_at_unix": 1782038100.530794,
+          "source_camera_view": "exterior_image_2_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10011_exterior_image_2_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000061.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      },
+      {
+        "id": "robointer_droid_000062",
+        "metadata": {
+          "bench_id": "robointer_droid_000062",
+          "duration_sec": 107.3,
+          "episode_index": 62,
+          "fps": 10.0,
+          "notes": "",
+          "num_frames": 1073,
+          "num_segments": 6,
+          "original_instruction": "Spoon some contents from the white bowl into the green bowl twice",
+          "saved_at_unix": 1782038530.155755,
+          "source_camera_view": "exterior_image_1_left",
+          "source_dataset": "InternRobotics/RoboInter-Data",
+          "source_episode_id": "10011_exterior_image_1_left",
+          "source_family": "droid",
+          "source_subset": "Annotation_with_action_lerobotv21/lerobot_droid_anno",
+          "source_video_member": "chunk-000/observation.images.primary/episode_000062.mp4",
+          "source_video_tar": "Annotation_with_action_lerobotv21/lerobot_droid_anno/videos/chunk-000.tar"
+        }
+      }
+    ],
+    "galaxea": [
+      {
+        "id": "galaxea_002",
+        "metadata": {
+          "bench_id": "galaxea_002",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 43.833,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 1315,
+          "num_segments": 17,
+          "original_instruction": "rearrange the word baai as brain.",
+          "saved_at_unix": 1782046028.3767412,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_change_baai_into_brain",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 17645937
+        }
+      },
+      {
+        "id": "galaxea_007",
+        "metadata": {
+          "bench_id": "galaxea_007",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 35.533,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 1066,
+          "num_segments": 8,
+          "original_instruction": "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+          "saved_at_unix": 1782043442.4866948,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_classify_object_four",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 16021934
+        }
+      },
+      {
+        "id": "galaxea_009",
+        "metadata": {
+          "bench_id": "galaxea_009",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 40.167,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 1205,
+          "num_segments": 14,
+          "original_instruction": "on the green table,place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+          "saved_at_unix": 1782043042.174815,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_classify_object_green_tablecloth",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 53385694
+        }
+      },
+      {
+        "id": "galaxea_011",
+        "metadata": {
+          "bench_id": "galaxea_011",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 29.167,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 875,
+          "num_segments": 12,
+          "original_instruction": "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+          "saved_at_unix": 1782042715.587656,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_classify_object_six",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 13714340
+        }
+      },
+      {
+        "id": "galaxea_013",
+        "metadata": {
+          "bench_id": "galaxea_013",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 22.1,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 663,
+          "num_segments": 6,
+          "original_instruction": "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+          "saved_at_unix": 1782042418.3560488,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_classify_object_three",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 8237639
+        }
+      },
+      {
+        "id": "galaxea_028",
+        "metadata": {
+          "bench_id": "galaxea_028",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 38.667,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 1160,
+          "num_segments": 6,
+          "original_instruction": "pick up the test tube with red pigment and the test tube with blue pigment by grippers and pour them into the container.",
+          "saved_at_unix": 1782044235.754714,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_mix_color_small_test_tube",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 13397729
+        }
+      },
+      {
+        "id": "galaxea_033",
+        "metadata": {
+          "bench_id": "galaxea_033",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 34.867,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 1046,
+          "num_segments": 6,
+          "original_instruction": "pick up the test tube with red pigment and the test tube with blue pigment by grippers and pour them into the container.",
+          "saved_at_unix": 1782042187.830328,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_mix_red_blue_left_large_test_tube",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 8140193
+        }
+      },
+      {
+        "id": "galaxea_037",
+        "metadata": {
+          "bench_id": "galaxea_037",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 18.6,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 558,
+          "num_segments": 6,
+          "original_instruction": "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+          "saved_at_unix": 1782042041.981594,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_mix_red_yellow_large_test_tube",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 12928674
+        }
+      },
+      {
+        "id": "galaxea_039",
+        "metadata": {
+          "bench_id": "galaxea_039",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 51.467,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 1544,
+          "num_segments": 6,
+          "original_instruction": "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+          "saved_at_unix": 1782044021.486969,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_mix_red_yellow_left_large_test_tube",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 13320316
+        }
+      },
+      {
+        "id": "galaxea_041",
+        "metadata": {
+          "bench_id": "galaxea_041",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 27.3,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 819,
+          "num_segments": 6,
+          "original_instruction": "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+          "saved_at_unix": 1782041845.117594,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_mix_red_yellow_right",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 5654705
+        }
+      },
+      {
+        "id": "galaxea_043",
+        "metadata": {
+          "bench_id": "galaxea_043",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 9.167,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 275,
+          "num_segments": 2,
+          "original_instruction": "use the left gripper to place the mouse on the left side of the table onto the mouse pad on the right side.",
+          "saved_at_unix": 1782041677.120574,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_move_mouse",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 2610861
+        }
+      },
+      {
+        "id": "galaxea_045",
+        "metadata": {
+          "bench_id": "galaxea_045",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 12.633,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 379,
+          "num_segments": 3,
+          "original_instruction": "use a gripper to pick up the cup and pour the liquid into a bowl or tray.",
+          "saved_at_unix": 1782041617.312029,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_pour_liquid_mrable_bar_counter",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 4989900
+        }
+      },
+      {
+        "id": "galaxea_047",
+        "metadata": {
+          "bench_id": "galaxea_047",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 13.433,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 403,
+          "num_segments": 3,
+          "original_instruction": "use a gripper to pick up the cup and pour the powder into a bowl or tray.",
+          "saved_at_unix": 1782041553.835809,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_pour_powder_marble_bar_counter",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 5356109
+        }
+      },
+      {
+        "id": "galaxea_049",
+        "metadata": {
+          "bench_id": "galaxea_049",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 13.167,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 395,
+          "num_segments": 3,
+          "original_instruction": "use a gripper to pick up the cup and pour the solid into a bowl or tray.",
+          "saved_at_unix": 1782041472.085706,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_pour_solid",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 3519862
+        }
+      },
+      {
+        "id": "galaxea_050",
+        "metadata": {
+          "bench_id": "galaxea_050",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 12.9,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 387,
+          "num_segments": 3,
+          "original_instruction": "use a gripper to pick up the cup and pour the solid into a bowl or tray.",
+          "saved_at_unix": 1782043844.466497,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_pour_solid_marble_bar_counter",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 4753675
+        }
+      },
+      {
+        "id": "galaxea_052",
+        "metadata": {
+          "bench_id": "galaxea_052",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 13.5,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 405,
+          "num_segments": 4,
+          "original_instruction": "use the gripper to pour the water into the other two cups on black table.",
+          "saved_at_unix": 1782043785.471338,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_pour_water_black_tablecloth",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 4505053
+        }
+      },
+      {
+        "id": "galaxea_058",
+        "metadata": {
+          "bench_id": "galaxea_058",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 11.767,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 353,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the brown bowl.",
+          "saved_at_unix": 1782043658.1506739,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_brown_bowl",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 3931579
+        }
+      },
+      {
+        "id": "galaxea_060",
+        "metadata": {
+          "bench_id": "galaxea_060",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 6.5,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 195,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the brown plate.",
+          "saved_at_unix": 1782043616.974114,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_brown_plate",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 1947724
+        }
+      },
+      {
+        "id": "galaxea_062",
+        "metadata": {
+          "bench_id": "galaxea_062",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 10.667,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 320,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the dish.",
+          "saved_at_unix": 1782043577.7343419,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_dish",
+          "source_episode_index": 0,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000000.mp4",
+          "source_video_size": 3706181
+        }
+      },
+      {
+        "id": "galaxea_065",
+        "metadata": {
+          "bench_id": "galaxea_065",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 4.433,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 133,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the gray plate.",
+          "saved_at_unix": 1782041290.455992,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_gray_plate",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 1310633
+        }
+      },
+      {
+        "id": "galaxea_067",
+        "metadata": {
+          "bench_id": "galaxea_067",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 6.633,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 199,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the pink bowl.",
+          "saved_at_unix": 1782041227.306637,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_pink_bowl",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 2098127
+        }
+      },
+      {
+        "id": "galaxea_069",
+        "metadata": {
+          "bench_id": "galaxea_069",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 8.167,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 245,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the white box.",
+          "saved_at_unix": 1782041178.975012,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_white_box",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 2271401
+        }
+      },
+      {
+        "id": "galaxea_071",
+        "metadata": {
+          "bench_id": "galaxea_071",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 4.333,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 130,
+          "num_segments": 2,
+          "original_instruction": "use a gripper to pick the target object and place on the yellow basket.",
+          "saved_at_unix": 1782041124.069246,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_storage_object_yellow_basket",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 1093776
+        }
+      },
+      {
+        "id": "galaxea_073",
+        "metadata": {
+          "bench_id": "galaxea_073",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 14.867,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 446,
+          "num_segments": 2,
+          "original_instruction": "use the gripper to open the drawer and close the red drawer.",
+          "saved_at_unix": 1782040904.878165,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_toggle_drawer_red",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 6058007
+        }
+      },
+      {
+        "id": "galaxea_075",
+        "metadata": {
+          "bench_id": "galaxea_075",
+          "camera": "observation.images.cam_head_left_rgb",
+          "duration_sec": 13.4,
+          "fps": 30.0,
+          "notes": "",
+          "num_frames": 402,
+          "num_segments": 2,
+          "original_instruction": "use the gripper to open the drawer and close the yellow drawer.",
+          "saved_at_unix": 1782040828.9740229,
+          "source_dataset": "RoboCOIN/Galaxea_R1_Lite_toggle_drawer_yellow",
+          "source_episode_index": 1,
+          "source_family": "galaxea",
+          "source_video_path": "videos/chunk-000/observation.images.cam_head_left_rgb/episode_000001.mp4",
+          "source_video_size": 4839373
+        }
+      }
+    ]
+  }
+}

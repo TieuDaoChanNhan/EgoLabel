@@ -1,0 +1,121 @@
+row,task,gold_label,pred_label,match
+1,"Place and stack plates onto a shelf","Put the top purple plate on the shelf","Place the purple plate on the shelf.",y
+2,"Pick & Place Office Desk Supplies","Put the yellow spiral keychain into the bottom yellow bin","Place the yellow object in the yellow container.",y
+3,"Nest bowls inside each other","Stack the orange bowl on the green bowl","Place the orange bowl inside the white bowl.",n
+4,"set a table","place the bottom white plate to the head of table closer to you","Place the plate on the table.",y
+5,"Pick the stuffed pineapple and put it beside the oven","pick up the soft pineapple from the table","Pick the stuffed pineapple",n
+6,"use a gripper to pick up the cup and pour the liquid into a bowl or tray.","pour the liquid from the cup into the blue bowl","pour liquid from cup into blue bowl",y
+7,"Fold laundry","Stack the white-patterned shirt on top of the dark blue pants","Place the patterned cloth on the black cloth.",y
+8,"Sort candy by brand, put in halloween buckets","Put the red chocolate into the green bucket","Place red candy into green bucket",y
+9,"Sort candy by brand, put in halloween buckets","Put the orange chocolate into the orange bucket","Pick up a red candy from the table.",n
+10,"Nest bowls inside each other","Stack the white bowl on top of the black bowl","Place the white bowl on top of the black bowl.",y
+11,"Pick and place Stapler, Stapler remover, tape","Put the blue tape into the white bin","Place the tape in the white container.",y
+12,"Pick & Place Food Item","Put the pink donut into the yellow bin","Place the pink object into the yellow container.",y
+13,"Record yourself placing items back onto shelves. Show the full approach, positioning, and placement motion with hands visible.","pick up one book from the top of the book stack","Place the book on the shelf.",y
+14,"Pick & Place Office Desk Supplies","Put the blue bin with crayon boxes on the shelf","Place the blue box on the black mesh tray.",n
+15,"Pick & Place Office Desk Supplies","Put the yellow crayon box into the bottom right black bin","Place the yellow object in the black container.",y
+16,"Sort Halloween decoration","Put the white skull toy into the yellow basket","noop",n
+17,"fold the laundry items neatly","pick up the patterned cloth","fold the patterned fabric with both hands",n
+18,"Pick & Place Office items","Put the top-left red charger adapter into the transparent bin","Place the red object into the transparent container.",y
+19,"Pick & place school supplies into a supply box","Put the yellow pen into the transparent bin","Pick up the green pen from the table.",n
+20,"use a gripper to pick the target object and place on the brown bowl.","place the yellow banana inside the white bowl on the left","Place the yellow object into the white bowl.",y
+21,"Put the tomato inside the silver bowl","place the red tomato inside the silver bowl","Place the tomato into the silver bowl",y
+22,"Sort silverware by color (type)","Put the bottom left blue spoon into the orange bin","Place the spoon into the orange bowl.",n
+23,"Place and stack plates onto a shelf","Put the blue plate on the shelf","Place the teal plate on the shelf.",y
+24,"move the object into the box","move the yellow cloth to the left","move the yellow object into the box",n
+25,"Pick and place slides into the shelf","Put the green slide on the shelf","Place the green slide on the shelf.",y
+26,"Pick & Place Garden tools in Gardening bag","Put the brown trowel into the gardening bag","Pick up the small trowel from the table.",n
+27,"Put the cloth on the countertop shield","pick up the cloth from the purple mat on the table","Place the cloth on the countertop shield",n
+28,"Put the rubber band around the jar.","pull the rubber band and release it","Wrap the rubber band around the jar.",n
+29,"use a spoon to stir contents in a bowl","pick up the green bag with brown powder","pouring brown sugar into the pan",n
+30,"Pick & Place Garden tools in Gardening bag","Return to Home Position","Pick up the garden tool from the table.",n
+31,"open, inspect and close all containers, bottles and jars in front of you","pick up the plastic jar containing white powder from bottom middle of the table","Close the jar with the pink lid.",n
+32,"Pick & place medical supplies in basket/bin","Put the bottom white rolled gauze into the yellow bin","Pick up the white object from the table.",n
+33,"Pick and place Stapler, Stapler remover, tape","Put the red stapler into the orange bin","Place the green object in the orange tray.",n
+34,"Fold laundry","Put the folded gray shirt into the red laundry bin","Place the gray cloth into the red basket.",y
+35,"Record yourself placing items back onto shelves. Show the full approach, positioning, and placement motion with hands visible.","place the four books onto the middle shelf of the white cabinet","Place the book stack onto the shelf.",n
+36,"Pick & Place Food Item","Return to Home Position","Pick up the red and silver object from the table.",n
+37,"","pick up gold-lidded cylindrical container","Hold the yellow container with both hands.",n
+38,"pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.","pour the red pigment from the test tube into the beaker","pour red pigment into the beaker",y
+39,"Stock candles on shelf","Put the silver scented candle on the shelf","Pick up the can from the green tray.",n
+40,"Put half a spoon of the blue bowl's contents into the small crate","pick up the spoon from the blue bowl","Pick up half a spoon of the blue bowl's contents",y
+41,"Clean tables, desks, or shelves with a cloth","fold the cloth","Wipe the table with a cloth.",n
+42,"Pick & Place Mini bowls","Stack the top white patterned bowl on the white patterned bowl on the shelf","Place the orange bowl on the tray.",n
+43,"Pick & Place candle stick holders","Put the gold candle holder on the shelf","Pick up a gold candle stick holder from the table.",n
+44,"","use a green screwdriver to tighten the screw on the toy excavator's wheel","Use the green screwdriver to tighten the screw in the toy truck's wheel.",y
+45,"Put the cloth on the countertop shield","drape the green cloth over the transparent plastic barrier","Place the cloth on the countertop shield",y
+46,"rearrange the word baai as brain.","pick up the left-most pink plastic craft stick next to letter B","move the red 'a' letter to the right of the blue 'B' letter",n
+47,"Place and stack plates onto a shelf","Stack the white plate on top of the green plate on the shelf","Place the white plate on the shelf.",y
+48,"Sort candy by brand, put in halloween buckets","Put the orange gummy into the orange bucket","Place the green candy into the orange bucket.",n
+49,"use a gripper to pick the target object and place on the gray plate.","place the yellow banana on the gray plate","place the banana on the gray plate",y
+50,"Sort clothes","Remove the black pants from the red bin","Place the black cloth into the red basket.",n
+51,"","pick up the left and right shoe lace","Tie shoe laces",n
+52,"","pull the shoelaces to loosen the grey shoe","Tie shoe laces",n
+53,"put the desktop items into the drawer and close the drawer","place the grey electronic meter into the drawer into the right most container","put the orange object into the drawer",n
+54,"Sort produce into baskets","Put the dark green lime into the wire basket","Pick up the avocado.",n
+55,"use the gripper to open the drawer and close the red drawer.","pull the white handle to open the red drawer","open the red drawer",y
+56,"Spray and wipe countertop, clean stovetop, wipe dining table","spray cleaning liquid onto the dining table","Wipe dining table with cloth",n
+57,"Sort Halloween decoration","Put the green skeleton toy into the green basket","Move the green basket to the left.",n
+58,"Cover the pot","place the glass lid on top of the black pot","Cover the pot",n
+59,"Set up tray","Put the white cup on the top left corner of the gray tray","Pick up the white cup from the table.",n
+60,"Put the rubber band around the jar.","put the rubber band around the jar","Wrap the rubber band around the jar.",y
+61,"rearrange the word baai as brain.","place the pink stick verticaly right next to the blue stick (letter I) on the right side of the table","move the pink letter 'A' to the right of the blue letter 'I'",n
+62,"use a gripper to pick up the cup and pour the powder into a bowl or tray.","pour the white powder from the glass cup into the blue tray","pour powder from cup into blue bowl",y
+63,"pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.","pour the red pigment into the clear glass","pour red pigment into pink bowl",n
+64,"Pick & Place Office items","Put the left green hourglass into the green basket","Pick up the yellow container from the table.",n
+65,"Pick and place slides into the shelf","Put the black slide on the shelf","Place the black slide on the shelf.",y
+66,"use a gripper to pick up the cup and pour the solid into a bowl or tray.","place the clear cup on the table right next to the pink bowl","pour the solid into the bowl",n
+67,"move the object into the box","bring the right edge of yellow cloth across and lay it over the folded section.","move the green object into the box",n
+68,"Sort produce into baskets","Put the red tomato into the right transparent bin","Place the tomato in the right basket.",y
+69,"wash the dishes in the sink","scrub the black mug with a sponge under running water in the sink","Rinse the black mug under running water.",y
+70,"rearrange the word baai as brain.","place the pink stick vertically between t","Move the purple letter 'A' to the right of the red 'B'.",n
+71,"Organize paper","Adjust the yellow paper","Move the yellow paper to the left.",y
+72,"Sort produce into baskets","Put the green bell pepper into the gray bin","Place the green pepper into the transparent container.",n
+73,"move the object into the box","place the yellow cloth into a box","move the green cloth into the box",n
+74,"Set up tray","Put the black napkin on the gray tray to the right of the black plate","Place the black cloth on the tray.",y
+75,"Pick and place Stapler, Stapler remover, tape","Put the red tape into the blue bin","Place the red tape in the blue container.",y
+76,"Sort produce into baskets","Return to Home Position","Pick up a strawberry from the left basket.",n
+77,"Put the small white drawer in the top drawer and then close the drawer","pick up the small white box from the shelf","Place the small white drawer in the top drawer",n
+78,"Pick the marker from the pot and put it on the table","pick up the marker from the container","Pick the marker from the pot",y
+79,"Pick and place Granola Bars by type","Put the yellow granola bar into the right black bin","Pick up a blue granola bar",n
+80,"put the desktop items into the drawer and close the drawer","place the grey electronic meter into the drawer into the right most container","put the orange spatula into the drawer",n
+81,"Sort silverware by color (type)","Put the blue spoon into the orange bin","Place the spoon in the green basket.",n
+82,"rearrange the word baai as brain.","adjust the purple stick to better align with other sticks","Move the blue letter 'B' to the left side of the table.",n
+83,"Pick and place slides into the shelf","Return to Home Position","Move the right black slipper to the left side of the shelf.",n
+84,"Pick & place school supplies into a supply box","Put the yellow pen into the blue supply box","Place the yellow marker into the blue container.",y
+85,"Sort silverware by color (type)","Put the blue spoon into the transparent bin","Place the spoon in the transparent container.",n
+86,"use a cloth to dust white shelf","wipe the the middle of white shelf with a purple cloth","dust white shelf with cloth",n
+87,"Organize paper","Adjust the red paper","Move the orange paper to the right side of the table.",n
+88,"place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.","place the orange bag of food into the right basket","place the orange packet in the orange basket",y
+89,"Sort adapters and digital timers","Put the white charger adaptor into the red bin","Pick up a white object from the blue container.",n
+90,"use pitcher to pour water into tall glass and wine glass","pour water from the pitcher into the wine glass","pour water from pitcher into wine glass",y
+91,"Spoon some contents from the white bowl into the green bowl twice","scoop some contents from the white bowl with the spoon","Spoon some contents from the white bowl into the green bowl",y
+92,"Stock candles and vases on shelf","Align the green patterned scented candle with the other scented candles on the shelf","Place the plant on the green tray.",n
+93,"Record yourself picking a single item from a home shelf, bookcase, or closet. Show the full reach-and-grab motion with your hands visible.","place them three books on to the empty shelf","Place the books on the shelf.",y
+94,"Pick & place medical supplies in basket/bin","Put the light blue patient gown into the blue bin","Place the blue cloth into the blue bin.",y
+95,"fold the laundry items neatly","fold the light blue towel in half and smooth it down","fold the blue cloth",y
+96,"rearrange the word baai as brain.","pick up the blue stick from the top center of the table","move the blue letter 'A' to the right of the red letter 'B'",n
+97,"Place and stack plates onto a shelf","Stack the light pink plate on top of the black plate on the shelf","Place the pink plate on the shelf.",n
+98,"open, inspect and close all containers, bottles and jars in front of you","unscrew and remove the green cap from the green bottle","remove green lid from green bottle",y
+99,"use a gripper to pick the target object and place on the white box.","pick up the banana","grab the banana",y
+100,"put the desktop items into the drawer and close the drawer","pick up the grey electronic meter from the table","move the drawer handle",n
+101,"on the green table,place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.","pick up red coke can","place the red can in the right basket",y
+102,"Pick and place slides into the shelf","Put the pink slide on the shelf","Place the pink slide on the shelf.",y
+103,"Pick & place school supplies into a supply box","Put the green pen into the blue supply box","Place the green object into the supply box.",y
+104,"Organize paper","Adjust the papers","Move the black paper to the left of the yellow paper.",n
+105,"Nest bowls inside each other","Stack the pink bowl on the white bowl","Place the pink bowl inside the white bowl.",y
+106,"Sort candy by brand, put in halloween buckets","Put the red gummy into the orange bucket","Place the red candy into the orange bucket.",y
+107,"Pick up the building block toys from the top of the cabinet and put them in the black bowl.","pick up the yellow building block from the top of the cabinet","Pick up the building block toys from the top of the cabinet and put them in the black bowl.",n
+108,"use a gripper to pick up the cup and pour the liquid into a bowl or tray.","pick up the glass with liquid","pick up the cup",y
+109,"Fold laundry","Remove the blue polo shirt from the blue laundry bin","Place the gray shirt into the basket.",n
+110,"Spray and wipe countertop, clean stovetop, wipe dining table","put the spray bottle on the table","Wipe dining table with cloth",n
+111,"use the left gripper to place the mouse on the left side of the table onto the mouse pad on the right side.","grasp the black mouse on the left side of the table with the left gripper","move mouse to the right side of the table",n
+112,"pick up the test tube with red pigment and the test tube with blue pigment by grippers and pour them into the container.","pick up the test tube with red pigment","pick up the test tube with red pigment",y
+113,"Pick and place slippers onto the shelf","Return to Home Position","Pick up the black slippers from the table.",n
+114,"Set up tray","Put the black plate on the gray tray to the bottom right of the white mug","Place the black plate on the tray.",y
+115,"Pick and place slippers onto the shelf","Put the green pair of slippers on the shelf","Pick up the green slipper from the table.",n
+116,"Put the blue object inside the drawer.","pick up the blue block from the table","Pick up the blue object from the counter.",y
+117,"Nest bowls inside each other","Stack the right white bowl on top of the gray bowl","Place the white bowl inside the gray bowl.",y
+118,"Pick the marker from the pot and put it on the table","place the marker on the right top side of the table","Place the marker on the table",y
+119,"Record yourself placing items back onto shelves. Show the full approach, positioning, and placement motion with hands visible.","place three books onto the middle shelf of the white cabinet","Place books on shelf.",y
+120,"pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.","put the test tube into the pink bowl","pour yellow pigment into beaker",n

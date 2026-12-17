@@ -1,0 +1,208 @@
+{
+ "v3_test_refs": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/test_refs.json",
+  "sha256": "bbdd27e708282ddd63b660377c3f432ae2e2d2e333dfc888f160e2f08bb0cfb6"
+ },
+ "v3_test": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/test.json",
+  "sha256": "248075f5d601299a11a145d770b8de8a944d7a166a24772b57d0804234e548cf"
+ },
+ "v3_val_scores": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/val_scores.json",
+  "sha256": "8734a0a87ff5f42eb4f37e361409d00cd913bf65eb744ced1d7044118188a024"
+ },
+ "v3_s2_best": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/s2_best.json",
+  "sha256": "485ca00d4fe8cb5c6fcbc374f468f4df1892222ec7cab5aaae10ec9085ef0d86"
+ },
+ "v3_frames": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/extra/frame_density.json",
+  "sha256": "27f3625f2978d6d989be132153e7b8589d6ba75dcb0dba13d66fa07a55e23dc4"
+ },
+ "v3_grpo_ext": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/extra/grpo_extension.json",
+  "sha256": "3f437641172de32fafe3e83f2d6a3e482007d8f5e78ef29235a2df017938020c"
+ },
+ "v3_student_q35": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/extra/student_qwen35.json",
+  "sha256": "e82a47665874b688647b4efa98db306aedf2f58f829aa00fc46ad13c5010b0c1"
+ },
+ "speed_ours": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/speed/ours.json",
+  "sha256": "46980eb9573ee0044c50f5a67bea94565314ecc1498079fdd9cbb43988e522f5"
+ },
+ "speed_q35": {
+  "ref": "distill-v3",
+  "commit": "e1561203b740b01dc2b2faaea1de06dbbe50c4b7",
+  "path": "distill/v3/results/speed/qwen35-4b.json",
+  "sha256": "710d4fa3c439ff5f420ac072d72a032a7201df67e6e70bf61a0433c1b4b65151"
+ },
+ "judge_agreement": {
+  "ref": "origin/main",
+  "commit": "e0eeb48b33af5b00ef3098aa0599287bde745766",
+  "path": "benchmark/results/zeroshot-v1/judge_agreement/report.json",
+  "sha256": "68be4d41eab36c5ec7199d796ec7198e8148d8ee7be7c45b3c605e6d7c833de7"
+ },
+ "wgo_flora_native": {
+  "ref": "origin/outside-labelers",
+  "commit": "5d9c156a3bb055bc10a928096a257503a260c17c",
+  "path": "benchmark/results/outside-labelers/flora-native/score_all.json",
+  "sha256": "1a4577882307349baa3e25d97303b92dfb762223da9efa7001a4712c78cbe156"
+ },
+ "wgo_lerobot": {
+  "ref": "origin/outside-labelers",
+  "commit": "5d9c156a3bb055bc10a928096a257503a260c17c",
+  "path": "benchmark/results/outside-labelers/lerobot-annotate-qwen36-27b/score_all.json",
+  "sha256": "7f116421d0d149066bda457ba255b70554f974ca4f3b2ff97fef049ae7e271e0"
+ },
+ "wgo_v2_vs_flora": {
+  "ref": "origin/outside-labelers",
+  "commit": "5d9c156a3bb055bc10a928096a257503a260c17c",
+  "path": "benchmark/results/outside-labelers/compare/compare_distill-v2_vs_flora-native_all.json",
+  "sha256": "08f2bada1528724c7d3cd85a8ff87fcb07f5d93a961c7232e2b7cf76edcc5a62"
+ },
+ "libero_orig_goal": {
+  "ref": "origin/downstream-1",
+  "commit": "ad2755c436b32d1d246477a321af312653deb0c8",
+  "path": "downstream/results/original/libero_goal/summary.json",
+  "sha256": "2ca03ae96c08540d490be69b2dd64e8e87ce5c45ba161f27e832fa1d9b06062f"
+ },
+ "libero_orig_para": {
+  "ref": "origin/downstream-1",
+  "commit": "ad2755c436b32d1d246477a321af312653deb0c8",
+  "path": "downstream/results/original/libero_para/summary.json",
+  "sha256": "886c587741bbcd16131c5b0e5a2fdbaec52cf12d7ab3a74d59f61cabecdbbb1f"
+ },
+ "relabel_analysis": {
+  "path": "paper/raw/v4/relabel_analysis.json",
+  "sha256": "031248c9353056505e4b1aa5252aba3b37a0750fbabc747b693133b843740844"
+ },
+ "followups_paired": {
+  "path": "paper/derived/followups_paired.json",
+  "sha256": "91a74c97d2055ffd6cc88147afe3a1b5108d8f71ca6f4ade0f87a168e11ecc1d"
+ },
+ "e2e_given": {
+  "path": "paper/raw/e2e/given/score_all.json",
+  "sha256": "ac7c5ba9491524456da208f6392da8666d8f9c23c6882a48f6aae1b8fbbfa951"
+ },
+ "e2e_none": {
+  "path": "paper/raw/e2e/none/score_all.json",
+  "sha256": "632fea30c5142bac5071801da09c246c2d337a3d6ed0dc825796560a718bc4ec"
+ },
+ "v2_zs": {
+  "ref": "distill-v2",
+  "commit": "404b2cf64878529c55b5d59d54a6faaad48773de",
+  "path": "distill/results/wgo/score_base.json",
+  "sha256": "a5e38fbe002962d3bb921b3e172326ebf0ada764bfd2c9c322c5801f7756dd1b"
+ },
+ "v2_human24k": {
+  "ref": "distill-v2",
+  "commit": "404b2cf64878529c55b5d59d54a6faaad48773de",
+  "path": "distill/results/wgo/score_human_s0_24000.json",
+  "sha256": "8f7edaa5d62bd2453fbf336803e388b468d2052d92b8965fbcc94581b6f7ec79"
+ },
+ "v2_clean24k": {
+  "ref": "distill-v2",
+  "commit": "404b2cf64878529c55b5d59d54a6faaad48773de",
+  "path": "distill/results/wgo/score_cleaned_s0_24000.json",
+  "sha256": "f006491e95557c1baca9150ce5f416a5cc1609391b2e993496cba78cb5d6742d"
+ },
+ "v2_grpo_ds": {
+  "ref": "distill-v2",
+  "commit": "404b2cf64878529c55b5d59d54a6faaad48773de",
+  "path": "distill/results/grpo/wgo/score_grpo_cleaned12k_ds_s0_240.json",
+  "sha256": "525795ed9e86673531335adf99e3e0d30cef12babb0f41ba26044354a871f635"
+ },
+ "v2_grpo_nods": {
+  "ref": "distill-v2",
+  "commit": "404b2cf64878529c55b5d59d54a6faaad48773de",
+  "path": "distill/results/grpo/wgo/score_grpo_cleaned12k_s0_240.json",
+  "sha256": "b08c2f42b385c341847137d5f2545e96d7adbce76898933a4dc5d2b3a906bd68"
+ },
+ "teacher_cost": {
+  "path": "paper/derived/teacher_cost.json",
+  "sha256": "5efedc40d86416d8dbe23ba6952685f1c1282c6064dda85423c8216632f57b4f"
+ },
+ "train_hours": {
+  "path": "paper/derived/train_hours.json",
+  "sha256": "69eb8a1186e2a323a425974c566ef982d87a60105812fc6f2ef32f2b3957de97"
+ },
+ "followups": {
+  "path": "paper/derived/followups.json",
+  "sha256": "816848e0263663c50f27c906644cc04e3e17ec2f586ec85285c84b0dbd4f8deb"
+ },
+ "reward_judge": {
+  "path": "paper/raw/reward_judge_check.json",
+  "sha256": "ed06d2cd35c4ef0aa1fe82a54330abfe17990716c1e4a69e65b8152842b20129"
+ },
+ "seg_flora": {
+  "path": "paper/raw/c0/flora-tempseg/score_all.json",
+  "sha256": "20ba6192c9335482ad532ec43bd65e319280864cb99f88b9386584ff8a408acd"
+ },
+ "seg_qwen38": {
+  "path": "paper/raw/c0/cs-qwen38-27b/score_all.json",
+  "sha256": "f496c36f63c888893fcc1659b2cb56c0b05055421328ea279d8ec512a62a084a"
+ },
+ "libero_ours_goal": {
+  "path": "downstream/results/ours-relabel-task/libero_goal/summary.json",
+  "sha256": "f8c215fcb6ba1ca5c1ce36bef1534416d943e3463bee0e601f62994050309cfa"
+ },
+ "libero_ours_para": {
+  "path": "downstream/results/ours-relabel-task/libero_para/summary.json",
+  "sha256": "faed735c3d941c83168475c09dba109eddc0ec48bbd17bf337aa35dd89c923d1"
+ },
+ "flora_native_bench": {
+  "path": "paper/derived/flora_native_bench.json",
+  "sha256": "8383883896a0ecc5e3c12e9ce1dfc5dc98aafdef5113f12b88945d9603884326"
+ },
+ "test_sets": {
+  "path": "paper/derived/test_sets.json",
+  "sha256": "9e165d389b5949b77823e393f01a690aed15d80dec816140cd89533a235b9efe"
+ },
+ "rc_label_check": {
+  "ref": "origin/downstream-1",
+  "commit": "ad2755c436b32d1d246477a321af312653deb0c8",
+  "path": "downstream/rc/results/label_check.json",
+  "sha256": "529bcf9fa781a49944bf39c24851413999ad7afbeb4a6e5c5f96861b638bcf89"
+ },
+ "rc_benchmark_paper": {
+  "path": "paper/raw/rc_benchmark_paper.json",
+  "sha256": "08e35d1003700cd873de55aed6aca7c29b9390fb0618bb7d40e4944d7eb74325"
+ },
+ "rc_clean": {
+  "ref": "origin/downstream-1",
+  "commit": "ad2755c436b32d1d246477a321af312653deb0c8",
+  "path": "downstream/rc/results/clean_check.json",
+  "sha256": "664573bef78bf6874ed8989c24b3a6e817eba3cbf97da503fa0195dc21788fac"
+ },
+ "rc_policy": {
+  "ref": "origin/downstream-1",
+  "commit": "ad2755c436b32d1d246477a321af312653deb0c8",
+  "path": "downstream/rc/results/policy.json",
+  "sha256": "6253fd937d068c815fe63e580d6bc6d3c027fd76bcb210d03a6d40691eeefecf"
+ },
+ "own_footage": {
+  "status": "pending",
+  "note": "test on the team's own footage"
+ },
+ "human_vs_judge": {
+  "status": "pending",
+  "note": "human ratings against the LLM judge"
+ }
+}

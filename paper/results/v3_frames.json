@@ -1,0 +1,58 @@
+{
+ "what": "EgoLabel-Bench, 4 cells, frames sampled uniformly over each segment, everything else unchanged",
+ "status": "post-hoc diagnostic on the test sets, outside PLAN.md; nothing was chosen on it",
+ "results": {
+  "zs": {
+   "model": "Qwen3-VL-4B zero-shot",
+   "by_frames": {
+    "5": {
+     "mean": 19.09,
+     "wgo_task": 37.34,
+     "wgo_notask": 25.92,
+     "fineart100_task": 9.38,
+     "fineart100_notask": 3.72
+    },
+    "10": {
+     "mean": 20.79,
+     "wgo_task": 37.34,
+     "wgo_notask": 26.55,
+     "fineart100_task": 12.54,
+     "fineart100_notask": 6.73
+    },
+    "16": {
+     "mean": 22.05,
+     "wgo_task": 36.6,
+     "wgo_notask": 27.04,
+     "fineart100_task": 14.97,
+     "fineart100_notask": 9.6
+    }
+   }
+  },
+  "v3final": {
+   "model": "v3 final (cleaned-ds-s0, step 480, trained on 5 frames)",
+   "by_frames": {
+    "5": {
+     "mean": 35.73,
+     "wgo_task": 53.74,
+     "wgo_notask": 39.68,
+     "fineart100_task": 27.72,
+     "fineart100_notask": 21.78
+    },
+    "10": {
+     "mean": 38.17,
+     "wgo_task": 51.26,
+     "wgo_notask": 38.47,
+     "fineart100_task": 35.32,
+     "fineart100_notask": 27.65
+    },
+    "16": {
+     "mean": 39.81,
+     "wgo_task": 52.86,
+     "wgo_notask": 38.61,
+     "fineart100_task": 37.82,
+     "fineart100_notask": 29.94
+    }
+   }
+  }
+ }
+}

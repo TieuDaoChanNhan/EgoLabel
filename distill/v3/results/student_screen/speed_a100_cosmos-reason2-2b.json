@@ -1,0 +1,1 @@
+{"model": "cosmos-reason2-2b", "gpu": 1, "segments": 1600, "failed": 0, "seconds": 123.2, "segments_per_s": 12.986, "gen_tokens_per_segment": 15.1, "label_words": 7.6}

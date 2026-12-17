@@ -1,0 +1,36 @@
+{
+ "n": 743,
+ "acc_a": {
+  "pooled": 0.44549125168236875,
+  "subset_avg": 0.47520382863403104
+ },
+ "acc_b": {
+  "pooled": 0.3876177658142665,
+  "subset_avg": 0.38438563109035345
+ },
+ "diff_pooled": 0.05787348586810226,
+ "diff_subset_avg": 0.09081819754367759,
+ "only_a_right": 108,
+ "only_b_right": 65,
+ "bootstrap": {
+  "pooled": {
+   "ci95": [
+    0.0182,
+    0.0996
+   ],
+   "clear": true,
+   "share_a_better": 0.9995
+  },
+  "subset_avg": {
+   "ci95": [
+    0.0327,
+    0.1372
+   ],
+   "clear": true,
+   "share_a_better": 0.999
+  }
+ },
+ "a": "flora-native/judged.jsonl",
+ "b": "../zeroshot-flora/judged.jsonl",
+ "subset": "all"
+}

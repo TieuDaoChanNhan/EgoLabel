@@ -1,0 +1,870 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[letterpaper,top=0.9in,bottom=0.85in,left=0.7in,right=0.7in,columnsep=0.25in]{geometry}
+\usepackage[numbers,square,comma,sort&compress]{natbib}
+\usepackage{times}
+\usepackage{fancyhdr,enumitem}
+\usepackage{microtype}
+\usepackage[font=small,labelfont=bf,labelsep=period,skip=5pt]{caption}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small GStar Bootcamp 2026 -- Team Project}\fancyfoot[C]{\thepage}
+\setlist{leftmargin=1.2em,topsep=3pt,itemsep=2pt,parsep=0pt,partopsep=0pt}
+\emergencystretch=1.5em
+\renewcommand{\arraystretch}{1.1}
+\renewcommand{\topfraction}{0.9}\renewcommand{\dbltopfraction}{0.9}\renewcommand{\textfraction}{0.08}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}\setlength{\dbltextfloatsep}{12pt plus 2pt minus 2pt}
+\input{math_commands.tex}
+
+\usepackage{graphicx,float}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,multirow,makecell,tabularx}
+\usepackage[table]{xcolor}
+\usepackage{tikz,pgfplots}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\pgfplotsset{compat=1.18}
+\usepackage{hyperref}
+\definecolor{linkblue}{RGB}{20,70,170}
+\hypersetup{colorlinks=true, linkcolor=linkblue, citecolor=linkblue, urlcolor=linkblue}
+\usepackage{url}
+
+% Result numbers come from numbers.tex and tables/, written by make_numbers.py from results/.
+% Settings (data sizes, hyperparameters) are written here and match the code in distill/.
+\newcommand{\pending}{\textcolor{red}{[pending]}}
+\input{numbers.tex}
+\makeatletter\newcommand{\TableRows}[1]{\@@input #1 }\makeatother
+
+\title{\vspace{-1.5em}\bfseries EgoLabel: Distilling a Small Video Subtask Labeler}
+\author{Alois Luong$^{1}$, Van Khue Nguyen$^{2}$, Cuong Tran$^{3}$, Kushagra Agarwal$^{4}$, The Vi Chau$^{5}$\\[0.4ex]
+\normalsize $^{1}$Physical Things Lab, VNG \quad $^{2}$\'Ecole Polytechnique \quad $^{3}$HUST \quad $^{4}$IISER Bhopal \quad $^{5}$University of Information Technology}
+\date{}
+
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{0.9ex plus .3ex minus .2ex}{-0.6em}{\normalsize\bfseries}}
+\renewcommand\section{\@startsection{section}{1}{\z@}{1.6ex plus .4ex minus .2ex}{0.8ex}{\large\bfseries}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}{1.2ex plus .3ex minus .2ex}{0.5ex}{\normalsize\bfseries}}
+\makeatother
+
+\setlength{\belowcaptionskip}{4pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt}
+
+\raggedbottom
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\begin{abstract}
+Robot foundation models are increasingly trained on large video datasets, which depend on subtask captions: short
+instructions that describe each step of a recording. Frontier models can produce such captions, but at the scale of
+modern robot datasets their usage fees become substantial. We present \textbf{EgoLabel}, a 4-billion-parameter
+captioning model distilled from a large proprietary teacher. EgoLabel runs on a single consumer GPU (RTX 5090),
+where it captions \SpeedOurs{} segments per second, or 1{,}000 segments in \MinPerKOurs{} minutes. We evaluate it
+on EgoLabel-Bench, \TestSegments{} hand-annotated segments from WGO-Bench and FineART that are excluded from
+training, and report the percentage of captions that a language-model judge accepts as equivalent to the human
+annotation. EgoLabel scores \RewFullTest{}\%, compared with \ScoreQwenTwentySeven{}\% for Qwen3.6-27B and
+\ScoreFloraNative{}\% for the Flora captioner, both without further training, and \ScoreTeacher{}\% for its teacher.
+This quality comes from the whole training pipeline, which raises the small model from \ScoreBase{}\% before
+training to \RewFullTest{}\%: the teacher rewrites public labels into one style, the small model learns them with
+supervised and then reinforcement learning, and it relabels them in its own words before learning (\RewVsMainSZ{}
+points). In a downstream experiment, a robot policy trained on these captions completes \RcOursAvg\% of subtasks, against \RcDataAvg\% with the dataset's own captions (one run each), a first baseline with clear directions for closing the gap. The practical value is scale: at the measured speed, one consumer GPU would caption a million
+already-cut segments in about \HoursPerMOurs{} hours, without sending video to a hosted service.
+\end{abstract}
+
+% =====================================================================================================
+\section{Overview}
+\label{sec:intro}
+\input{figures/examples.tex}
+
+Robot foundation models are increasingly trained on large and varied collections of video, of robots and of people
+working with their hands. Training on such video needs language labels. Each recording is cut into
+\emph{segments}, one per step, and each segment is given a \emph{subtask caption}: a short instruction that names
+the action, the object and the place (Figure~\ref{fig:examples}).
+
+Writing these captions by hand does not scale to such collections. A large hosted model writes them well, but every
+segment is a paid request, and the video has to leave the machines of the group that recorded it. Open models that
+can be run locally are weaker at this task: on our test set Qwen3.6-27B scores \ScoreQwenTwentySeven{}\%, against
+\ScoreTeacher{}\% for the hosted model we use as a teacher.
+
+We present \textbf{EgoLabel}, a 4-billion-parameter captioning model that runs on a single consumer GPU. It is
+distilled \citep{hinton2015distilling} from a large teacher by a pipeline that rewrites public labels into one
+style, trains the small model with supervised and reinforcement learning, and lets it relabel the captions before
+it learns them (Section~\ref{sec:method}).
+
+We ran this pipeline with two teachers: a \emph{private} one, \texttt{gemini-4-neon}, a hosted model
+reached through a paid API whose weights are not available, and an \emph{open-weight} one, Qwen3.6-27B, which we run
+ourselves in 4-bit form. EgoLabel is the version taught by the private teacher and scores \RewFullTest{}\%. On one RTX 5090 it writes \SpeedOurs{} captions per second. EgoLabel takes the segment boundaries as input; finding them is a separate problem.
+
+The practical value is scale. At the measured speed, one RTX 5090 would caption a million already-cut segments in about \HoursPerMOurs{} hours; the private
+teacher's API would charge about \TeacherUSDPerM{} US dollars for the same. The finished labeler needs no hosted
+service, so footage can stay with the group that recorded it. No private model is required either: with an
+open-weight teacher the same pipeline reaches \OpenRelTest{}\%.
+
+
+% =====================================================================================================
+\section{Results}
+\label{sec:results}
+
+We first define the benchmark, then report caption quality, cost and a downstream robot test. The main findings are:
+\begin{enumerate}
+\item Small can beat large. EgoLabel (4B) scores \RewFullTest{}; the open 27B model Qwen3.6, used as released,
+scores \ScoreQwenTwentySeven{}. It is still \RewGapTeacher{} points below the private model that taught it.
+\item Every stage of the pipeline counts. The 4B model scores \ScoreBase{} before training,
+\ScoreSFTTeacher{} after supervised fine-tuning on the teacher's captions, \ScoreOurs{} after reinforcement
+learning, and \RewFullTest{} when the captions it learns are first relabeled by itself. Relabeling costs no API
+calls and takes about an hour on one GPU.
+\item A stronger teacher alone does not help. Two teachers \TeacherGainAbs{} points apart give students
+that score the same (\MainScoreSeedZero{} and \OpenDirectTest{}) when they learn the teacher's words.
+\item A first measurement on robots. With no simulator data in its training, a policy trained on EgoLabel's
+captions completes \RcOursAvg\% of subtasks, against \RcDataAvg\% for one trained on the dataset's own (one run each). Section~\ref{sec:further} lists ways to close the gap.
+\end{enumerate}
+
+\subsection{EgoLabel-Bench}
+\label{sec:bench}
+We measure captions directly against hand-written ones, on a benchmark we put together for this work.
+
+\paragraph{Data.} EgoLabel-Bench joins two hand-labeled sets that no model trains on:
+WGO-Bench \citep{wgobench} and 100 episodes we picked from FineART \citep{fineart} (CC BY 4.0). Each segment is
+tested with and without the task, and the score is the mean of the four resulting numbers.
+
+The two sets mark steps differently: WGO-Bench splits picking up and placing into two segments, while
+FineART-100 keeps them in one (Appendix~\ref{app:test}).
+
+A model sees 5 frames of one segment and returns one caption. The \emph{task} is one
+sentence that comes with each video in its dataset and states the goal of the whole video, for example ``Stock
+candles on shelf'' for a video whose steps each move one item. It is shared by all segments of that video and does
+not say which step is being shown.
+
+The task names what the video is about, not which step is shown. The correct caption is written inside the task
+never in FineART-100 and for \TaskInWgo{} of 743 WGO-Bench segments, and every model is also tested with the task
+hidden (Appendix~\ref{app:test}). All models receive the same input, except Flora in its native setting. The models we compare are from the
+Qwen3-VL \citep{qwen3vl}, Qwen3.5 \citep{qwen35}, Qwen3.6 \citep{qwen36}, InternVL3.5 \citep{internvl35}
+and Gemma~4 \citep{gemma4} families and Flora \citep{flora}.
+
+\paragraph{Judge.} Correct labels rarely use the same words, so a language model (Qwen3-32B-AWQ \citep{qwen3}) reads the
+hand-written and the predicted label and says whether they describe the same event: same action, object and, where
+it matters, place \citep{llmjudge}. The judge's rubric follows Macrodata's \citep{macroblog}, as transcribed in EgoANT
+\citep{egoant}. A score is the percent of segments judged a match. We checked it in two ways.
+\begin{itemize}
+\item \emph{Against people.} On \HumanN{} pairs, half accepted and half rejected by the judge, two team members rated each pair
+separately, blind from the text, with the judge's rubric. The judge agrees with them on \HumanAgree\%
+($\kappa=\HumanKappa$) and \HumanAgreeTwo\% ($\kappa=\HumanKappaTwo$) of the pairs, and the two people agree with each
+other on \RaterAgree\% ($\kappa=\RaterKappa$), so the judge is about as close to a person as one person is to another.
+It is somewhat more lenient than both: it accepts \JudgeOnlyAccepts{} and \JudgeOnlyAcceptsTwo{} pairs they reject,
+and rejects \PersonOnlyAccepts{} and \PersonOnlyAcceptsTwo{} they accept. The pairs are captions of the 4B model
+before training.
+\item \emph{Against Gemini-3.5-Flash.} The EgoANT project \citep{egoant} released verdicts of Gemini-3.5-Flash, given with the same rubric, for
+\JudgeN{} caption pairs from the human videos of WGO-Bench. Our judge agrees on \JudgeAgree\% ($\kappa=\JudgeKappa$)
+and is stricter: every disagreement is a caption Gemini accepts and our judge rejects. This Gemini model is not the
+one used as the teacher.
+\end{itemize}
+
+\subsection{Subtask captions}
+EgoLabel, the private teacher's relabeled student, scores \RewFullTest{} (Table~\ref{tab:main}). This is
+\RewVsQwen{} points (\RewVsQwenCI{}) above Qwen3.6-27B, higher in all four settings, and above NVIDIA's 27B
+captioner even when that sees its own, longer input.
+
+The Flora report gives 64.7 for its captioner on the ground-truth
+segments of WGO-Bench with the task given; with our judge it scores \WgoFloraNative{}. Their judge is different and
+ours is strict (Section~\ref{sec:bench}), but we have not measured how much of the gap that explains. The private teacher remains \RewGapTeacher{} points ahead.
+
+\begin{table*}[t]
+\centering
+\caption{EgoLabel-Bench (test): share of labels the judge accepts, in percent; higher is better. ``With task'' and ``without'' say whether the model was
+told the video's one-sentence task (Section~\ref{sec:bench}); \textbf{Score} is the mean of the four columns. $^{a}$Mean of 2 training seeds. $^{b}$NVIDIA's
+Flora captioner given our 5 frames instead of its own, longer input.
+$^{c}$One run (Table~\ref{tab:twobytwo}). $^{d}$Up to 64 frames of the segment and its surroundings, Flora's native
+input setting for robot video.}
+\label{tab:main}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+ & & & \multicolumn{2}{c}{WGO-Bench} & \multicolumn{2}{c}{FineART-100} \\
+\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model & Size & \textbf{Score} & with task & without & with task & without \\
+\midrule
+\TableRows{tables/main.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{table*}[t]
+\centering\small
+\caption{EgoLabel-Bench score of the 4B student (Qwen3-VL-4B), by teacher and by training labels. One run each,
+same recipe; differences are paired, with 95\% intervals. ``Teacher alone'' is the teacher labeling the test
+itself. The private-teacher run without relabeling is seed 0 of the main study (two seeds average
+\ScoreOurs{}).}
+\label{tab:twobytwo}
+\setlength{\tabcolsep}{3pt}%
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Teacher & \makecell{Teacher\\alone} & \makecell{Not\\relabeled} & \makecell{Relabeled by\\the student} & \makecell{Relabeling\\adds} \\
+\midrule
+\TableRows{tables/twobytwo.tex}
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\subsection{Which matters: the teacher or the training captions?}
+\label{sec:two}
+
+EgoLabel learns from captions that a teacher produced, so two choices could decide how good it gets.
+\begin{itemize}
+\item \emph{Which teacher:} the private one, which scores \ScoreTeacher{}\% on the test set when it labels it
+itself, or the open-weight one, which scores \ScoreQwenTwentySeven{}\%.
+\item \emph{Which captions the student learns from:} the teacher's captions directly, or captions \emph{relabeled by the student}.
+\end{itemize}
+
+In relabeling, before any
+training, the 4B model looks at the frames again, reads the teacher's caption and writes its own version of it. A
+second small model (Qwen3.5-4B) compares the two and keeps the new one only if both describe the same event;
+otherwise the teacher's caption stays. Relabeled captions are used only in the supervised stage; the reinforcement
+learning stage that follows always rewards a match with the teacher's original captions.
+
+We trained the same 4B model once for each of the four combinations, with the same recipe
+(Table~\ref{tab:twobytwo}). One difference is in the data: the private-teacher run without relabeling had about 6\% more
+segments than the other three in supervised learning and 8\% more in reinforcement learning, because some video frames
+were missing on the second machine. This works against the relabeled run, not for it.
+
+A stronger teacher alone gives no better student: without relabeling, the two students score the same (\MainScoreSeedZero{} and \OpenDirectTest{}), although
+one teacher is \TeacherGainAbs{} points better than the other.
+
+Relabeling helps both, and then the teacher counts. It adds \RewVsMainSZ{} points with the private teacher and \OpenRelVsDirect{} with the open one. After it,
+the private teacher's student is ahead (\RewVsOpenRel{}, \RewVsOpenRelCI{}), and the open teacher's student scores
+above its own teacher (\OpenRelVsQwen{}, \OpenRelVsQwenCI{}). All of the gain is on FineART-100: with the private
+teacher it rises from \MainSZCellFaT{}/\MainSZCellFaN{} (with / without task) to \RewCellFaT{}/\RewCellFaN{}, while
+WGO-Bench does not move.
+
+Relabeled captions are shorter (9.7 to 7.8 words where a caption changed) and \RelChangedReal\% of them differ in
+more than punctuation. On FineART-100 the model trained on them more often says where the object goes: captions
+that only say ``pick up'' fall from \PickOnlyMain\% to \PickOnlyRew\%, and \RelFixedFa{} segments go from wrong to right
+against \RelBrokeFa{} the other way; WGO-Bench shows no real change. This is one run and not a general explanation
+(Appendix~\ref{app:relabel}).
+
+We almost did not see this gain. Besides the test set, we keep a \emph{validation} set: segments held out from the same three datasets we train on,
+used to choose checkpoints. There, relabeling barely changes the score (\ValSeedZero{} to \RewFullVal{}), while on the
+test set it is a clear gain (\MainScoreSeedZero{} to \RewFullTest{}).
+The reason is that the validation captions are written and cut the same way as the training captions, so they do not
+reward a different way of captioning. Judging by validation alone, we would have concluded that relabeling does
+nothing. A model should be checked on video whose captions follow the style it will be used for.
+
+\phantomsection\label{sec:helps}\label{sec:nothelp}We also tested other choices. Each line of Table~\ref{tab:tried} is one question, answered by training with each of two options. The captions come from the private teacher, without relabeling. Numbers are EgoLabel-Bench scores. The 8B run had
+slightly less data and is one run (Appendix~\ref{app:choices}).
+
+\begin{table}[H]
+\centering\small
+\caption{One question per line. EgoLabel-Bench score of the option we use and of the alternative.}
+\label{tab:tried}
+\setlength{\tabcolsep}{3pt}%
+\footnotesize
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.28\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}c>{\raggedright\arraybackslash}p{0.21\linewidth}c@{}}
+\toprule
+Question & We use & Score & Alternative & Score \\
+\midrule
+Should the teacher rewrite the datasets' captions? & yes & \textbf{\ScoreOurs{}} & keep the originals & \ScoreHuman{} \\
+How to use extra segments? & reinforcement learning & \textbf{\ScoreOurs{}} & more supervised training & \ScoreSFTMore{} \\
+Is a bigger student better? & 4B & \textbf{\MainScoreSeedZero{}} & 8B, full pipeline & \SizeEightTest{} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Cost and speed of captioning}
+\label{sec:cost}
+What does it take to caption 1{,}000 steps? A hosted model is paid per request. A small model costs the time of the
+GPU it runs on (Table~\ref{tab:cost}).
+
+\begin{table}[H]
+\centering\small
+\caption{Cost of captioning 1{,}000 steps. The GPU costs \GpuPrice{} US dollars per hour, the rental price we pay for an RTX 5090; the private
+teacher's cost is from its API bill.}
+\label{tab:cost}
+\setlength{\tabcolsep}{2.5pt}%
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Who captions & Runs on & Score & Cost (USD) & Time \\
+\midrule
+Private teacher & paid API & \ScoreTeacher{} & \CostTeacherPerK{} & not measured \\
+\textbf{EgoLabel} & one RTX 5090 & \RewFullTest{} & \CostPerKOurs{} & \MinPerKOurs{} min \\
+Qwen3.5-4B, untrained & one RTX 5090 & \QThreeFiveZS{} & \CostPerKQ{} & \MinPerKQ{} min \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+EgoLabel costs a small fraction of the teacher per caption, and scores below it.
+
+Training is a one-time cost:
+\TrainUSD{} dollars of teacher calls, about the price of captioning \BreakEven{} steps with the teacher directly, plus
+\TrainGPUHours{} hours of an A100 GPU. Beyond that many steps, EgoLabel is the cheaper way.
+
+EgoLabel's time is that of
+the final model labeling the 743 WGO-Bench steps with the task given, 8 requests at a time, including reading the
+videos and extracting the frames. The Qwen3.5-4B time was measured separately, on frames already extracted, so the two
+times are not an exact comparison.
+
+
+\input{figures/overview.tex}
+
+\subsection{Downstream test: training a robot policy}
+\label{sec:libero}
+A good caption score matters only if a robot can learn from the captions. RoboCerebra \citep{robocerebra} has long
+table-top tasks in a simulator, each with a task instruction and a sequence of steps with one sentence each. We
+train the same small policy twice, once with the dataset's sentences and once with EgoLabel's, and test both on
+60 cases with the dataset's sentences (Table~\ref{tab:rc}; setup in Section~\ref{sec:rcsetup}).
+
+\begin{table}[H]
+\centering\scriptsize
+\setlength{\tabcolsep}{2.2pt}
+\caption{RoboCerebra: share of subtasks completed (\%), by case type (Random disturbance, Observation mismatch,
+memory Exploration and Execution, Mix, Ideal) and their mean (Avg). The first block is quoted from the benchmark's
+paper and is for context only: it uses a much larger model, trained far longer. The comparison of this
+paper is between our two rows, both tested with the dataset's sentences (10 trials for theirs, 5 for ours).}
+\label{tab:rc}
+\begin{tabular}{lccccccc}
+\toprule
+Policy & Avg & Ran. & Obs. & Exp. & Exe. & Mix & Ideal \\
+\midrule
+\multicolumn{8}{l}{\textit{Authors: OpenVLA 7B, 200k steps (not comparable)}} \\
+\quad released (LIBERO only) & \RcRowLibero \\
+\quad fine-tuned & \RcRowTuned \\
+\quad + their planner & \RcRowPlanner \\
+\quad + full hierarchy & \RcRowHier \\
+\quad + dataset sentences & \RcRowGT \\
+\midrule
+\multicolumn{8}{l}{\textit{Ours: VLA-Adapter 0.5B, 30k steps}} \\
+\quad dataset sentences & \RcRowData \\
+\quad EgoLabel sentences & \RcRowOurs \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The policy trained on EgoLabel's sentences completes \RcOursAvg\% of subtasks against \RcDataAvg\% (\RcAvgLoss\%
+less), and is lower on every case type. The gap is largest on \texttt{Ideal}:
+\RcOursSub\% against \RcDataSub\% (difference \RcDiff{} points, 95\% interval \RcDiffCI{}, over \RcCases{} cases).
+
+The captions are still usable to a degree that is worth noting. EgoLabel saw no simulator data in training, yet its policy completes \RcOursAvg\% of subtasks, against \RcDataAvg\% with the dataset's captions (one run each). Compared
+sentence by sentence, \RcOurs\% of EgoLabel's captions are judged equivalent to the dataset's, against \RcQwen\% for
+the much larger Qwen3.6-27B and \RcBase\% for the 4B model before training. We did not train a policy on
+uninformative captions, so we cannot say how much of either policy's success comes from the captions at all.
+
+Several points limit what these two rows say.
+\begin{itemize}
+\item Our policies are far smaller than the authors': theirs is OpenVLA
+with a 7B language model, trained for 200k steps of batch 64 on 8 A100 cards, about \RcSampleRatio{} times as many
+samples as ours. They report \RcTheirGT\% with the dataset's step sentences, and our rows compare sentences rather
+than aim at their score.
+\item Both policies are tested with the dataset's sentences, which favors the one trained on them.
+\item There is one run per policy, and both do worst on \texttt{Ideal}, where the authors' does best, which we cannot
+explain, so single types should be read with care.
+\item We count subtasks only: the benchmark's episode success
+also counts steps completed by its scene reset.
+\end{itemize}
+
+% =====================================================================================================
+\section{Room to grow: more input frames}
+\label{sec:frames}
+
+EgoLabel reads only 5 frames of each segment, and it was trained that way. A step that lasts many seconds, or that
+holds both a pick-up and a placing action, is hard to read from so few. Because of the time limit of this project we
+have not trained the final model on more frames. What we can do is give the trained models more frames when they
+label (Table~\ref{tab:frames}).
+
+\begin{table}[H]
+\centering\small
+\caption{EgoLabel-Bench score by the number of frames per segment at test time; nothing is retrained.}
+\label{tab:frames}
+\setlength{\tabcolsep}{3pt}%
+\footnotesize
+\begin{tabular}{lcccc}
+\toprule
+Model & 5 frames & 10 frames & 16 frames & 32 frames \\
+\midrule
+\TableRows{tables/frames.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table*}[t]
+\centering\footnotesize
+\caption{All video used in this work. \emph{Egocentric}: the camera is worn by the person. \emph{Head}: the camera on the
+robot's head. \emph{External} and \emph{top}: a camera that does not belong to the body doing the task. Counts for the
+test sets are segments and videos.}
+\label{tab:sets}
+\begin{tabular}{llllr}
+\toprule
+Use & Source & Who acts & Camera & Segments (videos) \\
+\midrule
+Training and validation & HD-EPIC & a person, in kitchens & egocentric & \multirow{3}{*}{\makecell[r]{40{,}000 training\\1{,}600 validation}} \\
+ & RoboInter-DROID & one-arm robot & external, third person & \\
+ & Galaxea Open-World & two-arm robot & head & \\
+\midrule
+Test: WGO-Bench & HomER & a person, household tasks & egocentric & 470 (25) \\
+ & DROID & one-arm robot & external, third person & 150 (50) \\
+ & Galaxea (RoboCOIN) & two-arm robot & head & 123 (25) \\
+Test: FineART-100 & FineART & two-arm robot, 25 tasks & fixed, top & 1{,}396 (100) \\
+\midrule
+Robot test & RoboCerebra & one-arm robot, simulated & external, third person & 60 test cases \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+More frames help EgoLabel a little: \FramesEgoSixteen{} with 16 frames against \FramesEgoFive{} with 5, and no further
+gain with 32 (\FramesEgoThirtyTwo{}). With 32 frames it does better on FineART-100 and worse on WGO-Bench. Our student
+from before relabeling gains more, from \ScoreOurs{} to \FramesSixteen{} with 16 frames. This table comes from a
+separate run, so EgoLabel's 5-frame score differs slightly from Table~\ref{tab:main} (\FramesEgoFive{} against
+\RewFullTest{}). One run per cell, and no interval was computed.
+\begin{itemize}
+\item Each row should be read on its own, as what more frames do for one model.
+\item The rows are not a comparison with the
+private teacher, whose score (\ScoreTeacher{}\%) was measured on 5 frames and whose paid API we could not run again
+with more.
+\item Labeling also slows down roughly in proportion to the number of frames.
+\item Nothing is retrained, so these runs
+change none of the results above; training on more frames is the natural next step.
+\end{itemize}
+
+% =====================================================================================================
+\section{Methods}
+\label{sec:method}
+
+Figure~\ref{fig:overview} shows the pipeline.
+
+\subsection{Training data and teacher rewriting}
+\paragraph{Data.} Three public datasets, one per kind of video: HD-EPIC (people in kitchens) \citep{hdepic},
+RoboInter-DROID (one-arm robot) \citep{droid,robointer} and Galaxea Open-World (two-arm robot) \citep{galaxea}.
+We drop very short, unlabeled or bad segments, limit repeated labels and keep test videos out: 40{,}000 training
+segments and 1{,}600 for validation. Table~\ref{tab:sets} lists all the video used in this work and where the camera sits. Despite its name, EgoLabel is
+not limited to egocentric video: of the three training sources only HD-EPIC is filmed from a person's own viewpoint,
+while DROID is filmed by external cameras and Galaxea by the robot's head camera.
+
+\paragraph{1. The teacher rewrites.} The three datasets label in very different styles. The teacher sees the
+frames, the task and the original label, and rewrites it in one style: action, object, place. The private teacher is
+\texttt{gemini-4-neon}; the open one is Qwen3.6-27B (4-bit). On the validation set
+\texttt{gemini-4-neon} has the highest score of the candidates (\TvNeon{}; GPT-6.2 Astra \TvAstra{}, a difference that is
+not clear; Appendix~\ref{sec:teacherchoice}).
+
+\paragraph{2. The student relabels (optional).} The untrained student, Qwen3-VL-4B \citep{qwen3vl}, sees the same
+input plus the teacher's label, and writes its own label with the same action, object and place. A small judge
+(Qwen3.5-4B) keeps it only if it matches the teacher's; otherwise the teacher's label stays.
+The relabels replace the labels of the supervised stage only; reinforcement learning (step 4) still uses the
+teacher's labels. This took about an hour
+on one L40 card for \RelSegments{} segments.
+
+\paragraph{3. Supervised fine-tuning (SFT).} The student learns to output the training label (LoRA \citep{lora} on the language
+layers only). Half the time the task is hidden. All settings are in Appendix~\ref{app:hyper}.
+
+\paragraph{4. Reinforcement learning (GRPO).}
+We use GRPO \citep{grpo} in the form of Dr.\,GRPO \citep{drgrpo}. On 6{,}017 new segments the student writes 8 captions each. A
+\emph{reward judge}, Qwen3.5-4B, accepts those that match the \emph{teacher's} label, and the model moves
+toward them. Segments whose 8 captions get the same reward are skipped, as in dynamic sampling \citep{dapo}.
+
+The reward judge was picked before training by a fixed rule, against the test judge on 20{,}000 validation pairs
+(Appendix~\ref{sec:rewardjudge}); the test judge is never used as a reward.
+
+The four main runs differ only in their training labels: 34{,}000 SFT segments, 480 GRPO steps,
+one seed each. Three of them had about 6\% fewer SFT segments because some frames were missing; the run favored by
+this is the private teacher without relabeling.
+
+\subsection{Evaluation protocol}
+
+Input: 5 frames spread evenly over one segment (longest side 640 pixels) and the task of the
+whole video (``Stock candles on shelf''), or ``not given''. Output: one short label. All models get the same
+prompt (Appendix~\ref{app:prompts}).
+
+Training size and checkpoints are chosen on 1{,}600 validation segments from the training
+sources. 
+Intervals are 95\% paired bootstrap intervals over videos or tasks; a difference is \emph{clear} if its interval
+excludes zero.
+
+\subsection{Downstream setup}
+\label{sec:rcsetup}
+
+RoboCerebra \citep{robocerebra} has long table-top tasks in a simulator. Each task has a high-level instruction and
+a sequence of steps with one sentence each. A language model (GPT-o3-mini) wrote the tasks and steps; people then
+demonstrated them and marked where each step starts and ends. At test, a policy gets one step sentence at a time,
+for at most 150 control steps; the simulator checks whether the step's goal is met and then resets the scene to the
+demonstration before the next step. The 60 test cases come in six types: \texttt{Ideal} (nothing changes), objects
+moved during a step, a scene that differs from the plan, two kinds that need memory, and a mix.
+
+Our question is whether a robot can learn from EgoLabel's sentences instead of the dataset's.
+We take \RcDemos{} training demonstrations, which contain \RcSegments{} steps, and write each step's sentence in two
+ways: the one that comes with the dataset, and the one EgoLabel writes after seeing 5 frames of the step and the task.
+We then train the same robot policy (VLA-Adapter Pro \citep{vlaadapter}, 30{,}000 steps) once on each. Images, actions
+and robot states are identical in the two training sets; only the sentence differs.
+
+The setup matches EgoLabel's input and output; checks that the comparison is clean are in Appendix~\ref{app:robot}.
+
+% =====================================================================================================
+\section{Related work}
+\label{sec:related}
+
+Flora \citep{flora}, from NVIDIA, is the closest system: open models that cut robot and
+human videos, caption them and score success. Its captioner is 27B; on robot video it sees up to 64 frames. We ask how far a 4B
+model seeing 5 frames can go.
+
+EgoActionBench \citep{egoactionbench} also trains Qwen3-VL-4B with supervised and
+reinforcement learning, to describe each hand's actions in human video.
+
+A stronger teacher does not always give a
+better student \citep{cho2019efficacy,mirzadeh2020ta}. Fine-tuning on answers generated by the model itself, or in its own style, is known to help \citep{sdft,speakmylanguage}; self-training on a model's filtered outputs is related
+\citep{noisystudent,restem}. We do not claim the rewriting step as new. What we find is that here it changes
+\emph{what} a caption says, not only how, and that validation data from the training sources hides this.
+
+% =====================================================================================================
+\section{Limitations}
+\label{sec:limits}
+The benchmark result has these limits.
+\begin{itemize}
+\item Relabeling helps on one test set only: it adds nothing on WGO-Bench, and each teacher has one run.
+\item With one
+run per cell, the intervals cover the choice of test videos but not run-to-run variation (about one point between two
+seeds).
+\item The judges are mostly not people: the test judge was checked against two people on \HumanN{} pairs only, and
+the reward judge not at all. The relabeling judge accepted some changes of action, and because it is the same model
+as the reward judge (Qwen3.5-4B), relabeling may move captions toward what the reward already accepts; we have not
+separated the two.
+\item A control is missing: a teacher asked directly for the outcome, or a rule turning pick-up
+captions into placing captions, might give the same gain.
+\item The test data are narrow: two sets of 100 videos
+each, and FineART-100 is one two-arm robot.
+\end{itemize}
+The system has its own limits.
+\begin{itemize}
+\item Segment boundaries are given; finding them in a raw video is a separate problem that we do not solve.
+\item The
+reward follows the teacher, so the student cannot learn to be right where the teacher is wrong.
+\item The speed is measured
+on one kind of GPU, in one run over 743 segments.
+\end{itemize}
+
+The robot test uses one small policy, one run per arm, \RcCases{} \texttt{Ideal} cases within 60 test
+cases, and no policy trained on uninformative captions, so we cannot say how much of the success comes from the
+captions at all. Both policies are tested with the dataset's captions.
+
+\section{Further work}
+\label{sec:further}
+The teacher, at \ScoreTeacher{}\%, is still well above EgoLabel at \RewFullTest{}\%. We see clear room to raise this. In one run with slightly less data, an 8B model trained with the full pipeline did not do better than the 4B (\SizeEightTest{}); we have not tried a much
+bigger student with full training. Several directions are promising; we have not yet tested them on EgoLabel.
+\begin{itemize}
+\item Train EgoLabel on more frames; we have only given it more frames at test time
+(Section~\ref{sec:frames}).
+\item Reinforcement learning could run longer: we stopped at 480 steps and have not tried more
+with relabeled captions.
+\item Scaling the student has not been tested properly: the one 8B run had slightly less data and no relabeling.
+\item The same post-training pipeline (teacher rewriting, supervised and then reinforcement learning) could serve three
+tasks for small models: captioning, cutting a video into segments, and tracking the progress of a task as a reward
+signal.
+\item A few captioned examples from the dataset
+to be labeled could set its style, and robot and simulation video of that kind could enter training, which is also the
+most direct step for the robot test.
+\item Before claiming more, we would want a fresh test set, a second seed, more human
+raters, the missing control, and a robot policy trained on uninformative captions.
+\end{itemize}
+
+% =====================================================================================================
+\section{Conclusion}
+EgoLabel is a 4B video labeler that outscores the off-the-shelf 27B open models we compare with and runs on one GPU. Its quality comes from
+each stage of the pipeline: one caption style from the teacher, supervised and reinforcement learning, and the
+model relabeling the captions before it learns them.
+
+It scores \RewGapTeacher{} points below its teacher, and on a first robot test a policy trained on its captions completes \RcOursAvg\% of subtasks, against \RcDataAvg\% with
+the dataset's own. We expect both figures to improve with more frames, longer reinforcement
+learning, relabeling on larger students and data from the target domain (Section~\ref{sec:further}), and the
+benchmark and robot test give a way to check it.
+
+For distillation, a stronger teacher was not
+enough on its own: what the small model learns from also mattered, and we do not yet know exactly why.
+
+\bibliography{refs}
+\bibliographystyle{unsrtnat}
+
+% =====================================================================================================
+\clearpage\onecolumn\raggedbottom
+\appendix
+
+\section{Hyperparameters}
+\label{app:hyper}
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+\multicolumn{2}{l}{\textit{Supervised fine-tuning}} \\
+Trained weights & LoRA rank 16, alpha 32, on the language layers (vision layers fixed) \\
+Optimizer & AdamW, learning rate $10^{-4}$, 8 warm-up steps \\
+Batch & 16 segments, one pass over the data in a fixed order \\
+\midrule
+\multicolumn{2}{l}{\textit{Reinforcement learning (Dr.\,GRPO)}} \\
+Samples per segment & 8, temperature 1.0 \\
+Reward & 1 if the reply is well formed and the reward judge accepts it, else 0 \\
+Optimizer & AdamW, learning rate $10^{-5}$, gradient clipping 1.0 \\
+Steps & 480; checkpoints every 80 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\section{Prompts}
+\label{app:prompts}
+\paragraph{Labeler (all models at test time).}
+This is the fixed-segment prompt of EgoANT \citep{egoant}.
+\begin{quote}\small
+\textit{System:} You label egocentric manipulation subtasks. Describe the completed manipulation event in one
+short imperative phrase. Include the main object and destination/target when visible. Do not narrate the actor.
+Reply with ONLY JSON: \{"label": "..."\}.
+
+\textit{User:} I will send ordered raw frames sampled uniformly from one gold segment. Label the CURRENT segment
+only. Episode task (context only): \{task\}
+\end{quote}
+\paragraph{Teacher (rewriting training labels).}
+\begin{quote}\small
+\textit{System:} You write a short imperative English instruction describing the manipulation event completed
+in a video segment. State the main action, the main object, and the pick-up or put-down location when visible.
+Do not describe the actor or which hand performs the action. Do not state the purpose of the action. Reply with
+ONLY JSON: \{"label": "..."\}.
+
+\textit{User:} I will send frames sampled evenly across one video segment, in order. Episode task (context
+only): \{task\} Original annotation: \{label\} Rewrite the original annotation into a label that follows the
+convention, using the frames to check and correct it.
+\end{quote}
+\paragraph{Student relabeling (Section~\ref{sec:method}).} The labeler prompt above, followed by: Below is a
+reference label for this segment. Using the reference label as a guide, write your own label for the segment in
+your own words, with the same action, main object and destination/target. [Examples of how you phrase labels.]
+Reference label: \{teacher label\}. Reply with ONLY JSON.
+\paragraph{Judge.} The judge reads the gold label, the predicted label and the task. It accepts a prediction
+that describes the same event with the correct main action and object (and source, destination or direction
+when central); synonyms and slightly less detail are fine. It rejects wrong actions or objects, flipped places,
+different events, labels too vague to identify the step, and invented objects. The full rubric is in
+\texttt{benchmark/judge.py}.
+
+\section{Example captions from all models}
+\begin{table}[H]
+\centering\small
+\caption{The segments of Figure~\ref{fig:examples} with the captions of more models.}
+\label{tab:examples-full}
+\begin{tabular}{@{}lp{0.72\linewidth}@{}}
+\toprule
+\TableRows{tables/examples_full.tex}
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\section{Test set details}
+\label{app:test}
+The two sets mark steps differently. This concerns steps that move an object. They are common in both sets but not the only kind: there are also steps
+such as wiping, pouring or folding. Take moving a cup from a table to a shelf:
+
+\begin{center}\small
+\begin{tabular}{ll}
+\toprule
+WGO-Bench: two segments & ``pick up the cup'', then ``put the cup on the shelf'' \\
+FineART-100: one segment & ``put the cup on the shelf'' \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The hand-written captions show this. In WGO-Bench, \GoldPickWgo\% of all captions start with picking something up
+and \GoldPlaceWgo\% with putting or placing it, as two separate steps (the rest are other actions). In FineART-100,
+\GoldPlaceFa\% start with putting or placing and \GoldPickFa\% with picking up: the pick-up happens inside the same
+segment, and the caption does not mention it.
+
+Could the task give away the answer? It says what the whole video is about, so it may name objects that are also in a caption. It does not say
+which step the frames show. Still, we checked two things.
+\begin{itemize}
+\item The correct caption is never written inside the task in FineART-100, and it is for \TaskInWgo{} of 743
+segments in WGO-Bench. In those four the dataset's own task sentence spells out the steps: one task is ``Put the
+rubber band around the jar'' and its first step is captioned the same; three others name the test tubes to pick up one
+after another. Even if all four were right only because of this, the score would change by less than 0.2 points. Such
+tasks can also name steps in other words, which an exact match does not count.
+\item Every model is tested both with the task and with it hidden (``not given''), and Table~\ref{tab:main} shows
+both. Scores are lower without it, so the task helps, and the results without it show what a model reads from the
+frames alone.
+\end{itemize}
+
+\section{What relabeling changes}
+\label{app:relabel}
+\phantomsection\label{sec:mechanism}
+The two models are asked for different things. The teacher is asked for the action, the object \emph{and} where it is
+picked up or put down. The student, when it relabels, gets its usual instruction, ``describe the completed
+manipulation event in one short imperative phrase'', plus the teacher's caption to follow. So its captions are
+shorter: where a caption changed, the mean length went from 9.7 to 7.8 words. A typical case:
+
+\begin{center}\small
+\begin{tabular}{@{}lp{0.62\linewidth}@{}}
+\toprule
+Teacher's caption & ``Pick up the top spoon from the right spoon holder and place it into the bowl on the plate.'' \\
+Student's relabel & ``Place the spoon into the bowl.'' \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In all, \RelChangedReal\% of the \RelSegments{} captions change in more than punctuation. \RelPickToPlace{} that
+began with picking up now begin with placing; in \RelShortened{} of them the teacher had already said where the object
+went, and in \RelAdded{} the student added it. The check that accepts a relabel uses the same written rules as our
+judge, but it only ever compares the relabel with the teacher's caption, never with a test answer.
+
+The model trained on relabeled captions more often says where the object goes. Two examples from FineART-100, chosen
+to show the gain:
+
+\begin{center}\small
+\begin{tabular}{@{}p{0.25\linewidth}p{0.29\linewidth}p{0.36\linewidth}@{}}
+\toprule
+Hand-written answer & Trained on teacher's captions & Trained on relabeled captions \\
+\midrule
+``Put the green spiral keychain into the green bin'' & ``Pick up the object from the table.'' \emph{(wrong)} &
+``Pick up the object from the table and place it into the green container.'' \emph{(right)} \\[2pt]
+``Put the yellow bell pepper into the white bin'' & ``Pick up the yellow bell pepper from the table.'' \emph{(wrong)} &
+``Pick up the yellow object from the table and place it into the basket.'' \emph{(right)} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Over all segments, with the task given:
+\begin{itemize}
+\item On FineART-100, \RelFixedFa{} segments go from wrong to right and \RelBrokeFa{} from right to wrong, and the
+share of captions that only say ``pick up'' falls from \PickOnlyMain\% to \PickOnlyRew\%.
+\item On WGO-Bench,
+\RelFixedWgo{} go from wrong to right and \RelBrokeWgo{} from right to wrong: no real change.
+\end{itemize}
+
+The outputs are longer even though the relabels are shorter. On FineART-100, the model trained on relabeled captions writes \WordsNew{} words per caption against \WordsOld{}, and
+writes ``pick up \dots{} and place \dots'' for \BothNew\% of segments against \BothOld\%. The relabeled captions are
+only the first training stage. The reinforcement learning stage after it is the same in both runs and rewards a match
+with the \emph{teacher's} captions, which are longer. When that stage was also given relabeled captions, the outputs
+stayed short (\WordsRewRew{} words, \BothRewRew\% with both actions). Why the relabeled first stage followed by the
+teacher's rewards gives the longest captions of all, we do not know.
+
+This pattern is also specific to the private teacher: with the open teacher, relabeling raised the score while the
+share with both actions went from \BothOpenOld\% to \BothOpenNew\%. So relabeling helps with both teachers, but the
+examples above describe one run and are not a general explanation of why. The gain is on FineART-100, and we have not
+yet shown it on other kinds of test.
+
+
+\section{Details of the other choices}
+\label{app:choices}
+The 4B and 8B students both went through the full pipeline, supervised and then reinforcement learning, with the private teacher's captions
+and without relabeling. They were not trained on quite the same data: the 8B run was on a second machine where some
+video frames were missing, so it had about 6\% fewer segments in the first stage and 8\% fewer in the second. One run
+each. This says only that the 8B student did not do better here, not that a bigger student cannot.
+
+The three training datasets write their labels in different ways. Before training, the private teacher (\texttt{gemini-4-neon}) looks at the frames and rewrites every label the same way: the action, the object and the place, without the hand used or the purpose.
+Three real examples:
+
+\begin{center}\small
+\begin{tabular}{@{}lp{0.42\linewidth}p{0.36\linewidth}@{}}
+\toprule
+Dataset & Original label & Teacher's rewrite \\
+\midrule
+HD-EPIC & ``With the right hand, adjust the objects in the drawer to make space for the coffee mug.'' &
+``Adjust the objects in the drawer'' \\
+RoboInter & ``transfer the toy truck from on top of the cabinet to inside the cabinet'' &
+``put the toy truck in the cabinet'' \\
+Galaxea & ``Place the apple with the right hand into the middle lower drawer of the refrigerator.'' &
+``Place the apple into the lower drawer of the refrigerator.'' \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+
+\section{Choosing the reward judge}
+\phantomsection\label{sec:rewardjudge}The test judge (Qwen3-32B) is too large to score every sample on the same card that trains the student, so we looked
+for a 4B one. Before any reinforcement learning, three candidates judged the same 20{,}000 validation pairs that the
+32B judge had already judged. The rule was fixed in advance: accept at most 10\% of the pairs the 32B judge rejects,
+then take the highest agreement corrected for chance ($\kappa$).
+
+\begin{center}\small
+\begin{tabular}{lcccc}
+\toprule
+Candidate & Agreement (\%) & $\kappa$ & Wrongly accepts (\%) & Wrongly rejects (\%) \\
+\midrule
+\TableRows{tables/judge_small.tex}
+\bottomrule
+\end{tabular}
+\end{center}
+
+All three passed, and Qwen3.5-4B had the highest $\kappa$. We checked it again on 4{,}000 validation pairs of the
+final data: agreement \RJAgree\%, $\kappa=\RJKappa$, wrongly accepts \RJFalseAccept\%. These numbers measure how well
+it copies the 32B judge, not whether either judge is right (the checks of the test judge are in
+Section~\ref{sec:bench}). The test judge is never used as a reward.
+
+
+\section{Choosing the private teacher}
+\label{sec:teacherchoice}
+We compared hosted and open models on the 1{,}600 validation segments from our three training sources. Each model
+labels a segment from 5 frames and the task, and gemini-3.6-flash judges the label against the dataset's own
+annotation. The score is the mean of the three sources. Table~\ref{tab:teacherval} shows the results.
+
+\begin{table}[H]
+\centering
+\caption{Teacher candidates on the validation set, in percent; cost is for labeling all 1{,}600 segments, in US
+dollars. The judge and the data differ from EgoLabel-Bench, so these scores cannot be compared with
+Table~\ref{tab:main}.}
+\label{tab:teacherval}
+\small
+\input{tables/teacher_val.tex}
+\end{table}
+
+We use \texttt{gemini-4-neon} at medium effort: it has the highest score on the whole validation set
+(\TvNeon{}) at a moderate price, and high effort adds no score for more money. GPT-6.2 Astra at high effort is close
+(\TvAstra{}) and cheaper (\TvAstraCost{} against \TvNeonCost{} dollars); the difference of \TvGap{} points
+(\TvGapCI{}) is not clear, and a tie rule that we had written down beforehand would pick the faster Astra. We chose
+Neon for its score. A later GPT-6.3 Astra was run on only part of the set and is not listed. The best open model
+reaches \TvQwenBest{}. The judge was not checked against people on these segments, and each setting was run once.
+
+
+\section{Robot test details}
+\label{app:robot}
+RoboCerebra fits EgoLabel well.
+\begin{itemize}
+\item Demonstrations come cut into steps and with a high-level task, which is exactly what EgoLabel takes: 5 frames
+of a step and the task.
+\item The policy consumes one sentence per step, so EgoLabel's sentences can replace the dataset's
+with nothing else changed.
+\item Steps last \RcSecMed{} s in the median (80\% between \RcSecLo{} and \RcSecHi{} s), inside
+the range of EgoLabel's training segments (\TrainSecMed{} s; \TrainSecLo--\TrainSecHi{} s).
+\item The authors too train on
+100 sampled demonstrations split into single steps.
+\end{itemize}
+
+The benchmark also differs from EgoLabel's training data in ways that may make it harder. EgoLabel captions from a
+fixed third-person camera, not an egocentric one. The images are simulated and
+small (256$\times$256), and the tasks are long and general (``preparing and organizing snacks by using a short
+cabinet, coffee table, \ldots'').
+
+We also checked that the comparison is clean.
+\begin{itemize}
+\item The task is one of EgoLabel's inputs, but the dataset's step sentence appears inside that task for
+\RcInTask{} of the \RcSegments{} steps, so there is nothing to copy.
+\item Reading back the training data of the second
+policy, \RcPolicyOurs{} of \RcSegments{} steps carry EgoLabel's sentence.
+\item The two sets of sentences are word for word
+the same on only \RcSameAsData{} steps.
+\item One thing EgoLabel cannot write: \RcTagged{} of the dataset's sentences end
+with a place name in square brackets, for example ``Open the microwave [heating region]''.
+\end{itemize}
+
+Before training any policy, the judge compared the two sentences step
+by step. EgoLabel's meant the same as the dataset's for \RcOurs\% of steps (Qwen3.6-27B: \RcQwen\%; Qwen3-VL-4B before
+training: \RcBase\%). We had set ourselves a minimum of \RcBar\% before spending time on a policy. EgoLabel did not reach
+it; we trained the policy anyway, to measure how much this costs on the robot.
+
+
+
+\section{Author contributions}
+\begin{itemize}
+\item Alois Luong led the project and provided computing resources, tools and the team's own test set.
+\item Van Khue Nguyen
+built the distillation pipeline, ran the experiments and wrote the paper.
+\item Cuong Tran compared the teachers, ran
+baselines and checked the judge.
+\item Kushagra Agarwal worked on the caption dataset format and caption scoring.
+\item The Vi Chau
+checked the judge and labeled video.
+\end{itemize}
+
+\section{Reproducibility}
+ Code, result files and the script that writes the numbers in this paper are at
+\url{https://github.com/HashBrake/egolabel} (branch \texttt{paper}). The model, the checkpoints behind the
+comparisons, the teacher labels, data splits and test outputs are collected at
+\url{https://huggingface.co/collections/TieuDaoChanNhan/egolabel}. Videos are downloaded
+from their owners.
+
+\end{document}

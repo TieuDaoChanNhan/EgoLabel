@@ -1,0 +1,21 @@
+{
+ "test_cells": [
+  47.52,
+  40.275,
+  24.857,
+  22.851
+ ],
+ "test": 33.876,
+ "fineart_task_style": {
+  "flora_native": {
+   "pick_start_pct": 85.5,
+   "pick_only_pct": 30.2,
+   "names_hand_pct": 100.0
+  },
+  "relabeled": {
+   "pick_start_pct": 76.0,
+   "pick_only_pct": 7.7,
+   "names_hand_pct": 0.1
+  }
+ }
+}

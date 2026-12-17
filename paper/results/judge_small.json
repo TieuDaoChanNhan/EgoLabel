@@ -1,0 +1,87 @@
+{
+  "candidates": {
+    "qwen3p5-4b": {
+      "pooled": {
+        "n": 20000,
+        "agreement": 0.9016,
+        "kappa": 0.7873,
+        "false_accept_rate": 0.0592,
+        "false_reject_rate": 0.1637,
+        "non_json_rate": 0.0
+      },
+      "hdepic": {
+        "n": 17118,
+        "agreement": 0.9031,
+        "kappa": 0.7819,
+        "false_accept_rate": 0.0557,
+        "false_reject_rate": 0.1753,
+        "non_json_rate": 0.0
+      },
+      "robointer": {
+        "n": 2882,
+        "agreement": 0.8924,
+        "kappa": 0.7834,
+        "false_accept_rate": 0.0903,
+        "false_reject_rate": 0.1213,
+        "non_json_rate": 0.0
+      }
+    },
+    "qwen3-4b-2507": {
+      "pooled": {
+        "n": 20000,
+        "agreement": 0.8988,
+        "kappa": 0.7823,
+        "false_accept_rate": 0.0694,
+        "false_reject_rate": 0.1544,
+        "non_json_rate": 0.0
+      },
+      "hdepic": {
+        "n": 17118,
+        "agreement": 0.9025,
+        "kappa": 0.782,
+        "false_accept_rate": 0.0639,
+        "false_reject_rate": 0.1615,
+        "non_json_rate": 0.0
+      },
+      "robointer": {
+        "n": 2882,
+        "agreement": 0.8765,
+        "kappa": 0.7507,
+        "false_accept_rate": 0.1177,
+        "false_reject_rate": 0.1281,
+        "non_json_rate": 0.0
+      }
+    },
+    "gemma4-e4b": {
+      "pooled": {
+        "n": 20000,
+        "agreement": 0.8736,
+        "kappa": 0.7196,
+        "false_accept_rate": 0.0438,
+        "false_reject_rate": 0.2641,
+        "non_json_rate": 0.0009
+      },
+      "hdepic": {
+        "n": 17118,
+        "agreement": 0.8787,
+        "kappa": 0.7175,
+        "false_accept_rate": 0.0387,
+        "false_reject_rate": 0.2788,
+        "non_json_rate": 0.0011
+      },
+      "robointer": {
+        "n": 2882,
+        "agreement": 0.8432,
+        "kappa": 0.6878,
+        "false_accept_rate": 0.0895,
+        "false_reject_rate": 0.2102,
+        "non_json_rate": 0.0
+      }
+    }
+  },
+  "selection": {
+    "selected": "qwen3p5-4b",
+    "reason": "highest kappa among eligible candidates (smaller-model tiebreak within 0.02)",
+    "kappa": 0.7873
+  }
+}

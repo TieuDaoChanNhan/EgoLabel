@@ -1,0 +1,66 @@
+FR|2026-12-16 23:28:31|START on NVIDIA GeForce RTX 5090, 2 MiB
+FR|2026-12-16 23:28:31|download Qwen/Qwen3-VL-4B-Instruct try 1
+Terminated
+FR|2026-12-17 00:07:06|START on NVIDIA GeForce RTX 5090, 2 MiB
+FR|2026-12-17 00:07:06|download Qwen/Qwen3-VL-4B-Instruct try 1
+FR|2026-12-17 01:37:26|downloaded Qwen/Qwen3-VL-4B-Instruct 12G
+FR|2026-12-17 01:39:16|server egolabel up
+FR|2026-12-17 01:39:21|smoke 32 frames rc=0 {"segment_id": "fineart_000760/001", "label": "Place the object onto the shelf.", "json_ok": true, "failed": false, "raw": "{\"label\": \"Place the object onto the shelf.\"}", "model": "egolabel", "pr
+FR|2026-12-17 01:40:59|label egolabel f5 wgo task: 743 rows, 0 failed
+FR|2026-12-17 01:42:36|label egolabel f5 wgo notask: 743 rows, 0 failed
+FR|2026-12-17 01:45:05|label egolabel f5 fineart100 task: 1396 rows, 0 failed
+FR|2026-12-17 01:47:33|label egolabel f5 fineart100 notask: 1396 rows, 0 failed
+FR|2026-12-17 01:50:33|label egolabel f10 wgo task: 743 rows, 0 failed
+FR|2026-12-17 01:53:32|label egolabel f10 wgo notask: 743 rows, 0 failed
+FR|2026-12-17 01:58:13|label egolabel f10 fineart100 task: 1396 rows, 0 failed
+FR|2026-12-17 02:02:54|label egolabel f10 fineart100 notask: 1396 rows, 0 failed
+FR|2026-12-17 02:07:32|label egolabel f16 wgo task: 743 rows, 0 failed
+FR|2026-12-17 02:12:06|label egolabel f16 wgo notask: 743 rows, 0 failed
+FR|2026-12-17 02:19:21|label egolabel f16 fineart100 task: 1396 rows, 0 failed
+FR|2026-12-17 02:26:36|label egolabel f16 fineart100 notask: 1396 rows, 0 failed
+FR|2026-12-17 02:35:05|label egolabel f32 wgo task: 743 rows, 0 failed
+FR|2026-12-17 02:43:26|label egolabel f32 wgo notask: 743 rows, 0 failed
+FR|2026-12-17 02:56:06|label egolabel f32 fineart100 task: 1396 rows, 0 failed
+FR|2026-12-17 03:08:42|label egolabel f32 fineart100 notask: 1396 rows, 0 failed
+FR|2026-12-17 03:17:02|label v3final f32 wgo task: 743 rows, 0 failed
+FR|2026-12-17 03:25:26|label v3final f32 wgo notask: 743 rows, 0 failed
+FR|2026-12-17 03:38:14|label v3final f32 fineart100 task: 1396 rows, 0 failed
+FR|2026-12-17 03:50:53|label v3final f32 fineart100 notask: 1396 rows, 0 failed
+FR|2026-12-17 03:58:46|label zs f32 wgo task: 743 rows, 0 failed
+FR|2026-12-17 04:06:51|label zs f32 wgo notask: 743 rows, 0 failed
+FR|2026-12-17 04:18:28|label zs f32 fineart100 task: 1396 rows, 0 failed
+FR|2026-12-17 04:29:57|label zs f32 fineart100 notask: 1396 rows, 0 failed
+FR|2026-12-17 04:30:27|download Qwen/Qwen3-32B-AWQ try 1
+FR|2026-12-17 08:04:29|downloaded Qwen/Qwen3-32B-AWQ 19G
+FR|2026-12-17 08:06:09|server judge up
+FR|2026-12-17 08:07:02|score egolabel f5 wgo task 53.12
+FR|2026-12-17 08:07:36|score egolabel f5 wgo notask 39.15
+FR|2026-12-17 08:09:10|score egolabel f5 fineart100 task 44.63
+FR|2026-12-17 08:10:16|score egolabel f5 fineart100 notask 38.32
+FR|2026-12-17 08:10:42|score egolabel f10 wgo task 52.44
+FR|2026-12-17 08:11:07|score egolabel f10 wgo notask 38.25
+FR|2026-12-17 08:11:54|score egolabel f10 fineart100 task 46.49
+FR|2026-12-17 08:12:29|score egolabel f10 fineart100 notask 40.4
+FR|2026-12-17 08:12:44|score egolabel f16 wgo task 53.64
+FR|2026-12-17 08:12:57|score egolabel f16 wgo notask 37.6
+FR|2026-12-17 08:13:28|score egolabel f16 fineart100 task 48.85
+FR|2026-12-17 08:13:53|score egolabel f16 fineart100 notask 42.48
+FR|2026-12-17 08:14:07|score egolabel f32 wgo task 49.58
+FR|2026-12-17 08:14:18|score egolabel f32 wgo notask 37.51
+FR|2026-12-17 08:14:45|score egolabel f32 fineart100 task 50.29
+FR|2026-12-17 08:15:05|score egolabel f32 fineart100 notask 44.99
+FR|2026-12-17 08:15:05|MEAN egolabel f5 43.81
+FR|2026-12-17 08:15:05|MEAN egolabel f10 44.4
+FR|2026-12-17 08:15:05|MEAN egolabel f16 45.64
+FR|2026-12-17 08:15:05|MEAN egolabel f32 45.59
+FR|2026-12-17 08:15:49|score v3final f32 wgo task 50.03
+FR|2026-12-17 08:16:17|score v3final f32 wgo notask 36.64
+FR|2026-12-17 08:17:42|score v3final f32 fineart100 task 39.61
+FR|2026-12-17 08:18:50|score v3final f32 fineart100 notask 31.45
+FR|2026-12-17 08:18:50|MEAN v3final f32 39.43
+FR|2026-12-17 08:19:39|score zs f32 wgo task 36.89
+FR|2026-12-17 08:20:16|score zs f32 wgo notask 26.51
+FR|2026-12-17 08:21:41|score zs f32 fineart100 task 10.96
+FR|2026-12-17 08:22:36|score zs f32 fineart100 notask 5.01
+FR|2026-12-17 08:22:36|MEAN zs f32 19.84
+FR|2026-12-17 08:23:08|download cyankiwi/Qwen3.6-27B-AWQ-INT4 try 1

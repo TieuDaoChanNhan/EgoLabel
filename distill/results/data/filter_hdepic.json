@@ -1,0 +1,67 @@
+{
+  "n_narrations_total": 59454,
+  "n_activities_total": 1490,
+  "n_bad_activity_rows_dropped": 6,
+  "bad_activity_rows": [
+    {
+      "video_id": "P04-20240414-065311",
+      "recipe_id": "R02",
+      "high_level_activity_label": "Plate scrambled eggs",
+      "start_time": 1482.0,
+      "end_time": 1455.0
+    },
+    {
+      "video_id": "P09-20240621-093545",
+      "recipe_id": NaN,
+      "high_level_activity_label": "Clean - take discarded bail leaves to food bin",
+      "start_time": 1966.0,
+      "end_time": 1959.0
+    },
+    {
+      "video_id": "P09-20240622-150155",
+      "recipe_id": "R02",
+      "high_level_activity_label": "Transfer potatoes to larger pot and turn on hob",
+      "start_time": 1414.0,
+      "end_time": 1367.0
+    },
+    {
+      "video_id": "P09-2024623-154547",
+      "recipe_id": NaN,
+      "high_level_activity_label": "Fill mug with boiling water and stir",
+      "start_time": 0.0,
+      "end_time": 20.0
+    },
+    {
+      "video_id": "P09-2024623-154547",
+      "recipe_id": NaN,
+      "high_level_activity_label": "Cleanup",
+      "start_time": 20.0,
+      "end_time": NaN
+    },
+    {
+      "video_id": "P09-20240624-160737",
+      "recipe_id": "R06",
+      "high_level_activity_label": "Continue stirring fries",
+      "start_time": 1985.0,
+      "end_time": 1960.0
+    }
+  ],
+  "n_raw_segments": 59454,
+  "filter_funnel": {
+    "video_missing": 0,
+    "start_ge_end": 0,
+    "beyond_video_length": 0,
+    "too_short": 6526,
+    "empty_label": 0,
+    "no_matching_activity": 1565
+  },
+  "n_eligible_after_filters": 51363,
+  "n_train": 13334,
+  "n_val": 1000,
+  "n_test": 1500,
+  "short_frac": {
+    "train": 0.1496,
+    "val": 0.15,
+    "test": 0.15
+  }
+}

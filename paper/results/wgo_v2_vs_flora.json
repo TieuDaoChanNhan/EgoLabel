@@ -1,0 +1,36 @@
+{
+ "n": 743,
+ "acc_a": {
+  "pooled": 0.46433378196500674,
+  "subset_avg": 0.5023133252609122
+ },
+ "acc_b": {
+  "pooled": 0.44549125168236875,
+  "subset_avg": 0.47520382863403104
+ },
+ "diff_pooled": 0.018842530282637993,
+ "diff_subset_avg": 0.02710949662688117,
+ "only_a_right": 127,
+ "only_b_right": 113,
+ "bootstrap": {
+  "pooled": {
+   "ci95": [
+    -0.0538,
+    0.0865
+   ],
+   "clear": false,
+   "share_a_better": 0.6635
+  },
+  "subset_avg": {
+   "ci95": [
+    -0.0323,
+    0.0866
+   ],
+   "clear": false,
+   "share_a_better": 0.821
+  }
+ },
+ "a": "origin/distill-v2:distill/results/grpo/wgo/judged_grpo_cleaned12k_ds_s0_240.jsonl",
+ "b": "flora-native/judged.jsonl",
+ "subset": "all"
+}

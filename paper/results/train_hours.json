@@ -1,0 +1,13 @@
+{
+ "s1-cleaned-s0": {
+  "wall_hours": 7.17,
+  "gpus": 1,
+  "gpu": "A100 40GB"
+ },
+ "s2-cleaned-ds-s1": {
+  "wall_hours": 5.92,
+  "gpus": 2,
+  "gpu": "A100 40GB"
+ },
+ "total_gpu_hours": 19.0
+}

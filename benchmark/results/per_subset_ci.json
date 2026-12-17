@@ -1,0 +1,194 @@
+{
+  "Qwen/Qwen3.6-27B": {
+    "homer": {
+      "episodes": 25,
+      "match": 224,
+      "n": 470,
+      "acc": 0.4766,
+      "ci95": [
+        0.4,
+        0.5602
+      ]
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "match": 67,
+      "n": 150,
+      "acc": 0.4467,
+      "ci95": [
+        0.3459,
+        0.55
+      ]
+    },
+    "galaxea": {
+      "episodes": 25,
+      "match": 66,
+      "n": 123,
+      "acc": 0.5366,
+      "ci95": [
+        0.4,
+        0.7037
+      ]
+    }
+  },
+  "cyankiwi/Qwen3.8-27B-AWQ-INT4": {
+    "homer": {
+      "episodes": 25,
+      "match": 195,
+      "n": 470,
+      "acc": 0.4149,
+      "ci95": [
+        0.3253,
+        0.5017
+      ]
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "match": 65,
+      "n": 150,
+      "acc": 0.4333,
+      "ci95": [
+        0.3419,
+        0.5267
+      ]
+    },
+    "galaxea": {
+      "episodes": 25,
+      "match": 64,
+      "n": 123,
+      "acc": 0.5203,
+      "ci95": [
+        0.36,
+        0.6842
+      ]
+    }
+  },
+  "nvidia/flora-captioner": {
+    "homer": {
+      "episodes": 25,
+      "match": 187,
+      "n": 470,
+      "acc": 0.3979,
+      "ci95": [
+        0.3295,
+        0.4806
+      ]
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "match": 45,
+      "n": 150,
+      "acc": 0.3,
+      "ci95": [
+        0.2273,
+        0.3681
+      ]
+    },
+    "galaxea": {
+      "episodes": 25,
+      "match": 56,
+      "n": 123,
+      "acc": 0.4553,
+      "ci95": [
+        0.3133,
+        0.6277
+      ]
+    }
+  },
+  "Qwen/Qwen3-VL-8B-Instruct": {
+    "homer": {
+      "episodes": 25,
+      "match": 171,
+      "n": 470,
+      "acc": 0.3638,
+      "ci95": [
+        0.2885,
+        0.4377
+      ]
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "match": 63,
+      "n": 150,
+      "acc": 0.42,
+      "ci95": [
+        0.3269,
+        0.5177
+      ]
+    },
+    "galaxea": {
+      "episodes": 25,
+      "match": 50,
+      "n": 123,
+      "acc": 0.4065,
+      "ci95": [
+        0.2847,
+        0.5567
+      ]
+    }
+  },
+  "Qwen/Qwen3-VL-4B-Instruct": {
+    "homer": {
+      "episodes": 25,
+      "match": 184,
+      "n": 470,
+      "acc": 0.3915,
+      "ci95": [
+        0.3035,
+        0.482
+      ]
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "match": 55,
+      "n": 150,
+      "acc": 0.3667,
+      "ci95": [
+        0.2706,
+        0.4651
+      ]
+    },
+    "galaxea": {
+      "episodes": 25,
+      "match": 42,
+      "n": 123,
+      "acc": 0.3415,
+      "ci95": [
+        0.2293,
+        0.5054
+      ]
+    }
+  },
+  "Qwen/Qwen3-VL-2B-Instruct": {
+    "homer": {
+      "episodes": 25,
+      "match": 164,
+      "n": 470,
+      "acc": 0.3489,
+      "ci95": [
+        0.2918,
+        0.4118
+      ]
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "match": 50,
+      "n": 150,
+      "acc": 0.3333,
+      "ci95": [
+        0.25,
+        0.4328
+      ]
+    },
+    "galaxea": {
+      "episodes": 25,
+      "match": 41,
+      "n": 123,
+      "acc": 0.3333,
+      "ci95": [
+        0.2278,
+        0.4889
+      ]
+    }
+  }
+}

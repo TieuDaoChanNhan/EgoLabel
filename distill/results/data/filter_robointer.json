@@ -1,0 +1,40 @@
+{
+  "chunks_used": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120,
+    128,
+    136,
+    144,
+    152
+  ],
+  "n_roots_indexed": 10034,
+  "n_roots_with_both_views": 9952,
+  "n_raw_substasks_read": 32463,
+  "read_funnel": {
+    "missing_file": 0,
+    "bad_time_clip": 49
+  },
+  "filter_funnel": {
+    "excluded_root": 109,
+    "junk_instruction": 28,
+    "junk_substask": 91,
+    "too_short": 66,
+    "quality_not_all_rated": 1777
+  },
+  "n_candidates": 30392,
+  "n_roots_remaining": 9353
+}

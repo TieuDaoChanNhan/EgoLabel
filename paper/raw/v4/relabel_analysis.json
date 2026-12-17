@@ -1,0 +1,56 @@
+{
+ "training": {
+  "segments": 31819,
+  "sft_split_rows": 33983,
+  "changed_pct": 38.5,
+  "pick_to_place": 1138,
+  "place_to_pick": 19,
+  "starts_place_teacher_pct": 37.5,
+  "starts_place_relabel_pct": 41.8
+ },
+ "fineart_gold_starts_pick_pct": 0.0,
+ "fineart_task": {
+  "teacher_labels": {
+   "pick_only_pct": 28.2,
+   "accuracy_by_duration": {
+    "<5 s": {
+     "acc": 37.5,
+     "n": 248
+    },
+    "5-10 s": {
+     "acc": 28.5,
+     "n": 625
+    },
+    "10-20 s": {
+     "acc": 21.3,
+     "n": 436
+    },
+    ">=20 s": {
+     "acc": 21.8,
+     "n": 87
+    }
+   }
+  },
+  "relabeled": {
+   "pick_only_pct": 7.7,
+   "accuracy_by_duration": {
+    "<5 s": {
+     "acc": 54.4,
+     "n": 248
+    },
+    "5-10 s": {
+     "acc": 47.8,
+     "n": 625
+    },
+    "10-20 s": {
+     "acc": 35.1,
+     "n": 436
+    },
+    ">=20 s": {
+     "acc": 33.3,
+     "n": 87
+    }
+   }
+  }
+ }
+}

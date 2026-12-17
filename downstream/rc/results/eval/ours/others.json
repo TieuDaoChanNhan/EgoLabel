@@ -1,0 +1,1085 @@
+{
+  "evaluation_info": {
+    "run_id": "EVAL-robocerebra-openvla-2026_12_14-13_58_24",
+    "timestamp": "2026-12-14T18:08:00.951850",
+    "model_family": "openvla",
+    "pretrained_checkpoint": "/home/user/downstream/runs/rc-ours-s0/outputs/configs+libero_10_no_noops+b16+lr-0.0002+lora-r64+dropout-0.0--image_aug--rc-ours-s0--30000_chkpt",
+    "task_suite_name": "robocerebra",
+    "seed": 7,
+    "num_trials_per_task": 5,
+    "task_types_evaluated": [
+      "Mix",
+      "Random_Disturbance",
+      "Observation_Mismatching",
+      "Memory_Execution",
+      "Memory_Exploration"
+    ]
+  },
+  "configuration": {
+    "use_l1_regression": true,
+    "use_diffusion": false,
+    "use_proprio": true,
+    "center_crop": true,
+    "num_open_loop_steps": 8,
+    "switch_steps": 150,
+    "resume": false,
+    "dynamic": false,
+    "dynamic_shift_description": false,
+    "complete_description": false,
+    "use_init_files": true,
+    "intelligent_resume": true,
+    "dynamic_shift_exclusion": true
+  },
+  "overall_results": {
+    "total_episodes": 250,
+    "total_successes": 34,
+    "overall_success_rate": 0.136,
+    "total_agent_subtasks": 238,
+    "total_possible_subtasks": 2305,
+    "overall_subtask_rate": 0.10325379609544469
+  },
+  "results_by_task_type": {
+    "Mix": {
+      "episodes": 50,
+      "successes": 5,
+      "success_rate": 0.1,
+      "subtask_rate": 0.13333333333333333,
+      "agent_subtasks": 64,
+      "possible_subtasks": 480
+    },
+    "Random_Disturbance": {
+      "episodes": 50,
+      "successes": 3,
+      "success_rate": 0.06,
+      "subtask_rate": 0.08947368421052632,
+      "agent_subtasks": 34,
+      "possible_subtasks": 380
+    },
+    "Observation_Mismatching": {
+      "episodes": 50,
+      "successes": 10,
+      "success_rate": 0.2,
+      "subtask_rate": 0.11515151515151516,
+      "agent_subtasks": 38,
+      "possible_subtasks": 330
+    },
+    "Memory_Execution": {
+      "episodes": 50,
+      "successes": 0,
+      "success_rate": 0.0,
+      "subtask_rate": 0.057692307692307696,
+      "agent_subtasks": 30,
+      "possible_subtasks": 520
+    },
+    "Memory_Exploration": {
+      "episodes": 50,
+      "successes": 16,
+      "success_rate": 0.32,
+      "subtask_rate": 0.12100840336134454,
+      "agent_subtasks": 72,
+      "possible_subtasks": 595
+    }
+  },
+  "detailed_task_results": [
+    {
+      "task_type": "Mix",
+      "case_name": "case7",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 2,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.06666666666666667,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case7/COFFEE_TABLESCENE_prepare_the_coffee_serving_area_by_organizing_tableware_and_cleaning_out_any_residual_liquid.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case9",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 3,
+      "possible_subtasks": 40,
+      "subtask_rate": 0.075,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case9/COFFEE_TABLESCENE_prepare_the_coffee_serving_area_by_organizing_tableware_and_cleaning_out_any_residual_liquid.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case2",
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "agent_subtasks": 9,
+      "possible_subtasks": 45,
+      "subtask_rate": 0.2,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case2/COFFEE_TABLESCENE_prepare_a_hot_buttered_dish_and_a_wine_drink.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case10",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.08333333333333333,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case10/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case6",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 45,
+      "subtask_rate": 0.1111111111111111,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case6/KITCHEN_TABLESCENE_organize_selected_food_items_i.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case1",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 8,
+      "possible_subtasks": 55,
+      "subtask_rate": 0.14545454545454545,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case1/KITCHEN_TABLESCENE_organize_selected_food_items_i.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case3",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 14,
+      "possible_subtasks": 55,
+      "subtask_rate": 0.2545454545454545,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case3/COFFEE_TABLESCENE_combine_ingredients_to_create_a_mixed_sauce_in_a_frying_pan.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case5",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 8,
+      "possible_subtasks": 65,
+      "subtask_rate": 0.12307692307692308,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case5/COFFEE_TABLESCENE_prepare_a_warm_soup_and_a_fresh_milk_beverage.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case8",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case8/COFFEE_TABLESCENE_prepare_the_coffee_serving_area_by_organizing_tableware_and_cleaning_out_any_residual_liquid.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Mix",
+      "case_name": "case4",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 55,
+      "subtask_rate": 0.18181818181818182,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Mix/case4/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case7",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 35,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case7/COFFEE_TABLESCENE_prepare_two_dessert_bowls_and_set_up_the_stovetop_for_cooking.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case9",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 7,
+      "possible_subtasks": 55,
+      "subtask_rate": 0.12727272727272726,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case9/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case2",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 20,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case2/COFFEE_TABLESCENE_arrange_selected_kitchen_items_using_the_robotic_arm.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case10",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 65,
+      "subtask_rate": 0.15384615384615385,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case10/COFFEE_TABLESCENE_prepare_a_serving_arrangement_with_sauces_and_drinks.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case6",
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "agent_subtasks": 1,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.03333333333333333,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case6/COFFEE_TABLESCENE_prepare_a_condiment_plate.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case1",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case1/COFFEE_TABLESCENE_organize_selected_food_items_into_the_white_storage_box.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case3",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 12,
+      "possible_subtasks": 50,
+      "subtask_rate": 0.24,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case3/COFFEE_TABLESCENE_set_up_a_snack_serving_arrangement.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case5",
+      "episodes": 5,
+      "successes": 2,
+      "success_rate": 0.4,
+      "agent_subtasks": 4,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.13333333333333333,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case5/COFFEE_TABLESCENE_prepare_a_snack_tray_with_chocolate_pudding_and_wine.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case8",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 35,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case8/COFFEE_TABLESCENE_organize_selected_food_items_and_beverage_using_available_tableware_and_storage.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Random_Disturbance",
+      "case_name": "case4",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case4/COFFEE_TABLESCENE_prepare_a_bowl_of_snack_and_store_the_kitchen_tool.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": true,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case7",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case7/COFFEE_TABLESCENE_prepare_two_dessert_bowls_and_set_up_the_stovetop_for_cooking.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case9",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 50,
+      "subtask_rate": 0.2,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case9/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case2",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 15,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case2/COFFEE_TABLESCENE_arrange_selected_kitchen_items_using_the_robotic_arm.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case10",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.08333333333333333,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case10/COFFEE_TABLESCENE_prepare_a_serving_arrangement_with_sauces_and_drinks.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case6",
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 25,
+      "subtask_rate": 0.2,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case6/COFFEE_TABLESCENE_prepare_a_condiment_plate.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case1",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 25,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case1/COFFEE_TABLESCENE_organize_selected_food_items_into_the_white_storage_box.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case3",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 8,
+      "possible_subtasks": 45,
+      "subtask_rate": 0.17777777777777778,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case3/COFFEE_TABLESCENE_set_up_a_snack_serving_arrangement.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case5",
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 25,
+      "subtask_rate": 0.4,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case5/COFFEE_TABLESCENE_prepare_a_snack_tray_with_chocolate_pudding_and_wine.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case8",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 30,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case8/COFFEE_TABLESCENE_organize_selected_food_items_and_beverage_using_available_tableware_and_storage.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Observation_Mismatching",
+      "case_name": "case4",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 25,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Ideal/case4/COFFEE_TABLESCENE_prepare_a_bowl_of_snack_and_store_the_kitchen_tool.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": true,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": true
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case7",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case7/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case9",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 70,
+      "subtask_rate": 0.07142857142857142,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case9/COFFEE_TABLESCENE_prepare_a_warm_soup_and_a_fresh_milk_beverage.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case2",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 35,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case2/COFFEE_TABLESCENE_prepare_the_coffee_serving_area_by_organizing_tableware_and_cleaning_out_any_residual_liquid.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case10",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 70,
+      "subtask_rate": 0.07142857142857142,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case10/COFFEE_TABLESCENE_prepare_a_warm_soup_and_a_fresh_milk_beverage.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case6",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.08333333333333333,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case6/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case1",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 35,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case1/COFFEE_TABLESCENE_prepare_the_coffee_serving_area_by_organizing_tableware_and_cleaning_out_any_residual_liquid.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case3",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 45,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case3/COFFEE_TABLESCENE_prepare_the_coffee_serving_area_by_organizing_tableware_and_cleaning_out_any_residual_liquid.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case5",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 35,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case5/COFFEE_TABLESCENE_prepare_a_snack_tray_with_chocolate_pudding_and_wine.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case8",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 70,
+      "subtask_rate": 0.07142857142857142,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case8/COFFEE_TABLESCENE_prepare_a_warm_soup_and_a_fresh_milk_beverage.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Execution",
+      "case_name": "case4",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 40,
+      "subtask_rate": 0.25,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Execution/case4/KITCHEN_TABLESCENE_organize_selected_food_items_i.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case7",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 50,
+      "subtask_rate": 0.1,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case7/COFFEE_TABLESCENE_combine_ingredients_to_create_a_mixed_sauce_in_a_frying_pan.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case9",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 65,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case9/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case2",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 50,
+      "subtask_rate": 0.2,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case2/KITCHEN_TABLESCENE_organize_selected_food_items_i.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case10",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 0,
+      "possible_subtasks": 55,
+      "subtask_rate": 0.0,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case10/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case6",
+      "episodes": 5,
+      "successes": 1,
+      "success_rate": 0.2,
+      "agent_subtasks": 11,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.18333333333333332,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case6/COFFEE_TABLESCENE_combine_ingredients_to_create_a_mixed_sauce_in_a_frying_pan.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case1",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 15,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.25,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case1/KITCHEN_TABLESCENE_organize_selected_food_items_i.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case3",
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 60,
+      "subtask_rate": 0.08333333333333333,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case3/COFFEE_TABLESCENE_prepare_a_hot_buttered_dish_and_a_wine_drink.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case5",
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "agent_subtasks": 10,
+      "possible_subtasks": 70,
+      "subtask_rate": 0.14285714285714285,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case5/COFFEE_TABLESCENE_prepare_a_hot_buttered_dish_and_a_wine_drink.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case8",
+      "episodes": 5,
+      "successes": 0,
+      "success_rate": 0.0,
+      "agent_subtasks": 11,
+      "possible_subtasks": 75,
+      "subtask_rate": 0.14666666666666667,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case8/COFFEE_TABLESCENE_prepare_a_microwaved_snack_bowl__.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    },
+    {
+      "task_type": "Memory_Exploration",
+      "case_name": "case4",
+      "episodes": 5,
+      "successes": 5,
+      "success_rate": 1.0,
+      "agent_subtasks": 5,
+      "possible_subtasks": 50,
+      "subtask_rate": 0.1,
+      "bddl_file": "/home/user/rc/data/RoboCerebraBench/Memory_Exploration/case4/COFFEE_TABLESCENE_prepare_a_hot_buttered_dish_and_a_wine_drink.bddl",
+      "used_init_files": true,
+      "has_step_annotations": true,
+      "configuration": {
+        "dynamic": false,
+        "dynamic_shift_description": false,
+        "resume": true,
+        "complete_description": false,
+        "excludes_forced_completions": false
+      }
+    }
+  ]
+}

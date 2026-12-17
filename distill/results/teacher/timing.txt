@@ -1,0 +1,6 @@
+TIMING|qwen36 arm=cleaned wall_s=958 segments=1600
+TIMING|qwen36 arm=text_only wall_s=164 segments=1600
+RUN|peak_vram_mib=30358
+TIMING|qwen36 arm=cleaned wall_s=5548 segments=12000
+RUN|peak_vram_mib=30312
+TIMING|qwen36 arm=cleaned wall_s=5620 segments=12000

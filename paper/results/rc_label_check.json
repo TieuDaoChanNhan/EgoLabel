@@ -1,0 +1,21 @@
+{
+ "demonstrations": 98,
+ "bar_percent": 60.0,
+ "models": {
+  "ours": {
+   "segments": 887,
+   "matched": 308,
+   "percent": 34.72378804960541
+  },
+  "qwen36": {
+   "segments": 887,
+   "matched": 284,
+   "percent": 32.01803833145434
+  },
+  "base": {
+   "segments": 887,
+   "matched": 162,
+   "percent": 18.26381059751973
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+  "n": 1600,
+  "acc_a": {
+    "pooled": 0.519375,
+    "subset_avg": 0.5624444444444445
+  },
+  "acc_b": {
+    "pooled": 0.466875,
+    "subset_avg": 0.5204444444444444
+  },
+  "diff_pooled": 0.05250000000000005,
+  "diff_subset_avg": 0.04200000000000015,
+  "only_a_right": 158,
+  "only_b_right": 74,
+  "bootstrap": {
+    "pooled": {
+      "ci95": [
+        0.036,
+        0.0677
+      ],
+      "clear": true,
+      "share_a_better": 1.0
+    },
+    "subset_avg": {
+      "ci95": [
+        0.0222,
+        0.0611
+      ],
+      "clear": true,
+      "share_a_better": 1.0
+    }
+  },
+  "a": "distill/results/grpo/val_cleaned/judged_grpo_cleaned12k_s0_240.jsonl",
+  "b": "distill/results/grpo/val_cleaned/judged_cleaned_s0_12000.jsonl",
+  "subset": "all"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3.5-4B",
+  "pairs": 4000,
+  "reference_match": 1337,
+  "reference_no_match": 2663,
+  "agreement": 0.895,
+  "kappa": 0.7565,
+  "false_accept": 0.0473,
+  "false_reject": 0.2199,
+  "thresholds": {
+    "max_false_accept": 0.1,
+    "min_kappa": 0.7
+  },
+  "pass": true
+}

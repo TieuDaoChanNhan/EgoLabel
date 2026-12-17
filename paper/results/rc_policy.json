@@ -1,0 +1,255 @@
+{
+ "dataset": {
+  "subtask": 10.0,
+  "episode": 20.0,
+  "subtasks": [
+   38,
+   380
+  ],
+  "episodes": [
+   10,
+   50
+  ],
+  "by_type": {
+   "Mix": {
+    "subtask": 18.333333333333332,
+    "episode": 10.0,
+    "subtasks": [
+     88,
+     480
+    ],
+    "episodes": [
+     5,
+     50
+    ]
+   },
+   "Random_Disturbance": {
+    "subtask": 13.684210526315791,
+    "episode": 20.0,
+    "subtasks": [
+     52,
+     380
+    ],
+    "episodes": [
+     10,
+     50
+    ]
+   },
+   "Observation_Mismatching": {
+    "subtask": 13.030303030303031,
+    "episode": 20.0,
+    "subtasks": [
+     43,
+     330
+    ],
+    "episodes": [
+     10,
+     50
+    ]
+   },
+   "Memory_Execution": {
+    "subtask": 12.5,
+    "episode": 0.0,
+    "subtasks": [
+     65,
+     520
+    ],
+    "episodes": [
+     0,
+     50
+    ]
+   },
+   "Memory_Exploration": {
+    "subtask": 14.285714285714285,
+    "episode": 30.0,
+    "subtasks": [
+     85,
+     595
+    ],
+    "episodes": [
+     15,
+     50
+    ]
+   }
+  },
+  "all_types": {
+   "subtask": 13.817504655493483,
+   "subtasks": [
+    371,
+    2685
+   ],
+   "types": 6
+  },
+  "avg": 13.638926862611072
+ },
+ "ours": {
+  "subtask": 2.631578947368421,
+  "episode": 0.0,
+  "subtasks": [
+   10,
+   380
+  ],
+  "episodes": [
+   0,
+   50
+  ],
+  "by_type": {
+   "Mix": {
+    "subtask": 13.333333333333334,
+    "episode": 10.0,
+    "subtasks": [
+     64,
+     480
+    ],
+    "episodes": [
+     5,
+     50
+    ]
+   },
+   "Random_Disturbance": {
+    "subtask": 8.947368421052632,
+    "episode": 6.0,
+    "subtasks": [
+     34,
+     380
+    ],
+    "episodes": [
+     3,
+     50
+    ]
+   },
+   "Observation_Mismatching": {
+    "subtask": 11.515151515151516,
+    "episode": 20.0,
+    "subtasks": [
+     38,
+     330
+    ],
+    "episodes": [
+     10,
+     50
+    ]
+   },
+   "Memory_Execution": {
+    "subtask": 5.769230769230769,
+    "episode": 0.0,
+    "subtasks": [
+     30,
+     520
+    ],
+    "episodes": [
+     0,
+     50
+    ]
+   },
+   "Memory_Exploration": {
+    "subtask": 12.100840336134453,
+    "episode": 32.0,
+    "subtasks": [
+     72,
+     595
+    ],
+    "episodes": [
+     16,
+     50
+    ]
+   }
+  },
+  "all_types": {
+   "subtask": 9.236499068901303,
+   "subtasks": [
+    248,
+    2685
+   ],
+   "types": 6
+  },
+  "avg": 9.049583887045188,
+  "steps90k": {
+   "by_type": {
+    "Ideal": {
+     "subtask": 2.631578947368421,
+     "episode": 0.0,
+     "subtasks": [
+      10,
+      380
+     ],
+     "episodes": [
+      0,
+      50
+     ]
+    },
+    "Mix": {
+     "subtask": 14.791666666666666,
+     "episode": 20.0,
+     "subtasks": [
+      71,
+      480
+     ],
+     "episodes": [
+      10,
+      50
+     ]
+    },
+    "Random_Disturbance": {
+     "subtask": 11.052631578947368,
+     "episode": 8.0,
+     "subtasks": [
+      42,
+      380
+     ],
+     "episodes": [
+      4,
+      50
+     ]
+    },
+    "Observation_Mismatching": {
+     "subtask": 11.515151515151516,
+     "episode": 20.0,
+     "subtasks": [
+      38,
+      330
+     ],
+     "episodes": [
+      10,
+      50
+     ]
+    },
+    "Memory_Execution": {
+     "subtask": 5.769230769230769,
+     "episode": 0.0,
+     "subtasks": [
+      30,
+      520
+     ],
+     "episodes": [
+      0,
+      50
+     ]
+    },
+    "Memory_Exploration": {
+     "subtask": 8.907563025210084,
+     "episode": 40.0,
+     "subtasks": [
+      53,
+      595
+     ],
+     "episodes": [
+      20,
+      50
+     ]
+    }
+   },
+   "avg": 9.111303750429137
+  }
+ },
+ "difference": {
+  "subtask": 7.368421052631579,
+  "ci95": [
+   1.4705882352941178,
+   14.366197183098592
+  ],
+  "cases_dataset_better": 4,
+  "cases_ours_better": 0,
+  "cases": 10
+ }
+}

@@ -1,0 +1,1909 @@
+{
+  "repo": "OpenGalaxea/Galaxea-Open-World-Dataset",
+  "revision": "df670d8dc3f2b369f55d28a3428b8639f0dab37d",
+  "n_archives": 227,
+  "n_archives_scanned": 225,
+  "n_archives_failed": 2,
+  "all_archives": {
+    "gb": 2867.6,
+    "episodes": 22571,
+    "segments": 109710,
+    "distinct_labels": 17505,
+    "segments_after_cap": 54487,
+    "task_groups": 175
+  },
+  "filter_funnel": {
+    "runs": 123190,
+    "kept": 109710,
+    "no_english_label": 4946,
+    "not_qualified": 8531,
+    "too_short": 3
+  },
+  "target_after_cap": 20449,
+  "chosen": {
+    "archives": 66,
+    "gb": 522.2,
+    "segments": 33503,
+    "distinct_labels": 7374,
+    "segments_after_cap": 20744,
+    "task_groups": 62,
+    "names": [
+      "Take_and_place_tableware_20250620_001",
+      "Opening_Or_Closing_Refrigerator_Drawers_To_Store_And_Retrieve_Items20250624_002",
+      "Turn_On_And_Off_The_Air_Conditioner_20250802_012",
+      "Pick_Up_Or_Put_Down_The_Clip20250619",
+      "Pour_The_Leftover_Food_20250724_010",
+      "Store_The_Dolls_20250719_008",
+      "Arrange_The_Tray_20250725_010",
+      "Put_Clothes_Into_The_Basket_20250731_012",
+      "Turn_On_And_Off_Central_Air_Conditioning_System_20250623_002",
+      "Arrange_The_Fruits_20250822_013",
+      "Organize_Refrigerated_shelf_20250703_003",
+      "Clean_The_Sink_20250730_012",
+      "Open_Close_Lid_Stirring_20250618_001",
+      "Organize_trays_20250621_001",
+      "Arrange_Throw_Pillows_On_Living_Room_Sofa_20250624_002",
+      "Organizing_Desktop_Trash_20250630_003",
+      "Turn_On_Off_The_Light_20250619_001",
+      "Organize_The_Seasoning_Shelf_20250620_001",
+      "Open_And_Close_The_Nightstand_To_Place_Items_20250802_012",
+      "Put_The_Flowers_In_The_Vase20250618_001",
+      "Organize_The_Signs20250618_001",
+      "Arrange_Toiletries_20250731_012",
+      "Open_Or_Close_The_Cabinet_Door_To_Place_Items_20250719_008",
+      "Clean_The_Mirror_20250731_012",
+      "Arrange_The_Tray_20250822_013",
+      "Handle_The_Wooden_Barrel_Lid20250619_001",
+      "Desktop_Garbage_Decluttering_20250712_006",
+      "Take_A_Drink_Out_Of_Fridge_And_Put_It_On_Table_20250712_006",
+      "Organize_The_Toiletries_20250719_008",
+      "Handle_Plates_20250619_001",
+      "Open_And_Close_The_Refrigerator_Drawer_To_Place_Items_20250802_012",
+      "Organize_Refrigerator_Items0250703_002",
+      "PourWater_20250614",
+      "Doll_Storage_20250731_012",
+      "Use_Of_Objects_20250704_003",
+      "Wipe_The_Desktop_20250801_012",
+      "Sliding_Bar_Stool_20250625_002",
+      "Desktop_Garbage_Organizing20250721_008",
+      "Put_The_Pen_Into_The_Pen_Holder_20250722_008",
+      "Clothes_Into_The_Basket_20250728_010",
+      "Organize_Mineral_Water_Bottles_0n_The_Table_20250709_006",
+      "Stir-Fry_Dishes_20250726_010",
+      "From_Kitchen_To_Bedroom20250703_002",
+      "Make_Milk_Powder_20250731_012",
+      "Pull_Out_The_Cap_20250725_010",
+      "Organize_Potato_Chip_Shelves_20250701_003",
+      "Open_And_Close_The_Notebook20250628_002",
+      "Replace_The_Toilet_Paper_Roll_20250712_006",
+      "Plug_Into_A_Fixed_Socket_20250722_008",
+      "Bedside_Console_With_Switch_Panel20250624_002",
+      "Twist_The_Bottle_Cap20250619_001",
+      "Pour_Leftovers_20250802_012",
+      "Make_The_Bed_20250730_012",
+      "Put_Clothes_Into_The_Basket_20250813_011",
+      "Plug_Into_A_Fixed_Socket_20250710_006",
+      "Switch_The_Sign_20250616_001",
+      "Turn_0n_The_Food_Pot20250618_001",
+      "Dispose_Of_Garbage_In_The_Trash_Can",
+      "Uncap_The_Pen_20250804_012",
+      "Take_a_bowl_from_the_cabinet_20250620_001",
+      "Make_Breakfast_20250726_010",
+      "Open_And_Close_The_Refrigerator_Drawer_To_Place_Items_20250728_010",
+      "Locker_torage_And_Retrieval20250623_002",
+      "Turn_On_And_Turn_Off_The_Air_Conditioner_20250724_010",
+      "Organize_The_Wall-mounted_Coat_Rack_20250716_006",
+      "Arrange_Sofa_Cushions_20250708_006"
+    ]
+  },
+  "per_archive": {
+    "Adjust_The_Air_Conditioner_Temperature_20250711_006": {
+      "gb": 6.322,
+      "episodes": 100,
+      "segments": 491,
+      "distinct_labels": 19,
+      "scan_mb": 46,
+      "stopped": "first_video"
+    },
+    "Arrange_Fruits_20250819_011": {
+      "gb": 16.416,
+      "episodes": 114,
+      "segments": 471,
+      "distinct_labels": 23,
+      "scan_mb": 73,
+      "stopped": "first_video"
+    },
+    "Arrange_Mineral_Water_Bottles_On_The_Desk_20250721_008": {
+      "gb": 6.782,
+      "episodes": 60,
+      "segments": 421,
+      "distinct_labels": 48,
+      "scan_mb": 51,
+      "stopped": "first_video"
+    },
+    "Arrange_Sofa_Cushions_20250708_006": {
+      "gb": 20.239,
+      "episodes": 99,
+      "segments": 735,
+      "distinct_labels": 269,
+      "scan_mb": 112,
+      "stopped": "first_video"
+    },
+    "Arrange_Sofa_Cushions_20250804_012": {
+      "gb": 12.527,
+      "episodes": 53,
+      "segments": 310,
+      "distinct_labels": 55,
+      "scan_mb": 79,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Fruits_20250716_006": {
+      "gb": 10.168,
+      "episodes": 125,
+      "segments": 433,
+      "distinct_labels": 68,
+      "scan_mb": 74,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Fruits_20250731_012": {
+      "gb": 10.592,
+      "episodes": 83,
+      "segments": 491,
+      "distinct_labels": 39,
+      "scan_mb": 66,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Fruits_20250822_013": {
+      "gb": 4.102,
+      "episodes": 66,
+      "segments": 315,
+      "distinct_labels": 37,
+      "scan_mb": 43,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Sofa_Cushions_20250722_008": {
+      "gb": 5.441,
+      "episodes": 51,
+      "segments": 207,
+      "distinct_labels": 42,
+      "scan_mb": 65,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Tray_20250725_010": {
+      "gb": 3.255,
+      "episodes": 58,
+      "segments": 330,
+      "distinct_labels": 41,
+      "scan_mb": 37,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Tray_20250804_012": {
+      "gb": 7.263,
+      "episodes": 56,
+      "segments": 371,
+      "distinct_labels": 24,
+      "scan_mb": 56,
+      "stopped": "first_video"
+    },
+    "Arrange_The_Tray_20250822_013": {
+      "gb": 2.946,
+      "episodes": 68,
+      "segments": 400,
+      "distinct_labels": 21,
+      "scan_mb": 49,
+      "stopped": "first_video"
+    },
+    "Arrange_Throw_Pillows_On_Living_Room_Sofa_20250624_002": {
+      "gb": 13.177,
+      "episodes": 119,
+      "segments": 625,
+      "distinct_labels": 386,
+      "scan_mb": 102,
+      "stopped": "first_video"
+    },
+    "Arrange_Toiletries_20250731_012": {
+      "gb": 2.922,
+      "episodes": 57,
+      "segments": 291,
+      "distinct_labels": 27,
+      "scan_mb": 35,
+      "stopped": "first_video"
+    },
+    "Bedside_Console_With_Switch_Panel20250624_002": {
+      "gb": 10.882,
+      "episodes": 113,
+      "segments": 526,
+      "distinct_labels": 77,
+      "scan_mb": 80,
+      "stopped": "first_video"
+    },
+    "Boil_The_Water_20250714_006": {
+      "gb": 19.225,
+      "episodes": 111,
+      "segments": 681,
+      "distinct_labels": 193,
+      "scan_mb": 134,
+      "stopped": "first_video"
+    },
+    "Boil_The_Water_20250801_012": {
+      "gb": 12.349,
+      "episodes": 52,
+      "segments": 408,
+      "distinct_labels": 37,
+      "scan_mb": 105,
+      "stopped": "first_video"
+    },
+    "Chair_Push_And_Place_20250709_006": {
+      "gb": 8.022,
+      "episodes": 110,
+      "segments": 413,
+      "distinct_labels": 19,
+      "scan_mb": 49,
+      "stopped": "first_video"
+    },
+    "Chair_Push_And_Place_20250719_008": {
+      "gb": 5.845,
+      "episodes": 84,
+      "segments": 346,
+      "distinct_labels": 21,
+      "scan_mb": 51,
+      "stopped": "first_video"
+    },
+    "Chair_Push_And_Place_20250801_012": {
+      "gb": 1.867,
+      "episodes": 52,
+      "segments": 100,
+      "distinct_labels": 7,
+      "scan_mb": 23,
+      "stopped": "first_video"
+    },
+    "Check_Out_At_Self-checkout_Counter_20250607_003": {
+      "gb": 22.195,
+      "episodes": 156,
+      "segments": 775,
+      "distinct_labels": 96,
+      "scan_mb": 124,
+      "stopped": "first_video"
+    },
+    "Clean_Cutting_Board_20250627_002": {
+      "gb": 12.201,
+      "episodes": 98,
+      "segments": 633,
+      "distinct_labels": 37,
+      "scan_mb": 96,
+      "stopped": "first_video"
+    },
+    "Clean_The_Chopping_Board_20250722_008": {
+      "gb": 5.296,
+      "episodes": 62,
+      "segments": 431,
+      "distinct_labels": 19,
+      "scan_mb": 48,
+      "stopped": "first_video"
+    },
+    "Clean_The_Cutting_Board_20250711_006": {
+      "gb": 5.375,
+      "episodes": 57,
+      "segments": 285,
+      "distinct_labels": 23,
+      "scan_mb": 51,
+      "stopped": "first_video"
+    },
+    "Clean_The_Cutting_Board_20250804_012": {
+      "gb": 7.83,
+      "episodes": 58,
+      "segments": 285,
+      "distinct_labels": 23,
+      "scan_mb": 58,
+      "stopped": "first_video"
+    },
+    "Clean_The_Mirror_20250714_006": {
+      "gb": 3.608,
+      "episodes": 66,
+      "segments": 194,
+      "distinct_labels": 11,
+      "scan_mb": 34,
+      "stopped": "first_video"
+    },
+    "Clean_The_Mirror_20250731_012": {
+      "gb": 1.773,
+      "episodes": 61,
+      "segments": 182,
+      "distinct_labels": 15,
+      "scan_mb": 19,
+      "stopped": "first_video"
+    },
+    "Clean_The_Sink_20250710_006": {
+      "gb": 5.487,
+      "episodes": 80,
+      "segments": 240,
+      "distinct_labels": 16,
+      "scan_mb": 44,
+      "stopped": "first_video"
+    },
+    "Clean_The_Sink_20250721_008": {
+      "gb": 4.654,
+      "episodes": 58,
+      "segments": 285,
+      "distinct_labels": 16,
+      "scan_mb": 35,
+      "stopped": "first_video"
+    },
+    "Clean_The_Sink_20250730_012": {
+      "gb": 2.346,
+      "episodes": 59,
+      "segments": 223,
+      "distinct_labels": 19,
+      "scan_mb": 27,
+      "stopped": "first_video"
+    },
+    "Clean_The_Sofa20250627_002": {
+      "gb": 29.621,
+      "episodes": 92,
+      "segments": 0,
+      "distinct_labels": 0,
+      "scan_mb": 196,
+      "stopped": "first_video"
+    },
+    "Clean_The_Toilet20250618_001": {
+      "gb": 7.935,
+      "episodes": 100,
+      "segments": 423,
+      "distinct_labels": 24,
+      "scan_mb": 73,
+      "stopped": "first_video"
+    },
+    "Clean_Toilet_20250625_002": {
+      "gb": 21.129,
+      "episodes": 100,
+      "segments": 928,
+      "distinct_labels": 126,
+      "scan_mb": 209,
+      "stopped": "first_video"
+    },
+    "Clothes_Into_The_Basket_20250728_010": {
+      "gb": 5.563,
+      "episodes": 55,
+      "segments": 284,
+      "distinct_labels": 58,
+      "scan_mb": 40,
+      "stopped": "first_video"
+    },
+    "Collect_Juice_20250621_001": {
+      "gb": 10.472,
+      "episodes": 152,
+      "segments": 590,
+      "distinct_labels": 8,
+      "scan_mb": 83,
+      "stopped": "first_video"
+    },
+    "Connect_Router_Cables_20250625_002": {
+      "gb": 19.419,
+      "episodes": 125,
+      "segments": 608,
+      "distinct_labels": 73,
+      "scan_mb": 294,
+      "stopped": "first_video"
+    },
+    "Cooking_Food_In_An_Air_Fryer_20250719_008": {
+      "gb": 7.787,
+      "episodes": 57,
+      "segments": 451,
+      "distinct_labels": 24,
+      "scan_mb": 68,
+      "stopped": "first_video"
+    },
+    "Cooking_Food_In_An_Air_Fryer_20250801_012": {
+      "gb": 10.79,
+      "episodes": 57,
+      "segments": 439,
+      "distinct_labels": 34,
+      "scan_mb": 86,
+      "stopped": "first_video"
+    },
+    "Desktop_Garbage_Decluttering_20250712_006": {
+      "gb": 10.959,
+      "episodes": 105,
+      "segments": 1215,
+      "distinct_labels": 115,
+      "scan_mb": 61,
+      "stopped": "first_video"
+    },
+    "Desktop_Garbage_Organizing20250721_008": {
+      "gb": 7.436,
+      "episodes": 57,
+      "segments": 371,
+      "distinct_labels": 102,
+      "scan_mb": 68,
+      "stopped": "first_video"
+    },
+    "Desktop_Trash_Disposal_20250729_011": {
+      "gb": 52.541,
+      "episodes": 384,
+      "segments": 1684,
+      "distinct_labels": 93,
+      "scan_mb": 305,
+      "stopped": "first_video"
+    },
+    "Dispose_Of_Garbage_In_The_Trash_Can": {
+      "gb": 6.478,
+      "episodes": 82,
+      "segments": 249,
+      "distinct_labels": 68,
+      "scan_mb": 54,
+      "stopped": "first_video"
+    },
+    "Dispose_Of_Leftover_Food_20250626_002": {
+      "gb": 13.358,
+      "episodes": 128,
+      "segments": 631,
+      "distinct_labels": 86,
+      "scan_mb": 80,
+      "stopped": "first_video"
+    },
+    "Doll_Storage_20250731_012": {
+      "gb": 5.564,
+      "episodes": 51,
+      "segments": 360,
+      "distinct_labels": 44,
+      "scan_mb": 47,
+      "stopped": "first_video"
+    },
+    "Dry_Clothes_In_A_Dryer_20250619_001": {
+      "gb": 13.939,
+      "episodes": 61,
+      "segments": 466,
+      "distinct_labels": 112,
+      "scan_mb": 107,
+      "stopped": "first_video"
+    },
+    "Egg_Placement20250703_002": {
+      "gb": 20.735,
+      "episodes": 108,
+      "segments": 323,
+      "distinct_labels": 11,
+      "scan_mb": 140,
+      "stopped": "first_video"
+    },
+    "Enter_Exit_Door_Turn_On_Off_lights_20250620_001": {
+      "gb": 14.698,
+      "episodes": 140,
+      "segments": 812,
+      "distinct_labels": 115,
+      "scan_mb": 112,
+      "stopped": "first_video"
+    },
+    "Floor_cloth_wiping_stains_20250614_001": {
+      "gb": 10.006,
+      "episodes": 142,
+      "segments": 490,
+      "distinct_labels": 11,
+      "scan_mb": 65,
+      "stopped": "first_video"
+    },
+    "Flowers_Are_Inserted_Into_Vases_20250725_010": {
+      "gb": 19.918,
+      "episodes": 68,
+      "segments": 516,
+      "distinct_labels": 67,
+      "scan_mb": 139,
+      "stopped": "first_video"
+    },
+    "Fold_Clothes20250617_001": {
+      "gb": 31.358,
+      "episodes": 112,
+      "segments": 233,
+      "distinct_labels": 75,
+      "scan_mb": 201,
+      "stopped": "first_video"
+    },
+    "Fold_Clothes_20250807_011": {
+      "gb": 77.594,
+      "episodes": 284,
+      "segments": 569,
+      "distinct_labels": 35,
+      "scan_mb": 346,
+      "stopped": "first_video"
+    },
+    "From_Kitchen_To_Bedroom20250703_002": {
+      "gb": 3.477,
+      "episodes": 104,
+      "segments": 205,
+      "distinct_labels": 21,
+      "scan_mb": 64,
+      "stopped": "first_video"
+    },
+    "Handle_Plates_20250619_001": {
+      "gb": 10.322,
+      "episodes": 110,
+      "segments": 436,
+      "distinct_labels": 96,
+      "scan_mb": 79,
+      "stopped": "first_video"
+    },
+    "Handle_The_Wooden_Barrel_Lid20250619_001": {
+      "gb": 4.322,
+      "episodes": 114,
+      "segments": 225,
+      "distinct_labels": 46,
+      "scan_mb": 35,
+      "stopped": "first_video"
+    },
+    "Hang_Clothes20250625_002": {
+      "gb": 37.341,
+      "episodes": 110,
+      "segments": 880,
+      "distinct_labels": 146,
+      "scan_mb": 199,
+      "stopped": "first_video"
+    },
+    "Hang_The_Towel_On_The_Shelf_20250715_006": {
+      "gb": 8.256,
+      "episodes": 57,
+      "segments": 228,
+      "distinct_labels": 36,
+      "scan_mb": 64,
+      "stopped": "first_video"
+    },
+    "Hang_The_Towel_On_The_Shelf_20250722_008": {
+      "gb": 8.48,
+      "episodes": 61,
+      "segments": 304,
+      "distinct_labels": 60,
+      "scan_mb": 57,
+      "stopped": "first_video"
+    },
+    "Hang_The_Towel_On_The_Shelf_20250805_012": {
+      "gb": 7.003,
+      "episodes": 58,
+      "segments": 291,
+      "distinct_labels": 11,
+      "scan_mb": 71,
+      "stopped": "first_video"
+    },
+    "Heat_Food_In_Microwave_Oven_20250703_003": {
+      "gb": 20.486,
+      "episodes": 81,
+      "segments": 804,
+      "distinct_labels": 77,
+      "scan_mb": 144,
+      "stopped": "first_video"
+    },
+    "Heat_Food_In_The_Microwave_20250710_006": {
+      "gb": 16.996,
+      "episodes": 99,
+      "segments": 741,
+      "distinct_labels": 40,
+      "scan_mb": 117,
+      "stopped": "first_video"
+    },
+    "Insert_Flowers_Into_A_Vase_20250711_006": {
+      "gb": 31.213,
+      "episodes": 81,
+      "segments": 956,
+      "distinct_labels": 279,
+      "scan_mb": 164,
+      "stopped": "first_video"
+    },
+    "Iron_The_Clothes_20250728_010": {
+      "gb": 12.578,
+      "episodes": 149,
+      "segments": 201,
+      "distinct_labels": 32,
+      "scan_mb": 79,
+      "stopped": "first_video"
+    },
+    "Layered_Shoe_Cabinet_For_Placing_Slippers_20250728_010": {
+      "gb": 3.466,
+      "episodes": 58,
+      "segments": 141,
+      "distinct_labels": 18,
+      "scan_mb": 33,
+      "stopped": "first_video"
+    },
+    "Lift_The_Steamer_Lid20250618_001": {
+      "gb": 7.228,
+      "episodes": 101,
+      "segments": 216,
+      "distinct_labels": 28,
+      "scan_mb": 45,
+      "stopped": "first_video"
+    },
+    "Lift_up_the_carpet_and_wipe_the_floor_20250625_002": {
+      "gb": 26.198,
+      "episodes": 131,
+      "segments": 770,
+      "distinct_labels": 39,
+      "scan_mb": 148,
+      "stopped": "first_video"
+    },
+    "Locker_torage_And_Retrieval20250623_002": {
+      "gb": 9.218,
+      "episodes": 115,
+      "segments": 454,
+      "distinct_labels": 83,
+      "scan_mb": 74,
+      "stopped": "first_video"
+    },
+    "Make_Breakfast_20250626_002": {
+      "gb": 32.28,
+      "episodes": 160,
+      "segments": 1086,
+      "distinct_labels": 183,
+      "scan_mb": 133,
+      "stopped": "first_video"
+    },
+    "Make_Breakfast_20250726_010": {
+      "gb": 6.136,
+      "episodes": 67,
+      "segments": 470,
+      "distinct_labels": 37,
+      "scan_mb": 56,
+      "stopped": "first_video"
+    },
+    "Make_Milk_Powder_20250728_010": {
+      "gb": 6.382,
+      "episodes": 71,
+      "segments": 120,
+      "distinct_labels": 26,
+      "scan_mb": 49,
+      "stopped": "first_video"
+    },
+    "Make_Milk_Powder_20250731_012": {
+      "gb": 5.255,
+      "episodes": 69,
+      "segments": 212,
+      "distinct_labels": 45,
+      "scan_mb": 47,
+      "stopped": "first_video"
+    },
+    "Make_Tea_20250624_002": {
+      "gb": 16.392,
+      "episodes": 103,
+      "segments": 310,
+      "distinct_labels": 67,
+      "scan_mb": 108,
+      "stopped": "first_video"
+    },
+    "Make_The_Bed_20250616_001": {
+      "gb": 11.948,
+      "episodes": 102,
+      "segments": 611,
+      "distinct_labels": 64,
+      "scan_mb": 151,
+      "stopped": "first_video"
+    },
+    "Make_The_Bed_20250708_006": {
+      "gb": 10.363,
+      "episodes": 110,
+      "segments": 492,
+      "distinct_labels": 114,
+      "scan_mb": 97,
+      "stopped": "first_video"
+    },
+    "Make_The_Bed_20250730_012": {
+      "gb": 2.348,
+      "episodes": 51,
+      "segments": 152,
+      "distinct_labels": 18,
+      "scan_mb": 25,
+      "stopped": "first_video"
+    },
+    "Milk_Powder_Preparation20250701_002": {
+      "gb": 12.57,
+      "episodes": 117,
+      "segments": 833,
+      "distinct_labels": 53,
+      "scan_mb": 76,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_Curtains_20250708_006": {
+      "gb": 17.786,
+      "episodes": 93,
+      "segments": 986,
+      "distinct_labels": 142,
+      "scan_mb": 85,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_Microwave_Oven_20250623_002": {
+      "gb": 14.184,
+      "episodes": 118,
+      "segments": 694,
+      "distinct_labels": 42,
+      "scan_mb": 91,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_Nightstand_Door_20250625_002": {
+      "gb": 21.759,
+      "episodes": 102,
+      "segments": 819,
+      "distinct_labels": 184,
+      "scan_mb": 169,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_Nightstand_Drawer_20250624_002": {
+      "gb": 18.102,
+      "episodes": 111,
+      "segments": 773,
+      "distinct_labels": 64,
+      "scan_mb": 97,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Curtain_20250728_010": {
+      "gb": 9.784,
+      "episodes": 54,
+      "segments": 216,
+      "distinct_labels": 10,
+      "scan_mb": 68,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Curtain_20250804_012": {
+      "gb": 11.524,
+      "episodes": 55,
+      "segments": 274,
+      "distinct_labels": 17,
+      "scan_mb": 105,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Door_20250802_012": {
+      "gb": 3.454,
+      "episodes": 54,
+      "segments": 169,
+      "distinct_labels": 9,
+      "scan_mb": 45,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Nightstand_To_Place_Items_20250802_012": {
+      "gb": 4.676,
+      "episodes": 52,
+      "segments": 392,
+      "distinct_labels": 42,
+      "scan_mb": 49,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Notebook20250628_002": {
+      "gb": 12.918,
+      "episodes": 113,
+      "segments": 1205,
+      "distinct_labels": 121,
+      "scan_mb": 84,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Refrigerator_Drawer_To_Place_Items_20250728_010": {
+      "gb": 4.66,
+      "episodes": 94,
+      "segments": 544,
+      "distinct_labels": 18,
+      "scan_mb": 46,
+      "stopped": "first_video"
+    },
+    "Open_And_Close_The_Refrigerator_Drawer_To_Place_Items_20250802_012": {
+      "gb": 3.402,
+      "episodes": 53,
+      "segments": 271,
+      "distinct_labels": 24,
+      "scan_mb": 33,
+      "stopped": "first_video"
+    },
+    "Open_Close_Lid_Stirring_20250618_001": {
+      "gb": 4.651,
+      "episodes": 106,
+      "segments": 345,
+      "distinct_labels": 45,
+      "scan_mb": 44,
+      "stopped": "first_video"
+    },
+    "Open_Or_Close_The_Cabinet_Door_To_Place_Items_20250719_008": {
+      "gb": 6.579,
+      "episodes": 61,
+      "segments": 366,
+      "distinct_labels": 79,
+      "scan_mb": 47,
+      "stopped": "first_video"
+    },
+    "Open_Or_Close_The_Cabinet_Door_To_Place_Items_20250801_012": {
+      "gb": 9.241,
+      "episodes": 53,
+      "segments": 202,
+      "distinct_labels": 50,
+      "scan_mb": 75,
+      "stopped": "first_video"
+    },
+    "Open_The_Bedroom_Door_To_Enter20250701_002": {
+      "gb": 6.702,
+      "episodes": 127,
+      "segments": 380,
+      "distinct_labels": 22,
+      "scan_mb": 49,
+      "stopped": "first_video"
+    },
+    "Open_and_close_the_freezer_door_20250620": {
+      "gb": 12.839,
+      "episodes": 96,
+      "segments": 680,
+      "distinct_labels": 65,
+      "scan_mb": 119,
+      "stopped": "first_video"
+    },
+    "Opening_Or_Closing_Refrigerator_Drawers_To_Store_And_Retrieve_Items20250624_002": {
+      "gb": 30.433,
+      "episodes": 153,
+      "segments": 3712,
+      "distinct_labels": 631,
+      "scan_mb": 195,
+      "stopped": "first_video"
+    },
+    "Organize_Dried_Fruit_And_Meat_Shelves_20250702_003": {
+      "gb": 44.66,
+      "episodes": 524,
+      "segments": 749,
+      "distinct_labels": 197,
+      "scan_mb": 122,
+      "stopped": "first_video"
+    },
+    "Organize_Mineral_Water_Bottles_0n_The_Table_20250709_006": {
+      "gb": 11.564,
+      "episodes": 82,
+      "segments": 418,
+      "distinct_labels": 159,
+      "scan_mb": 69,
+      "stopped": "first_video"
+    },
+    "Organize_Potato_Chip_Shelves_20250701_003": {
+      "gb": 7.864,
+      "episodes": 49,
+      "segments": 292,
+      "distinct_labels": 124,
+      "scan_mb": 61,
+      "stopped": "first_video"
+    },
+    "Organize_Refrigerated_Beverage_Case_20250704_003": {
+      "gb": 38.345,
+      "episodes": 509,
+      "segments": 800,
+      "distinct_labels": 225,
+      "scan_mb": 198,
+      "stopped": "first_video"
+    },
+    "Organize_Refrigerated_shelf_20250703_003": {
+      "gb": 9.436,
+      "episodes": 217,
+      "segments": 433,
+      "distinct_labels": 264,
+      "scan_mb": 44,
+      "stopped": "first_video"
+    },
+    "Organize_Refrigerator_Items0250703_002": {
+      "gb": 31.112,
+      "episodes": 106,
+      "segments": 1514,
+      "distinct_labels": 730,
+      "scan_mb": 213,
+      "stopped": "first_video"
+    },
+    "Organize_The_Beverage_Cooler_20250630_003": {
+      "failed": true,
+      "gb": 26.011
+    },
+    "Organize_The_Bread_Shelf_20250630_003": {
+      "failed": true,
+      "gb": 27.142
+    },
+    "Organize_The_Coat_Rack20250617_001": {
+      "gb": 17.749,
+      "episodes": 132,
+      "segments": 609,
+      "distinct_labels": 145,
+      "scan_mb": 115,
+      "stopped": "first_video"
+    },
+    "Organize_The_Condiment_Shelf_20250731_012": {
+      "gb": 11.621,
+      "episodes": 65,
+      "segments": 165,
+      "distinct_labels": 28,
+      "scan_mb": 78,
+      "stopped": "first_video"
+    },
+    "Organize_The_Potato_Chip_Shelf_20250630_003": {
+      "gb": 25.523,
+      "episodes": 48,
+      "segments": 679,
+      "distinct_labels": 217,
+      "scan_mb": 111,
+      "stopped": "first_video"
+    },
+    "Organize_The_Seasoning_Shelf_20250620_001": {
+      "gb": 11.921,
+      "episodes": 156,
+      "segments": 624,
+      "distinct_labels": 154,
+      "scan_mb": 114,
+      "stopped": "first_video"
+    },
+    "Organize_The_Seasoning_Shelf_20250717_006": {
+      "gb": 14.946,
+      "episodes": 115,
+      "segments": 567,
+      "distinct_labels": 78,
+      "scan_mb": 94,
+      "stopped": "first_video"
+    },
+    "Organize_The_Signs20250618_001": {
+      "gb": 4.968,
+      "episodes": 94,
+      "segments": 383,
+      "distinct_labels": 41,
+      "scan_mb": 46,
+      "stopped": "first_video"
+    },
+    "Organize_The_Toiletries_20250719_008": {
+      "gb": 6.752,
+      "episodes": 61,
+      "segments": 292,
+      "distinct_labels": 54,
+      "scan_mb": 52,
+      "stopped": "first_video"
+    },
+    "Organize_The_Wall-mounted_Coat_Rack_20250716_006": {
+      "gb": 8.663,
+      "episodes": 64,
+      "segments": 449,
+      "distinct_labels": 63,
+      "scan_mb": 61,
+      "stopped": "first_video"
+    },
+    "Organize_Toys_20250628_002": {
+      "gb": 27.596,
+      "episodes": 102,
+      "segments": 1016,
+      "distinct_labels": 210,
+      "scan_mb": 203,
+      "stopped": "first_video"
+    },
+    "Organize_Toys_20250716_006": {
+      "gb": 7.506,
+      "episodes": 72,
+      "segments": 348,
+      "distinct_labels": 25,
+      "scan_mb": 66,
+      "stopped": "first_video"
+    },
+    "Organize_trays_20250621_001": {
+      "gb": 3.338,
+      "episodes": 28,
+      "segments": 177,
+      "distinct_labels": 63,
+      "scan_mb": 38,
+      "stopped": "first_video"
+    },
+    "Organizing_Desktop_Trash_20250630_003": {
+      "gb": 15.183,
+      "episodes": 76,
+      "segments": 768,
+      "distinct_labels": 277,
+      "scan_mb": 133,
+      "stopped": "first_video"
+    },
+    "Pack_Medicines_Into_Medicine_Box_20250707_005": {
+      "gb": 10.46,
+      "episodes": 74,
+      "segments": 626,
+      "distinct_labels": 50,
+      "scan_mb": 130,
+      "stopped": "first_video"
+    },
+    "Pen_Case_For_Storing_Stationery_20250717_006": {
+      "gb": 10.669,
+      "episodes": 63,
+      "segments": 312,
+      "distinct_labels": 45,
+      "scan_mb": 78,
+      "stopped": "first_video"
+    },
+    "Pen_Case_For_Storing_Stationery_20250719_008": {
+      "gb": 10.051,
+      "episodes": 64,
+      "segments": 308,
+      "distinct_labels": 24,
+      "scan_mb": 65,
+      "stopped": "first_video"
+    },
+    "Pen_Case_For_Storing_Stationery_20250802_012": {
+      "gb": 10.837,
+      "episodes": 58,
+      "segments": 572,
+      "distinct_labels": 41,
+      "scan_mb": 78,
+      "stopped": "first_video"
+    },
+    "Pick_And_Place_Items_On_The_Bread_Shelf_20250701_003": {
+      "gb": 77.088,
+      "episodes": 780,
+      "segments": 1559,
+      "distinct_labels": 637,
+      "scan_mb": 218,
+      "stopped": "first_video"
+    },
+    "Pick_And_Place_Items_On_The_Potato_Chip_Shelves_20250701_003": {
+      "gb": 50.504,
+      "episodes": 782,
+      "segments": 1485,
+      "distinct_labels": 538,
+      "scan_mb": 152,
+      "stopped": "first_video"
+    },
+    "Pick_And_place_Ice_Cream_Freezer": {
+      "gb": 55.166,
+      "episodes": 395,
+      "segments": 1647,
+      "distinct_labels": 813,
+      "scan_mb": 204,
+      "stopped": "first_video"
+    },
+    "Pick_Up_Garbage_On_The_Ground_20250724_010": {
+      "gb": 6.196,
+      "episodes": 58,
+      "segments": 287,
+      "distinct_labels": 32,
+      "scan_mb": 50,
+      "stopped": "first_video"
+    },
+    "Pick_Up_Garbage_On_The_Ground_20250801_012": {
+      "gb": 11.462,
+      "episodes": 59,
+      "segments": 277,
+      "distinct_labels": 73,
+      "scan_mb": 88,
+      "stopped": "first_video"
+    },
+    "Pick_Up_Garbage_On_The_Ground_20250805_011": {
+      "gb": 25.619,
+      "episodes": 152,
+      "segments": 899,
+      "distinct_labels": 124,
+      "scan_mb": 176,
+      "stopped": "first_video"
+    },
+    "Pick_Up_Or_Put_Down_The_Clip20250619": {
+      "gb": 6.463,
+      "episodes": 97,
+      "segments": 401,
+      "distinct_labels": 232,
+      "scan_mb": 62,
+      "stopped": "first_video"
+    },
+    "Pick_Up_Trash_From_Ground_20250709_006": {
+      "gb": 13.887,
+      "episodes": 88,
+      "segments": 362,
+      "distinct_labels": 120,
+      "scan_mb": 83,
+      "stopped": "first_video"
+    },
+    "Place_Slippers_In_The_Layered_Shoe_Cabinet_20250805_012": {
+      "gb": 7.115,
+      "episodes": 67,
+      "segments": 308,
+      "distinct_labels": 16,
+      "scan_mb": 62,
+      "stopped": "first_video"
+    },
+    "Place_The_Dress_Shirt_On_The_Hanger20250619_001": {
+      "gb": 12.683,
+      "episodes": 104,
+      "segments": 445,
+      "distinct_labels": 53,
+      "scan_mb": 93,
+      "stopped": "first_video"
+    },
+    "Plug_And_Unplug_Switch_Lights_20250726_010": {
+      "gb": 5.777,
+      "episodes": 68,
+      "segments": 250,
+      "distinct_labels": 16,
+      "scan_mb": 28,
+      "stopped": "first_video"
+    },
+    "Plug_And_Unplug_Switch_Lights_20250802_012": {
+      "gb": 4.639,
+      "episodes": 58,
+      "segments": 209,
+      "distinct_labels": 23,
+      "scan_mb": 37,
+      "stopped": "first_video"
+    },
+    "Plug_Into_A_Fixed_Socket_20250710_006": {
+      "gb": 8.311,
+      "episodes": 107,
+      "segments": 426,
+      "distinct_labels": 59,
+      "scan_mb": 46,
+      "stopped": "first_video"
+    },
+    "Plug_Into_A_Fixed_Socket_20250722_008": {
+      "gb": 4.581,
+      "episodes": 49,
+      "segments": 188,
+      "distinct_labels": 30,
+      "scan_mb": 47,
+      "stopped": "first_video"
+    },
+    "Plug_The_Socket_20250616_001": {
+      "gb": 9.159,
+      "episodes": 97,
+      "segments": 275,
+      "distinct_labels": 51,
+      "scan_mb": 71,
+      "stopped": "first_video"
+    },
+    "PourWater_20250614": {
+      "gb": 7.454,
+      "episodes": 107,
+      "segments": 537,
+      "distinct_labels": 89,
+      "scan_mb": 68,
+      "stopped": "first_video"
+    },
+    "Pour_Leftovers_20250802_012": {
+      "gb": 9.13,
+      "episodes": 53,
+      "segments": 444,
+      "distinct_labels": 75,
+      "scan_mb": 75,
+      "stopped": "first_video"
+    },
+    "Pour_Out_The_Leftover_Food_20250714_006": {
+      "gb": 18.898,
+      "episodes": 116,
+      "segments": 852,
+      "distinct_labels": 69,
+      "scan_mb": 112,
+      "stopped": "first_video"
+    },
+    "Pour_The_Leftover_Food_20250724_010": {
+      "gb": 5.436,
+      "episodes": 56,
+      "segments": 523,
+      "distinct_labels": 94,
+      "scan_mb": 52,
+      "stopped": "first_video"
+    },
+    "Pour_Water20250708_006": {
+      "gb": 25.21,
+      "episodes": 133,
+      "segments": 1069,
+      "distinct_labels": 141,
+      "scan_mb": 166,
+      "stopped": "first_video"
+    },
+    "Pour_Water_20250801_012": {
+      "gb": 13.883,
+      "episodes": 56,
+      "segments": 331,
+      "distinct_labels": 64,
+      "scan_mb": 104,
+      "stopped": "first_video"
+    },
+    "Pour_Water_20250806_011": {
+      "gb": 16.837,
+      "episodes": 205,
+      "segments": 608,
+      "distinct_labels": 18,
+      "scan_mb": 98,
+      "stopped": "first_video"
+    },
+    "Pull_Out_The_Cap_20250725_010": {
+      "gb": 4.901,
+      "episodes": 64,
+      "segments": 428,
+      "distinct_labels": 25,
+      "scan_mb": 33,
+      "stopped": "first_video"
+    },
+    "Push_And_Pull_The_Chair_20250728_010": {
+      "gb": 3.779,
+      "episodes": 58,
+      "segments": 116,
+      "distinct_labels": 11,
+      "scan_mb": 34,
+      "stopped": "first_video"
+    },
+    "Push_In_Chairs_20250614_001": {
+      "gb": 8.43,
+      "episodes": 125,
+      "segments": 374,
+      "distinct_labels": 21,
+      "scan_mb": 82,
+      "stopped": "first_video"
+    },
+    "Pushing_Garbage_Trucks_To_Put_Garbage_Away20250707_005": {
+      "gb": 12.177,
+      "episodes": 63,
+      "segments": 266,
+      "distinct_labels": 95,
+      "scan_mb": 91,
+      "stopped": "first_video"
+    },
+    "Put_A_Bag_In_The_Trash_Can20250617_001": {
+      "gb": 21.922,
+      "episodes": 137,
+      "segments": 645,
+      "distinct_labels": 177,
+      "scan_mb": 169,
+      "stopped": "first_video"
+    },
+    "Put_Clothes_Into_The_Basket_20250709_006": {
+      "gb": 11.358,
+      "episodes": 110,
+      "segments": 877,
+      "distinct_labels": 49,
+      "scan_mb": 87,
+      "stopped": "first_video"
+    },
+    "Put_Clothes_Into_The_Basket_20250731_012": {
+      "gb": 8.774,
+      "episodes": 48,
+      "segments": 555,
+      "distinct_labels": 154,
+      "scan_mb": 71,
+      "stopped": "first_video"
+    },
+    "Put_Clothes_Into_The_Basket_20250813_011": {
+      "gb": 14.429,
+      "episodes": 89,
+      "segments": 685,
+      "distinct_labels": 125,
+      "scan_mb": 115,
+      "stopped": "first_video"
+    },
+    "Put_Clothes_Into_Wardrobe_20250707_005": {
+      "gb": 6.414,
+      "episodes": 64,
+      "segments": 264,
+      "distinct_labels": 78,
+      "scan_mb": 49,
+      "stopped": "first_video"
+    },
+    "Put_Shoes_Into_The_Shoe_Box_20250801_012": {
+      "gb": 7.183,
+      "episodes": 55,
+      "segments": 280,
+      "distinct_labels": 39,
+      "scan_mb": 60,
+      "stopped": "first_video"
+    },
+    "Put_Slippers_Into_Floor_Standing_Shoe_Cabinet_20250620_001": {
+      "gb": 18.722,
+      "episodes": 112,
+      "segments": 544,
+      "distinct_labels": 56,
+      "scan_mb": 88,
+      "stopped": "first_video"
+    },
+    "Put_The_Flowers_In_The_Vase20250618_001": {
+      "gb": 12.354,
+      "episodes": 152,
+      "segments": 897,
+      "distinct_labels": 120,
+      "scan_mb": 91,
+      "stopped": "first_video"
+    },
+    "Put_The_Glasses_In_The_Glasses_Case_20250722_008": {
+      "gb": 9.491,
+      "episodes": 68,
+      "segments": 259,
+      "distinct_labels": 47,
+      "scan_mb": 66,
+      "stopped": "first_video"
+    },
+    "Put_The_Glasses_In_The_Glasses_Case_20250731_012": {
+      "gb": 5.822,
+      "episodes": 55,
+      "segments": 206,
+      "distinct_labels": 10,
+      "scan_mb": 40,
+      "stopped": "first_video"
+    },
+    "Put_The_Items_Into_The_Storage_Box_20250929_002_007": {
+      "gb": 0.501,
+      "episodes": 20,
+      "segments": 0,
+      "distinct_labels": 0,
+      "scan_mb": 15,
+      "stopped": "first_video"
+    },
+    "Put_The_Landline_Phone_Back_In_Place_20250725_010": {
+      "gb": 1.755,
+      "episodes": 56,
+      "segments": 158,
+      "distinct_labels": 17,
+      "scan_mb": 13,
+      "stopped": "first_video"
+    },
+    "Put_The_Pen_Into_The_Pen_Holder_20250722_008": {
+      "gb": 4.823,
+      "episodes": 72,
+      "segments": 283,
+      "distinct_labels": 51,
+      "scan_mb": 38,
+      "stopped": "first_video"
+    },
+    "Put_The_Pen_Into_The_Pen_Holder_20250724_010": {
+      "gb": 6.003,
+      "episodes": 68,
+      "segments": 269,
+      "distinct_labels": 29,
+      "scan_mb": 47,
+      "stopped": "first_video"
+    },
+    "Put_The_Pen_Into_The_Pen_Holder_20250731_012": {
+      "gb": 3.539,
+      "episodes": 57,
+      "segments": 222,
+      "distinct_labels": 12,
+      "scan_mb": 37,
+      "stopped": "first_video"
+    },
+    "Put_The_Phone_Back_In_place_20250716_006": {
+      "gb": 1.511,
+      "episodes": 56,
+      "segments": 56,
+      "distinct_labels": 11,
+      "scan_mb": 12,
+      "stopped": "first_video"
+    },
+    "Put_The_Pillow_On_The_Bed20250617_001": {
+      "gb": 6.102,
+      "episodes": 91,
+      "segments": 195,
+      "distinct_labels": 63,
+      "scan_mb": 70,
+      "stopped": "first_video"
+    },
+    "Put_The_Shoes_Into_The_Shoe_Box_202507116_006": {
+      "gb": 10.857,
+      "episodes": 60,
+      "segments": 258,
+      "distinct_labels": 26,
+      "scan_mb": 65,
+      "stopped": "first_video"
+    },
+    "Put_The_Shoes_Into_The_Shoebox_20250725_010": {
+      "gb": 8.849,
+      "episodes": 58,
+      "segments": 280,
+      "distinct_labels": 43,
+      "scan_mb": 61,
+      "stopped": "first_video"
+    },
+    "Put_The_Trash_Bag_At_The_Door20250626_002": {
+      "gb": 12.218,
+      "episodes": 113,
+      "segments": 328,
+      "distinct_labels": 20,
+      "scan_mb": 84,
+      "stopped": "first_video"
+    },
+    "Put_the_shoes_into_the_shoe_box_20250621_001": {
+      "gb": 7.773,
+      "episodes": 111,
+      "segments": 530,
+      "distinct_labels": 40,
+      "scan_mb": 65,
+      "stopped": "first_video"
+    },
+    "ReplaceFacialTissue_20250613_001": {
+      "gb": 11.894,
+      "episodes": 119,
+      "segments": 383,
+      "distinct_labels": 73,
+      "scan_mb": 102,
+      "stopped": "first_video"
+    },
+    "Replace_The_Toilet_Paper_Roll_20250712_006": {
+      "gb": 4.176,
+      "episodes": 101,
+      "segments": 404,
+      "distinct_labels": 25,
+      "scan_mb": 41,
+      "stopped": "first_video"
+    },
+    "Replace_The_Toilet_Paper_Roll_20250805_012": {
+      "gb": 3.253,
+      "episodes": 54,
+      "segments": 194,
+      "distinct_labels": 15,
+      "scan_mb": 36,
+      "stopped": "first_video"
+    },
+    "Replace_The_Toiletries_20250616_001": {
+      "gb": 13.05,
+      "episodes": 104,
+      "segments": 412,
+      "distinct_labels": 78,
+      "scan_mb": 92,
+      "stopped": "first_video"
+    },
+    "Replace_Toilet_Paper_20250623_002": {
+      "gb": 5.51,
+      "episodes": 107,
+      "segments": 211,
+      "distinct_labels": 10,
+      "scan_mb": 45,
+      "stopped": "first_video"
+    },
+    "Retrieving_And_Placing_Items_Inside_The_TV_Cabinet_20250726_010": {
+      "gb": 14.024,
+      "episodes": 58,
+      "segments": 498,
+      "distinct_labels": 60,
+      "scan_mb": 136,
+      "stopped": "first_video"
+    },
+    "Retrieving_And_Placing_Items_Inside_The_TV_Cabinet_20250805_012": {
+      "gb": 4.261,
+      "episodes": 52,
+      "segments": 301,
+      "distinct_labels": 13,
+      "scan_mb": 43,
+      "stopped": "first_video"
+    },
+    "ReturnClothesToBasket_20250613_001": {
+      "gb": 21.474,
+      "episodes": 90,
+      "segments": 307,
+      "distinct_labels": 152,
+      "scan_mb": 169,
+      "stopped": "first_video"
+    },
+    "Ring_The_Landline20250627_002": {
+      "gb": 10.317,
+      "episodes": 118,
+      "segments": 540,
+      "distinct_labels": 22,
+      "scan_mb": 64,
+      "stopped": "first_video"
+    },
+    "Serve_Soup_In_The_Rice_Pot_20250717_006": {
+      "gb": 10.835,
+      "episodes": 75,
+      "segments": 375,
+      "distinct_labels": 38,
+      "scan_mb": 93,
+      "stopped": "first_video"
+    },
+    "Serve_Soup_With_A_Rice_Pot_20250801_012": {
+      "gb": 8.62,
+      "episodes": 54,
+      "segments": 216,
+      "distinct_labels": 14,
+      "scan_mb": 63,
+      "stopped": "first_video"
+    },
+    "Sliding_Bar_Stool_20250625_002": {
+      "gb": 15.603,
+      "episodes": 106,
+      "segments": 632,
+      "distinct_labels": 237,
+      "scan_mb": 128,
+      "stopped": "first_video"
+    },
+    "Sort_Out_Desktop_Garbage20250802_012": {
+      "gb": 11.479,
+      "episodes": 53,
+      "segments": 277,
+      "distinct_labels": 30,
+      "scan_mb": 74,
+      "stopped": "first_video"
+    },
+    "Steam_Rice_20250711_006": {
+      "gb": 8.689,
+      "episodes": 85,
+      "segments": 414,
+      "distinct_labels": 17,
+      "scan_mb": 66,
+      "stopped": "first_video"
+    },
+    "Steam_Rice_20250721_008": {
+      "gb": 5.112,
+      "episodes": 65,
+      "segments": 321,
+      "distinct_labels": 25,
+      "scan_mb": 48,
+      "stopped": "first_video"
+    },
+    "Steam_Rice_20250729_010": {
+      "gb": 9.245,
+      "episodes": 61,
+      "segments": 268,
+      "distinct_labels": 24,
+      "scan_mb": 65,
+      "stopped": "first_video"
+    },
+    "Steam_Rice_20250730_012": {
+      "gb": 6.012,
+      "episodes": 54,
+      "segments": 213,
+      "distinct_labels": 17,
+      "scan_mb": 41,
+      "stopped": "first_video"
+    },
+    "Stir-Fry_Dishes_20250726_010": {
+      "gb": 10.449,
+      "episodes": 62,
+      "segments": 653,
+      "distinct_labels": 111,
+      "scan_mb": 97,
+      "stopped": "first_video"
+    },
+    "Stir-fry_20250722_008": {
+      "gb": 9.713,
+      "episodes": 51,
+      "segments": 407,
+      "distinct_labels": 48,
+      "scan_mb": 97,
+      "stopped": "first_video"
+    },
+    "Stir-frying_20250627_002": {
+      "gb": 35.459,
+      "episodes": 89,
+      "segments": 877,
+      "distinct_labels": 80,
+      "scan_mb": 280,
+      "stopped": "first_video"
+    },
+    "Storage_Tools_20250722_008": {
+      "gb": 14.502,
+      "episodes": 70,
+      "segments": 410,
+      "distinct_labels": 51,
+      "scan_mb": 94,
+      "stopped": "first_video"
+    },
+    "Storage_Tools_20250725_010": {
+      "gb": 13.04,
+      "episodes": 66,
+      "segments": 501,
+      "distinct_labels": 57,
+      "scan_mb": 61,
+      "stopped": "first_video"
+    },
+    "Storage_Tools_20250802_012": {
+      "gb": 18.807,
+      "episodes": 56,
+      "segments": 274,
+      "distinct_labels": 27,
+      "scan_mb": 174,
+      "stopped": "first_video"
+    },
+    "Storage_Towels_20250715_006": {
+      "gb": 5.796,
+      "episodes": 60,
+      "segments": 312,
+      "distinct_labels": 39,
+      "scan_mb": 41,
+      "stopped": "first_video"
+    },
+    "Storage_Towels_20250721_008": {
+      "gb": 5.803,
+      "episodes": 67,
+      "segments": 337,
+      "distinct_labels": 22,
+      "scan_mb": 42,
+      "stopped": "first_video"
+    },
+    "Store_Dolls_20250812_011": {
+      "gb": 23.494,
+      "episodes": 187,
+      "segments": 1582,
+      "distinct_labels": 131,
+      "scan_mb": 179,
+      "stopped": "first_video"
+    },
+    "Store_Fruit_20250811_011": {
+      "gb": 18.186,
+      "episodes": 153,
+      "segments": 656,
+      "distinct_labels": 29,
+      "scan_mb": 118,
+      "stopped": "first_video"
+    },
+    "Store_Tableware_20250625_002": {
+      "gb": 27.863,
+      "episodes": 143,
+      "segments": 1364,
+      "distinct_labels": 149,
+      "scan_mb": 196,
+      "stopped": "first_video"
+    },
+    "Store_The_Dolls_20250719_008": {
+      "gb": 5.694,
+      "episodes": 57,
+      "segments": 449,
+      "distinct_labels": 115,
+      "scan_mb": 50,
+      "stopped": "first_video"
+    },
+    "Switch_The_Fan_On_And_Off_20250725_010": {
+      "gb": 9.394,
+      "episodes": 89,
+      "segments": 369,
+      "distinct_labels": 32,
+      "scan_mb": 48,
+      "stopped": "first_video"
+    },
+    "Switch_The_Fan_On_And_Off_20250804_012": {
+      "gb": 7.985,
+      "episodes": 60,
+      "segments": 222,
+      "distinct_labels": 15,
+      "scan_mb": 83,
+      "stopped": "first_video"
+    },
+    "Switch_The_Rotating_Nightstand_And_Place_Items_20250804_012": {
+      "gb": 12.014,
+      "episodes": 73,
+      "segments": 525,
+      "distinct_labels": 48,
+      "scan_mb": 75,
+      "stopped": "first_video"
+    },
+    "Switch_The_Sign_20250616_001": {
+      "gb": 12.468,
+      "episodes": 101,
+      "segments": 528,
+      "distinct_labels": 103,
+      "scan_mb": 105,
+      "stopped": "first_video"
+    },
+    "Take_A_Drink_Out_Of_Fridge_And_Put_It_On_Table_20250712_006": {
+      "gb": 10.455,
+      "episodes": 104,
+      "segments": 957,
+      "distinct_labels": 82,
+      "scan_mb": 90,
+      "stopped": "first_video"
+    },
+    "Take_And_Place_The_Portable_Power_Bank20250628_002": {
+      "gb": 30.328,
+      "episodes": 112,
+      "segments": 473,
+      "distinct_labels": 52,
+      "scan_mb": 152,
+      "stopped": "first_video"
+    },
+    "Take_And_Put_Items_In_And_Out_Of_The_Microwave_Oven_20250731_012": {
+      "gb": 9.848,
+      "episodes": 55,
+      "segments": 474,
+      "distinct_labels": 37,
+      "scan_mb": 88,
+      "stopped": "first_video"
+    },
+    "Take_Drinks_From_The_Refrigerator_And_Place_Them_On_The_Table_20250728_010": {
+      "gb": 7.98,
+      "episodes": 101,
+      "segments": 337,
+      "distinct_labels": 54,
+      "scan_mb": 58,
+      "stopped": "first_video"
+    },
+    "Take_Out_The_Laundry_From_The_Washing_Machine20250618_001": {
+      "gb": 28.944,
+      "episodes": 117,
+      "segments": 693,
+      "distinct_labels": 64,
+      "scan_mb": 175,
+      "stopped": "first_video"
+    },
+    "Take_a_bowl_from_the_cabinet_20250620_001": {
+      "gb": 12.975,
+      "episodes": 96,
+      "segments": 512,
+      "distinct_labels": 91,
+      "scan_mb": 106,
+      "stopped": "first_video"
+    },
+    "Take_and_place_tableware_20250620_001": {
+      "gb": 13.206,
+      "episodes": 78,
+      "segments": 1584,
+      "distinct_labels": 835,
+      "scan_mb": 124,
+      "stopped": "first_video"
+    },
+    "Taking_And_Placing_Shoes_In_The_Shoe_Cabinet20250624_002": {
+      "gb": 41.045,
+      "episodes": 96,
+      "segments": 1180,
+      "distinct_labels": 319,
+      "scan_mb": 399,
+      "stopped": "first_video"
+    },
+    "Tidy_Up_Bathroom_Toiletries_20250623_002": {
+      "gb": 16.602,
+      "episodes": 117,
+      "segments": 450,
+      "distinct_labels": 116,
+      "scan_mb": 112,
+      "stopped": "first_video"
+    },
+    "Toast_Bread_20250618_001": {
+      "gb": 8.574,
+      "episodes": 108,
+      "segments": 273,
+      "distinct_labels": 24,
+      "scan_mb": 50,
+      "stopped": "first_video"
+    },
+    "Turn_0n_The_Food_Pot20250618_001": {
+      "gb": 5.368,
+      "episodes": 96,
+      "segments": 185,
+      "distinct_labels": 46,
+      "scan_mb": 53,
+      "stopped": "first_video"
+    },
+    "Turn_On_And_Off_Central_Air_Conditioning_System_20250623_002": {
+      "gb": 3.788,
+      "episodes": 115,
+      "segments": 341,
+      "distinct_labels": 67,
+      "scan_mb": 33,
+      "stopped": "first_video"
+    },
+    "Turn_On_And_Off_Central_Air_Conditioning_System_20250624_002_special": {
+      "gb": 6.087,
+      "episodes": 130,
+      "segments": 389,
+      "distinct_labels": 35,
+      "scan_mb": 57,
+      "stopped": "first_video"
+    },
+    "Turn_On_And_Off_The_Air_Conditioner_20250802_012": {
+      "gb": 1.373,
+      "episodes": 52,
+      "segments": 136,
+      "distinct_labels": 44,
+      "scan_mb": 18,
+      "stopped": "first_video"
+    },
+    "Turn_On_And_Off_The_Small_Fan_20250711_006": {
+      "gb": 9.707,
+      "episodes": 58,
+      "segments": 217,
+      "distinct_labels": 15,
+      "scan_mb": 61,
+      "stopped": "first_video"
+    },
+    "Turn_On_And_Turn_Off_The_Air_Conditioner_20250724_010": {
+      "gb": 1.845,
+      "episodes": 60,
+      "segments": 177,
+      "distinct_labels": 12,
+      "scan_mb": 16,
+      "stopped": "first_video"
+    },
+    "Turn_On_Off_The_Light_20250619_001": {
+      "gb": 0.56,
+      "episodes": 61,
+      "segments": 122,
+      "distinct_labels": 5,
+      "scan_mb": 7,
+      "stopped": "first_video"
+    },
+    "Twist_The_Bottle_Cap20250619_001": {
+      "gb": 3.18,
+      "episodes": 110,
+      "segments": 319,
+      "distinct_labels": 15,
+      "scan_mb": 29,
+      "stopped": "first_video"
+    },
+    "Twist_The_Bottle_Cap_20250725_010": {
+      "gb": 5.961,
+      "episodes": 81,
+      "segments": 311,
+      "distinct_labels": 7,
+      "scan_mb": 36,
+      "stopped": "first_video"
+    },
+    "Twist_The_Bottle_Cap_20250731_012": {
+      "gb": 5.216,
+      "episodes": 51,
+      "segments": 255,
+      "distinct_labels": 34,
+      "scan_mb": 64,
+      "stopped": "first_video"
+    },
+    "Uncap_The_Pen_20250804_012": {
+      "gb": 6.216,
+      "episodes": 60,
+      "segments": 245,
+      "distinct_labels": 52,
+      "scan_mb": 73,
+      "stopped": "first_video"
+    },
+    "Use_Of_Objects_20250704_003": {
+      "gb": 9.922,
+      "episodes": 158,
+      "segments": 392,
+      "distinct_labels": 108,
+      "scan_mb": 100,
+      "stopped": "first_video"
+    },
+    "Use_The_Drawer_To_Store_The_Hair_Dryer20250625_002": {
+      "gb": 18.277,
+      "episodes": 149,
+      "segments": 1053,
+      "distinct_labels": 77,
+      "scan_mb": 115,
+      "stopped": "first_video"
+    },
+    "Washing_Machine_Washes_Clothes_20250728_010": {
+      "gb": 7.61,
+      "episodes": 74,
+      "segments": 279,
+      "distinct_labels": 33,
+      "scan_mb": 63,
+      "stopped": "first_video"
+    },
+    "Water_Dispenser_Connected_To_Water20250707_005": {
+      "gb": 14.198,
+      "episodes": 103,
+      "segments": 686,
+      "distinct_labels": 108,
+      "scan_mb": 127,
+      "stopped": "first_video"
+    },
+    "Wearing_A_Strip_Rack_Hanging_Clothes_For_Retrieval_20250724_010": {
+      "gb": 13.206,
+      "episodes": 59,
+      "segments": 177,
+      "distinct_labels": 60,
+      "scan_mb": 70,
+      "stopped": "first_video"
+    },
+    "Wipe_The_Desktop_20250801_012": {
+      "gb": 1.422,
+      "episodes": 55,
+      "segments": 55,
+      "distinct_labels": 9,
+      "scan_mb": 13,
+      "stopped": "first_video"
+    },
+    "Wipe_The_Desktop_20250804_011": {
+      "gb": 6.316,
+      "episodes": 130,
+      "segments": 435,
+      "distinct_labels": 22,
+      "scan_mb": 42,
+      "stopped": "first_video"
+    },
+    "Wipe_The_Sewage_Stains_With_A_Ground_Cloth_20250709_006": {
+      "gb": 18.184,
+      "episodes": 99,
+      "segments": 232,
+      "distinct_labels": 16,
+      "scan_mb": 89,
+      "stopped": "first_video"
+    },
+    "Wipe_The_Sewage_Stains_With_A_Ground_Cloth_20250725_010": {
+      "gb": 2.326,
+      "episodes": 57,
+      "segments": 114,
+      "distinct_labels": 13,
+      "scan_mb": 24,
+      "stopped": "first_video"
+    },
+    "Wipe_The_Sewage_Stains_With_A_Ground_Cloth_20250801_012": {
+      "gb": 2.176,
+      "episodes": 61,
+      "segments": 61,
+      "distinct_labels": 15,
+      "scan_mb": 21,
+      "stopped": "first_video"
+    }
+  }
+}

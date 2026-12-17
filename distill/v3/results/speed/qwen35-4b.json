@@ -1,0 +1,1 @@
+{"model": "qwen35", "segments": 743, "failed": 0, "seconds": 112.9, "segments_per_s": 6.582, "gen_tokens_per_segment": 16.7, "prompt_tokens_per_segment": 1062.3, "label_words": 4.4}

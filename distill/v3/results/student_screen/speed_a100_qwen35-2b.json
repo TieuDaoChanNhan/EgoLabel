@@ -1,0 +1,1 @@
+{"model": "qwen35-2b", "gpu": 0, "segments": 1600, "failed": 0, "seconds": 165.3, "segments_per_s": 9.677, "gen_tokens_per_segment": 15.4, "label_words": 4.0}

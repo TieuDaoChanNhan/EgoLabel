@@ -1,0 +1,1 @@
+{"model": "robobrain25-4b", "gpu": 1, "segments": 1600, "failed": 0, "seconds": 183.2, "segments_per_s": 8.734, "gen_tokens_per_segment": 14.6, "label_words": 5.3}

@@ -1,0 +1,17 @@
+{
+ "what": "Whether the video-level task sentence gives away a test segment's gold label. Compared after lower-casing and dropping punctuation: 'inside' counts gold labels that appear word for word inside the task.",
+ "wgo": {
+  "segments": 743,
+  "videos": 100,
+  "distinct_tasks": 63,
+  "single_segment_videos": 0,
+  "label_inside_task": 4
+ },
+ "fineart100": {
+  "segments": 1396,
+  "videos": 100,
+  "distinct_tasks": 25,
+  "single_segment_videos": 0,
+  "label_inside_task": 0
+ }
+}

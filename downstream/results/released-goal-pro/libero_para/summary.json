@@ -1,0 +1,223 @@
+{
+ "test": "LIBERO-Para",
+ "successes": 1933,
+ "episodes": 4092,
+ "success_rate": 47.2,
+ "per_kind": {
+  "act_lexical_addition_deletion": {
+   "successes": 83,
+   "episodes": 100,
+   "success_rate": 83.0
+  },
+  "act_lexical_same_polarity_contextual": {
+   "successes": 75,
+   "episodes": 79,
+   "success_rate": 94.9
+  },
+  "act_lexical_same_polarity_habitual": {
+   "successes": 68,
+   "episodes": 74,
+   "success_rate": 91.9
+  },
+  "act_pragmatical_embedded_imperative": {
+   "successes": 83,
+   "episodes": 93,
+   "success_rate": 89.2
+  },
+  "act_pragmatical_hint": {
+   "successes": 48,
+   "episodes": 88,
+   "success_rate": 54.5
+  },
+  "act_pragmatical_need_statement": {
+   "successes": 64,
+   "episodes": 93,
+   "success_rate": 68.8
+  },
+  "act_pragmatical_permission_directive": {
+   "successes": 61,
+   "episodes": 83,
+   "success_rate": 73.5
+  },
+  "act_pragmatical_question_directive": {
+   "successes": 45,
+   "episodes": 87,
+   "success_rate": 51.7
+  },
+  "act_structural_coordination": {
+   "successes": 75,
+   "episodes": 98,
+   "success_rate": 76.5
+  },
+  "act_structural_subordination": {
+   "successes": 55,
+   "episodes": 75,
+   "success_rate": 73.3
+  },
+  "comp_lexical+lexical_addition_deletion+addition_deletion": {
+   "successes": 64,
+   "episodes": 100,
+   "success_rate": 64.0
+  },
+  "comp_lexical+lexical_addition_deletion+same_polarity_contextual": {
+   "successes": 58,
+   "episodes": 100,
+   "success_rate": 58.0
+  },
+  "comp_lexical+lexical_addition_deletion+same_polarity_habitual": {
+   "successes": 59,
+   "episodes": 100,
+   "success_rate": 59.0
+  },
+  "comp_lexical+lexical_same_polarity_contextual+addition_deletion": {
+   "successes": 39,
+   "episodes": 100,
+   "success_rate": 39.0
+  },
+  "comp_lexical+lexical_same_polarity_contextual+same_polarity_contextual": {
+   "successes": 30,
+   "episodes": 100,
+   "success_rate": 30.0
+  },
+  "comp_lexical+lexical_same_polarity_contextual+same_polarity_habitual": {
+   "successes": 37,
+   "episodes": 100,
+   "success_rate": 37.0
+  },
+  "comp_lexical+lexical_same_polarity_habitual+addition_deletion": {
+   "successes": 40,
+   "episodes": 100,
+   "success_rate": 40.0
+  },
+  "comp_lexical+lexical_same_polarity_habitual+same_polarity_contextual": {
+   "successes": 35,
+   "episodes": 98,
+   "success_rate": 35.7
+  },
+  "comp_lexical+lexical_same_polarity_habitual+same_polarity_habitual": {
+   "successes": 38,
+   "episodes": 100,
+   "success_rate": 38.0
+  },
+  "comp_lexical+pragmatical_addition_deletion+embedded_imperative": {
+   "successes": 69,
+   "episodes": 99,
+   "success_rate": 69.7
+  },
+  "comp_lexical+pragmatical_addition_deletion+hint": {
+   "successes": 34,
+   "episodes": 100,
+   "success_rate": 34.0
+  },
+  "comp_lexical+pragmatical_addition_deletion+need_statement": {
+   "successes": 51,
+   "episodes": 100,
+   "success_rate": 51.0
+  },
+  "comp_lexical+pragmatical_addition_deletion+permission_directive": {
+   "successes": 63,
+   "episodes": 99,
+   "success_rate": 63.6
+  },
+  "comp_lexical+pragmatical_addition_deletion+question_directive": {
+   "successes": 43,
+   "episodes": 99,
+   "success_rate": 43.4
+  },
+  "comp_lexical+pragmatical_same_polarity_contextual+embedded_imperative": {
+   "successes": 23,
+   "episodes": 100,
+   "success_rate": 23.0
+  },
+  "comp_lexical+pragmatical_same_polarity_contextual+hint": {
+   "successes": 12,
+   "episodes": 96,
+   "success_rate": 12.5
+  },
+  "comp_lexical+pragmatical_same_polarity_contextual+need_statement": {
+   "successes": 22,
+   "episodes": 100,
+   "success_rate": 22.0
+  },
+  "comp_lexical+pragmatical_same_polarity_contextual+permission_directive": {
+   "successes": 14,
+   "episodes": 100,
+   "success_rate": 14.0
+  },
+  "comp_lexical+pragmatical_same_polarity_contextual+question_directive": {
+   "successes": 11,
+   "episodes": 94,
+   "success_rate": 11.7
+  },
+  "comp_lexical+pragmatical_same_polarity_habitual+embedded_imperative": {
+   "successes": 28,
+   "episodes": 95,
+   "success_rate": 29.5
+  },
+  "comp_lexical+pragmatical_same_polarity_habitual+hint": {
+   "successes": 18,
+   "episodes": 98,
+   "success_rate": 18.4
+  },
+  "comp_lexical+pragmatical_same_polarity_habitual+need_statement": {
+   "successes": 21,
+   "episodes": 100,
+   "success_rate": 21.0
+  },
+  "comp_lexical+pragmatical_same_polarity_habitual+permission_directive": {
+   "successes": 20,
+   "episodes": 100,
+   "success_rate": 20.0
+  },
+  "comp_lexical+pragmatical_same_polarity_habitual+question_directive": {
+   "successes": 17,
+   "episodes": 95,
+   "success_rate": 17.9
+  },
+  "comp_lexical+structural_addition_deletion+coordination": {
+   "successes": 63,
+   "episodes": 100,
+   "success_rate": 63.0
+  },
+  "comp_lexical+structural_addition_deletion+subordination": {
+   "successes": 66,
+   "episodes": 100,
+   "success_rate": 66.0
+  },
+  "comp_lexical+structural_same_polarity_contextual+coordination": {
+   "successes": 17,
+   "episodes": 100,
+   "success_rate": 17.0
+  },
+  "comp_lexical+structural_same_polarity_contextual+subordination": {
+   "successes": 35,
+   "episodes": 99,
+   "success_rate": 35.4
+  },
+  "comp_lexical+structural_same_polarity_habitual+coordination": {
+   "successes": 18,
+   "episodes": 97,
+   "success_rate": 18.6
+  },
+  "comp_lexical+structural_same_polarity_habitual+subordination": {
+   "successes": 35,
+   "episodes": 94,
+   "success_rate": 37.2
+  },
+  "obj_lexical_addition_deletion": {
+   "successes": 79,
+   "episodes": 98,
+   "success_rate": 80.6
+  },
+  "obj_lexical_same_polarity_contextual": {
+   "successes": 59,
+   "episodes": 87,
+   "success_rate": 67.8
+  },
+  "obj_lexical_same_polarity_habitual": {
+   "successes": 58,
+   "episodes": 74,
+   "success_rate": 78.4
+  }
+ }
+}

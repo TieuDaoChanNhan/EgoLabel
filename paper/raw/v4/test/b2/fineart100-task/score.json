@@ -1,0 +1,30 @@
+{
+  "pooled": 0.3037249283667622,
+  "subset_avg": 0.3037249283667622,
+  "match": 424,
+  "n": 1396,
+  "per_subset": {
+    "fineart": {
+      "match": 424,
+      "n": 1396,
+      "acc": 0.3037249283667622
+    }
+  },
+  "pooled_ci95": [
+    0.2141,
+    0.4042
+  ],
+  "subset_avg_ci95": [
+    0.2141,
+    0.4042
+  ],
+  "cluster": "task",
+  "task_avg": 0.27667616732321876,
+  "judge_model": "Qwen/Qwen3-32B-AWQ",
+  "unjudged": 0,
+  "preds": {
+    "n": 1396,
+    "failed": 0,
+    "not_json": 0
+  }
+}

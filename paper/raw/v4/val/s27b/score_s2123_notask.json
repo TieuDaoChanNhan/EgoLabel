@@ -1,0 +1,38 @@
+{
+  "pooled": 0.345,
+  "subset_avg": 0.32944444444444443,
+  "match": 552,
+  "n": 1600,
+  "per_subset": {
+    "galaxea": {
+      "match": 100,
+      "n": 300,
+      "acc": 0.3333333333333333
+    },
+    "hdepic": {
+      "match": 365,
+      "n": 1000,
+      "acc": 0.365
+    },
+    "robointer": {
+      "match": 87,
+      "n": 300,
+      "acc": 0.29
+    }
+  },
+  "pooled_ci95": [
+    0.3057,
+    0.3826
+  ],
+  "subset_avg_ci95": [
+    0.295,
+    0.3621
+  ],
+  "judge_model": "judge",
+  "unjudged": 0,
+  "preds": {
+    "n": 1600,
+    "failed": 0,
+    "not_json": 0
+  }
+}

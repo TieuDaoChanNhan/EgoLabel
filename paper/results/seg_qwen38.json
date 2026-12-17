@@ -1,0 +1,4952 @@
+{
+  "run": "/home/user/c0/runs/cs-qwen38-27b",
+  "subset": "all",
+  "iou_threshold": 0.75,
+  "outer_snap": true,
+  "micro": {
+    "episodes": 100,
+    "n_pred": 599,
+    "n_gold": 743,
+    "n_match": 131,
+    "precision": 0.21869782971619364,
+    "recall": 0.17631224764468373,
+    "f1": 0.19523099850968703,
+    "macro_f1": 0.2881032761470485,
+    "boundary": {
+      "0.5": {
+        "micro_f1": 0.2714535901926445,
+        "macro_f1": 0.21900354762624288
+      },
+      "1": {
+        "micro_f1": 0.42556917688266205,
+        "macro_f1": 0.383665026309712
+      },
+      "2": {
+        "micro_f1": 0.5481611208406305,
+        "macro_f1": 0.5213135043153947
+      }
+    },
+    "n_sem": 66,
+    "e2e_precision": 0.11018363939899833,
+    "e2e_recall": 0.08882907133243607,
+    "e2e_f1": 0.09836065573770493,
+    "label_acc_on_matches": 0.5038167938931297
+  },
+  "per_subset": {
+    "galaxea": {
+      "episodes": 25,
+      "n_pred": 104,
+      "n_gold": 123,
+      "n_match": 40,
+      "precision": 0.38461538461538464,
+      "recall": 0.3252032520325203,
+      "f1": 0.3524229074889868,
+      "macro_f1": 0.4843968253968254,
+      "boundary": {
+        "0.5": {
+          "micro_f1": 0.3163841807909605,
+          "macro_f1": 0.33210359231411857
+        },
+        "1": {
+          "micro_f1": 0.5423728813559322,
+          "macro_f1": 0.6281553884711779
+        },
+        "2": {
+          "micro_f1": 0.711864406779661,
+          "macro_f1": 0.7866599832915623
+        }
+      },
+      "n_sem": 19,
+      "e2e_precision": 0.18269230769230768,
+      "e2e_recall": 0.15447154471544716,
+      "e2e_f1": 0.16740088105726872,
+      "label_acc_on_matches": 0.475
+    },
+    "homer": {
+      "episodes": 25,
+      "n_pred": 320,
+      "n_gold": 470,
+      "n_match": 58,
+      "precision": 0.18125,
+      "recall": 0.12340425531914893,
+      "f1": 0.1468354430379747,
+      "macro_f1": 0.17257183474692464,
+      "boundary": {
+        "0.5": {
+          "micro_f1": 0.30540540540540545,
+          "macro_f1": 0.2839394582197131
+        },
+        "1": {
+          "micro_f1": 0.45135135135135135,
+          "macro_f1": 0.4075465638095171
+        },
+        "2": {
+          "micro_f1": 0.5486486486486487,
+          "macro_f1": 0.5154771508531336
+        }
+      },
+      "n_sem": 25,
+      "e2e_precision": 0.078125,
+      "e2e_recall": 0.05319148936170213,
+      "e2e_f1": 0.06329113924050633,
+      "label_acc_on_matches": 0.43103448275862066
+    },
+    "robointer_droid": {
+      "episodes": 50,
+      "n_pred": 175,
+      "n_gold": 150,
+      "n_match": 33,
+      "precision": 0.18857142857142858,
+      "recall": 0.22,
+      "f1": 0.20307692307692307,
+      "macro_f1": 0.24772222222222226,
+      "boundary": {
+        "0.5": {
+          "micro_f1": 0.12444444444444447,
+          "macro_f1": 0.12998556998556998
+        },
+        "1": {
+          "micro_f1": 0.24888888888888894,
+          "macro_f1": 0.2494790764790765
+        },
+        "2": {
+          "micro_f1": 0.41777777777777775,
+          "macro_f1": 0.39155844155844144
+        }
+      },
+      "n_sem": 22,
+      "e2e_precision": 0.12571428571428572,
+      "e2e_recall": 0.14666666666666667,
+      "e2e_f1": 0.13538461538461538,
+      "label_acc_on_matches": 0.6666666666666666
+    }
+  },
+  "subset_avg": {
+    "f1": 0.23411175786796154,
+    "e2e_f1": 0.12202554522746349
+  },
+  "f1_micro_ci95": [
+    0.1558,
+    0.2393
+  ],
+  "f1_subset_avg_ci95": [
+    0.1889,
+    0.2892
+  ],
+  "e2e_f1_micro_ci95": [
+    0.0692,
+    0.1333
+  ],
+  "e2e_f1_subset_avg_ci95": [
+    0.0849,
+    0.17
+  ],
+  "granularity": {
+    "all": {
+      "pred_sec": 6.838,
+      "gold_sec": 5.772,
+      "pred_per_episode": 5.99,
+      "gold_per_episode": 7.43
+    },
+    "galaxea": {
+      "pred_sec": 3.881,
+      "gold_sec": 3.601,
+      "pred_per_episode": 4.16,
+      "gold_per_episode": 4.92
+    },
+    "homer": {
+      "pred_sec": 7.447,
+      "gold_sec": 5.001,
+      "pred_per_episode": 12.8,
+      "gold_per_episode": 18.8
+    },
+    "robointer_droid": {
+      "pred_sec": 7.479,
+      "gold_sec": 9.968,
+      "pred_per_episode": 3.5,
+      "gold_per_episode": 3.0
+    }
+  },
+  "gold_gaps": {
+    "all": {
+      "n_gaps": 3,
+      "gap_share": 0.0,
+      "gap_free_ceiling_f1": 1.0
+    },
+    "galaxea": {
+      "n_gaps": 0,
+      "gap_share": 0.0,
+      "gap_free_ceiling_f1": 1.0
+    },
+    "homer": {
+      "n_gaps": 0,
+      "gap_share": 0.0,
+      "gap_free_ceiling_f1": 1.0
+    },
+    "robointer_droid": {
+      "n_gaps": 3,
+      "gap_share": 0.0001,
+      "gap_free_ceiling_f1": 1.0
+    }
+  },
+  "cost": {
+    "video_hours": 1.2381,
+    "wall_sec": 282.6,
+    "gpus": 1.0,
+    "gpu_hours_per_video_hour": 0.0634,
+    "tokens_in_per_video_hour": 397548,
+    "tokens_out_per_video_hour": 18185,
+    "calls_per_video_hour": 80.8,
+    "usd_total": null,
+    "usd_per_1000_video_hours": null
+  },
+  "missing_pred": 0,
+  "failed_pred": 0,
+  "fallback_pred": 0,
+  "unjudged_pairs": 0,
+  "judge_model": "Qwen/Qwen3-32B-AWQ",
+  "per_episode": [
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 5,
+          "n_gold": 16,
+          "f1": 0.19047619047619047
+        },
+        "1": {
+          "n_match": 5,
+          "n_pred": 5,
+          "n_gold": 16,
+          "f1": 0.47619047619047616
+        },
+        "2": {
+          "n_match": 5,
+          "n_pred": 5,
+          "n_gold": 16,
+          "f1": 0.47619047619047616
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 17,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "galaxea_002",
+      "subset": "galaxea",
+      "task": "rearrange the word baai as brain.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 4,
+          "n_pred": 7,
+          "n_gold": 7,
+          "f1": 0.5714285714285714
+        },
+        "1": {
+          "n_match": 6,
+          "n_pred": 7,
+          "n_gold": 7,
+          "f1": 0.8571428571428571
+        },
+        "2": {
+          "n_match": 6,
+          "n_pred": 7,
+          "n_gold": 7,
+          "f1": 0.8571428571428571
+        }
+      },
+      "n_pred": 8,
+      "n_gold": 8,
+      "n_match": 3,
+      "precision": 0.375,
+      "recall": 0.375,
+      "f1": 0.375,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8844,
+          "pred_label": "Pick up the white object from the green mat with the right gripper",
+          "gold_label": "grasp the orange snack bag on the green tray",
+          "id": "galaxea_007|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 5,
+          "iou": 0.8658,
+          "pred_label": "Pick up the blue object from the green mat with the left gripper",
+          "gold_label": "place the black tube into the left brown basket",
+          "id": "galaxea_007|p004|g005",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 7,
+          "gold_j": 7,
+          "iou": 0.9122,
+          "pred_label": "Place the yellow object into the left basket",
+          "gold_label": "place the wooden spoon into the left dark brown basket",
+          "id": "galaxea_007|p007|g007",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_007",
+      "subset": "galaxea",
+      "task": "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 6,
+          "n_gold": 13,
+          "f1": 0.21052631578947367
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 6,
+          "n_gold": 13,
+          "f1": 0.3157894736842105
+        },
+        "2": {
+          "n_match": 6,
+          "n_pred": 6,
+          "n_gold": 13,
+          "f1": 0.631578947368421
+        }
+      },
+      "n_pred": 7,
+      "n_gold": 14,
+      "n_match": 2,
+      "precision": 0.2857142857142857,
+      "recall": 0.14285714285714285,
+      "f1": 0.19047619047619047,
+      "pairs": [
+        {
+          "pred_i": 3,
+          "gold_j": 6,
+          "iou": 0.8267,
+          "pred_label": "Pick up the blue spoon with the left gripper and place it in the left basket.",
+          "gold_label": "pick up the wooden spoon",
+          "id": "galaxea_009|p003|g006",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 6,
+          "gold_j": 13,
+          "iou": 0.9889,
+          "pred_label": "Pick up the white bottle with the right gripper and place it in the right basket.",
+          "gold_label": "place yellow lemon into right basket",
+          "id": "galaxea_009|p006|g013",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_009",
+      "subset": "galaxea",
+      "task": "on the green table,place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 4,
+          "n_pred": 7,
+          "n_gold": 11,
+          "f1": 0.4444444444444444
+        },
+        "1": {
+          "n_match": 6,
+          "n_pred": 7,
+          "n_gold": 11,
+          "f1": 0.6666666666666665
+        },
+        "2": {
+          "n_match": 7,
+          "n_pred": 7,
+          "n_gold": 11,
+          "f1": 0.7777777777777778
+        }
+      },
+      "n_pred": 8,
+      "n_gold": 12,
+      "n_match": 1,
+      "precision": 0.125,
+      "recall": 0.08333333333333333,
+      "f1": 0.1,
+      "pairs": [
+        {
+          "pred_i": 5,
+          "gold_j": 7,
+          "iou": 0.797,
+          "pred_label": "Place the blue spoon into the left basket",
+          "gold_label": "drop the black object into the left brown basket",
+          "id": "galaxea_011|p005|g007",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_011",
+      "subset": "galaxea",
+      "task": "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        },
+        "2": {
+          "n_match": 4,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.8000000000000002
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 6,
+      "n_match": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9716,
+          "pred_label": "Pick up the blue bottle with the left gripper",
+          "gold_label": "pick up the blue cup",
+          "id": "galaxea_013|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 5,
+          "iou": 0.7795,
+          "pred_label": "Place the red apple into the right orange basket",
+          "gold_label": "place the peach into the right basket",
+          "id": "galaxea_013|p005|g005",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_013",
+      "subset": "galaxea",
+      "task": "place the food in the right basket with the right gripper, and place the non food items in the left basket with the left gripper.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 6,
+      "n_match": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 4,
+          "gold_j": 4,
+          "iou": 0.9412,
+          "pred_label": "Pour the blue pigment into the container",
+          "gold_label": "pour the red pigment from the test tube into the beaker",
+          "id": "galaxea_028|p004|g004",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 5,
+          "iou": 0.8435,
+          "pred_label": "Place the blue test tube back in the rack",
+          "gold_label": "place the test tube inside the red cup",
+          "id": "galaxea_028|p005|g005",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_028",
+      "subset": "galaxea",
+      "task": "pick up the test tube with red pigment and the test tube with blue pigment by grippers and pour them into the container.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 6,
+      "n_match": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8187,
+          "pred_label": "Pick up the test tube with red pigment",
+          "gold_label": "pick up the test tube with red pigment",
+          "id": "galaxea_033|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 5,
+          "iou": 0.7538,
+          "pred_label": "Place the blue test tube on the table",
+          "gold_label": "place the empty test tube into the pink bowl",
+          "id": "galaxea_033|p005|g005",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_033",
+      "subset": "galaxea",
+      "task": "pick up the test tube with red pigment and the test tube with blue pigment by grippers and pour them into the container.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 5,
+          "f1": 0.25
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 5,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 6,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "galaxea_037",
+      "subset": "galaxea",
+      "task": "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.4000000000000001
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 6,
+      "n_match": 1,
+      "precision": 0.16666666666666666,
+      "recall": 0.16666666666666666,
+      "f1": 0.16666666666666666,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8806,
+          "pred_label": "Pick up the test tube with red pigment",
+          "gold_label": "pick up the test tube with red pigment",
+          "id": "galaxea_039|p000|g000",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_039",
+      "subset": "galaxea",
+      "task": "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.4000000000000001
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 0.6
+        },
+        "2": {
+          "n_match": 5,
+          "n_pred": 5,
+          "n_gold": 5,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 6,
+      "n_match": 4,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8407,
+          "pred_label": "Pick up the test tube with yellow pigment",
+          "gold_label": "pick up the test tube with red pigment",
+          "id": "galaxea_041|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.7982,
+          "pred_label": "Pour the yellow pigment into the beaker",
+          "gold_label": "pour the red pigment into the clear glass",
+          "id": "galaxea_041|p001|g001",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 4,
+          "iou": 0.7567,
+          "pred_label": "Pour the red pigment into the beaker",
+          "gold_label": "pour the yellow pigment into the clear glass",
+          "id": "galaxea_041|p004|g004",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 5,
+          "iou": 0.9251,
+          "pred_label": "Place the red test tube on the table",
+          "gold_label": "place the empty test tube into the pink bowl",
+          "id": "galaxea_041|p005|g005",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_041",
+      "subset": "galaxea",
+      "task": "pick up the test tube with yellow pigment and the test tube with red pigment by grippers and pour them into the beaker.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "galaxea_043",
+      "subset": "galaxea",
+      "task": "use the left gripper to place the mouse on the left side of the table onto the mouse pad on the right side.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 2,
+          "iou": 0.8124,
+          "pred_label": "Place the cup on the table",
+          "gold_label": "place the clear cup on the table to the right of the pink bowl",
+          "id": "galaxea_045|p002|g002",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_045",
+      "subset": "galaxea",
+      "task": "use a gripper to pick up the cup and pour the liquid into a bowl or tray.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 2,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7651,
+          "pred_label": "Pick up the cup containing powder",
+          "gold_label": "pick up the glass cup containing white powder",
+          "id": "galaxea_047|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 2,
+          "iou": 0.7671,
+          "pred_label": "Place the empty cup back on the table",
+          "gold_label": "place the cup with white powder on the table next to the pink bowl",
+          "id": "galaxea_047|p002|g002",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_047",
+      "subset": "galaxea",
+      "task": "use a gripper to pick up the cup and pour the powder into a bowl or tray.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 3,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7691,
+          "pred_label": "Pick up the cup",
+          "gold_label": "pick up the glass with beans",
+          "id": "galaxea_049|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.7647,
+          "pred_label": "Pour the solid into the bowl",
+          "gold_label": "pour the dark solids from the transparent cup into the pink bowl",
+          "id": "galaxea_049|p001|g001",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 2,
+          "iou": 0.9898,
+          "pred_label": "Place the cup on the table",
+          "gold_label": "place the clear cup on the table right next to the pink bowl",
+          "id": "galaxea_049|p002|g002",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_049",
+      "subset": "galaxea",
+      "task": "use a gripper to pick up the cup and pour the solid into a bowl or tray.",
+      "has_pred": true,
+      "n_sem": 3,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 2,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.796,
+          "pred_label": "Pick up the cup",
+          "gold_label": "pick up the glass with beans",
+          "id": "galaxea_050|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 2,
+          "iou": 0.9079,
+          "pred_label": "Place the cup on the table",
+          "gold_label": "place the glass next to the pink bowl",
+          "id": "galaxea_050|p002|g002",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_050",
+      "subset": "galaxea",
+      "task": "use a gripper to pick up the cup and pour the solid into a bowl or tray.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 3,
+          "f1": 0.28571428571428575
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 4,
+          "n_gold": 3,
+          "f1": 0.5714285714285715
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 4,
+          "n_gold": 3,
+          "f1": 0.8571428571428571
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 4,
+      "n_match": 2,
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1": 0.4444444444444445,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9528,
+          "pred_label": "Approach and grasp the blue cup on the right.",
+          "gold_label": "pick up the teal cup with water",
+          "id": "galaxea_052|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 3,
+          "iou": 0.7912,
+          "pred_label": "Retract the arm from the table.",
+          "gold_label": "place the teal cup on to the table to the left of blue and white cup",
+          "id": "galaxea_052|p004|g003",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_052",
+      "subset": "galaxea",
+      "task": "use the gripper to pour the water into the other two cups on black table.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8605,
+          "pred_label": "Pick up the banana",
+          "gold_label": "grasp the banana on the table",
+          "id": "galaxea_058|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9045,
+          "pred_label": "Place the banana on the brown bowl",
+          "gold_label": "place the yellow banana inside the white bowl on the left",
+          "id": "galaxea_058|p001|g001",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_058",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the brown bowl.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9829,
+          "pred_label": "Pick up the banana",
+          "gold_label": "pick up the banana on the table",
+          "id": "galaxea_060|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9505,
+          "pred_label": "Place the banana on the plate",
+          "gold_label": "place the banana on the beige dish",
+          "id": "galaxea_060|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_060",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the brown plate.",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8479,
+          "pred_label": "Approach and grasp the banana",
+          "gold_label": "grasp the banana with the gripper",
+          "id": "galaxea_062|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.7669,
+          "pred_label": "Move the banana and place it on the dish",
+          "gold_label": "place the banana inside the grey bowl",
+          "id": "galaxea_062|p001|g001",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "galaxea_062",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the dish.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9815,
+          "pred_label": "Pick up the banana",
+          "gold_label": "pick up the yellow banana",
+          "id": "galaxea_065|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9721,
+          "pred_label": "Place the banana on the gray plate",
+          "gold_label": "place the yellow banana on the gray plate",
+          "id": "galaxea_065|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_065",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the gray plate.",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8217,
+          "pred_label": "Pick up the banana",
+          "gold_label": "pick up the yellow banana",
+          "id": "galaxea_067|p000|g000",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_067",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the pink bowl.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8143,
+          "pred_label": "Pick up the banana",
+          "gold_label": "pick up the banana",
+          "id": "galaxea_069|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.7893,
+          "pred_label": "Place the banana in the white cup",
+          "gold_label": "place the yellow banana inside the white container",
+          "id": "galaxea_069|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_069",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the white box.",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9345,
+          "pred_label": "Pick up the banana",
+          "gold_label": "pick up the banana",
+          "id": "galaxea_071|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9103,
+          "pred_label": "Place the banana in the yellow basket",
+          "gold_label": "drop the banana into the basked",
+          "id": "galaxea_071|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "galaxea_071",
+      "subset": "galaxea",
+      "task": "use a gripper to pick the target object and place on the yellow basket.",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "galaxea_073",
+      "subset": "galaxea",
+      "task": "use the gripper to open the drawer and close the red drawer.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "galaxea_075",
+      "subset": "galaxea",
+      "task": "use the gripper to open the drawer and close the yellow drawer.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 6,
+          "n_pred": 25,
+          "n_gold": 19,
+          "f1": 0.2727272727272727
+        },
+        "1": {
+          "n_match": 10,
+          "n_pred": 25,
+          "n_gold": 19,
+          "f1": 0.45454545454545453
+        },
+        "2": {
+          "n_match": 10,
+          "n_pred": 25,
+          "n_gold": 19,
+          "f1": 0.45454545454545453
+        }
+      },
+      "n_pred": 26,
+      "n_gold": 20,
+      "n_match": 4,
+      "precision": 0.15384615384615385,
+      "recall": 0.2,
+      "f1": 0.17391304347826086,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7709,
+          "pred_label": "Pour water from the pitcher into the tall glass.",
+          "gold_label": "twist open the pitcher lid",
+          "id": "homer_1|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 6,
+          "gold_j": 13,
+          "iou": 0.7579,
+          "pred_label": "Pour water from the pitcher into the tall glass.",
+          "gold_label": "pour water from the pitcher into the tall glass until it's almost full",
+          "id": "homer_1|p006|g013",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 7,
+          "gold_j": 14,
+          "iou": 0.9502,
+          "pred_label": "Place the tall glass on the table.",
+          "gold_label": "pour water from the pitcher into the wine glass until it's full",
+          "id": "homer_1|p007|g014",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 10,
+          "gold_j": 16,
+          "iou": 0.8095,
+          "pred_label": "Place the wine glass on the table.",
+          "gold_label": "place the pitcher on the table",
+          "id": "homer_1|p010|g016",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_1",
+      "subset": "homer",
+      "task": "use pitcher to pour water into tall glass and wine glass",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 9,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 9,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 9,
+          "f1": 0.3333333333333333
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 10,
+      "n_match": 2,
+      "precision": 0.5,
+      "recall": 0.2,
+      "f1": 0.28571428571428575,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 1,
+          "iou": 0.8352,
+          "pred_label": "Wiping the kitchen countertop with a yellow cloth",
+          "gold_label": "wipe the wooden countertop with a yellow cloth",
+          "id": "homer_10|p000|g001",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 3,
+          "gold_j": 9,
+          "iou": 0.9089,
+          "pred_label": "Wiping the stovetop with a yellow cloth",
+          "gold_label": "wipe the black glass stovetop with a yellow cloth",
+          "id": "homer_10|p003|g009",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_10",
+      "subset": "homer",
+      "task": "clean the countertop and stovetop with a cloth",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 11,
+          "n_pred": 26,
+          "n_gold": 40,
+          "f1": 0.33333333333333337
+        },
+        "1": {
+          "n_match": 20,
+          "n_pred": 26,
+          "n_gold": 40,
+          "f1": 0.6060606060606061
+        },
+        "2": {
+          "n_match": 25,
+          "n_pred": 26,
+          "n_gold": 40,
+          "f1": 0.7575757575757575
+        }
+      },
+      "n_pred": 27,
+      "n_gold": 41,
+      "n_match": 5,
+      "precision": 0.18518518518518517,
+      "recall": 0.12195121951219512,
+      "f1": 0.14705882352941174,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 2,
+          "iou": 0.9014,
+          "pred_label": "Close the small jar with the brown lid",
+          "gold_label": "close small jar containing coffee beans in your hand with the pink lid you are holding",
+          "id": "homer_11|p002|g002",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 8,
+          "iou": 0.7717,
+          "pred_label": "Close the small jar with the light brown lid",
+          "gold_label": "pick up the plastic jar containing beans from right bottom of the table",
+          "id": "homer_11|p005|g008",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 10,
+          "gold_j": 13,
+          "iou": 0.9511,
+          "pred_label": "Open the pink bottle",
+          "gold_label": "open the bottle you are holding",
+          "id": "homer_11|p010|g013",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 11,
+          "gold_j": 14,
+          "iou": 0.8669,
+          "pred_label": "Close the pink bottle",
+          "gold_label": "close the black-pink bottle you are holding",
+          "id": "homer_11|p011|g014",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 25,
+          "gold_j": 38,
+          "iou": 0.8501,
+          "pred_label": "Open the small jar with the brown lid",
+          "gold_label": "stir the beens with your hand",
+          "id": "homer_11|p025|g038",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_11",
+      "subset": "homer",
+      "task": "open, inspect and close all containers, bottles and jars in front of you",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 9,
+          "n_pred": 12,
+          "n_gold": 57,
+          "f1": 0.2608695652173913
+        },
+        "1": {
+          "n_match": 12,
+          "n_pred": 12,
+          "n_gold": 57,
+          "f1": 0.34782608695652173
+        },
+        "2": {
+          "n_match": 12,
+          "n_pred": 12,
+          "n_gold": 57,
+          "f1": 0.34782608695652173
+        }
+      },
+      "n_pred": 13,
+      "n_gold": 58,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "homer_12",
+      "subset": "homer",
+      "task": "open, inspect and close all containers, bottles and jars in front of you",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 3,
+          "n_pred": 14,
+          "n_gold": 25,
+          "f1": 0.15384615384615383
+        },
+        "1": {
+          "n_match": 6,
+          "n_pred": 14,
+          "n_gold": 25,
+          "f1": 0.30769230769230765
+        },
+        "2": {
+          "n_match": 8,
+          "n_pred": 14,
+          "n_gold": 25,
+          "f1": 0.41025641025641024
+        }
+      },
+      "n_pred": 15,
+      "n_gold": 26,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "homer_15",
+      "subset": "homer",
+      "task": "fold the laundry items neatly",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 10,
+          "n_pred": 53,
+          "n_gold": 29,
+          "f1": 0.2439024390243903
+        },
+        "1": {
+          "n_match": 12,
+          "n_pred": 53,
+          "n_gold": 29,
+          "f1": 0.2926829268292683
+        },
+        "2": {
+          "n_match": 18,
+          "n_pred": 53,
+          "n_gold": 29,
+          "f1": 0.4390243902439024
+        }
+      },
+      "n_pred": 54,
+      "n_gold": 30,
+      "n_match": 2,
+      "precision": 0.037037037037037035,
+      "recall": 0.06666666666666667,
+      "f1": 0.047619047619047616,
+      "pairs": [
+        {
+          "pred_i": 26,
+          "gold_j": 19,
+          "iou": 0.7651,
+          "pred_label": "Wash the white plate with the sponge",
+          "gold_label": "pick up the white saucer from the sink",
+          "id": "homer_2|p026|g019",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 38,
+          "gold_j": 25,
+          "iou": 0.8045,
+          "pred_label": "Wash the white spoon with the sponge",
+          "gold_label": "pick up the white spatula from the sink",
+          "id": "homer_2|p038|g025",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_2",
+      "subset": "homer",
+      "task": "wash the dishes in the sink",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 12,
+          "f1": 0.35294117647058826
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 12,
+          "f1": 0.35294117647058826
+        },
+        "2": {
+          "n_match": 5,
+          "n_pred": 5,
+          "n_gold": 12,
+          "f1": 0.5882352941176471
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 13,
+      "n_match": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.15384615384615385,
+      "f1": 0.21052631578947367,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9228,
+          "pred_label": "Wipe the cutting board with a cloth",
+          "gold_label": "pick up the onion and the knife",
+          "id": "homer_29|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 9,
+          "iou": 0.9383,
+          "pred_label": "Dice the onion on the cutting board",
+          "gold_label": "dice the red onion on the cutting board",
+          "id": "homer_29|p004|g009",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_29",
+      "subset": "homer",
+      "task": "dice an onion",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 3,
+          "n_pred": 3,
+          "n_gold": 8,
+          "f1": 0.5454545454545454
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 3,
+          "n_gold": 8,
+          "f1": 0.5454545454545454
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 3,
+          "n_gold": 8,
+          "f1": 0.5454545454545454
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 9,
+      "n_match": 4,
+      "precision": 1.0,
+      "recall": 0.4444444444444444,
+      "f1": 0.6153846153846153,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.761,
+          "pred_label": "Stabilize the pot on the stove",
+          "gold_label": "pick up the green bag with brown powder",
+          "id": "homer_3|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.926,
+          "pred_label": "Pour powder from a green packet into the pot",
+          "gold_label": "pour brown powder from the green bag into the metal pan",
+          "id": "homer_3|p001|g001",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 4,
+          "iou": 0.9214,
+          "pred_label": "Pour liquid from a white cup into the pot",
+          "gold_label": "pour water from the blue-white cup into the pan",
+          "id": "homer_3|p002|g004",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 3,
+          "gold_j": 7,
+          "iou": 0.9638,
+          "pred_label": "Stir the mixture in the pot with a white spoon",
+          "gold_label": "stir the brown liquid in the pan using a white spatula",
+          "id": "homer_3|p003|g007",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_3",
+      "subset": "homer",
+      "task": "use a spoon to stir contents in a bowl",
+      "has_pred": true,
+      "n_sem": 3,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 5,
+          "n_gold": 7,
+          "f1": 0.16666666666666666
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 5,
+          "n_gold": 7,
+          "f1": 0.16666666666666666
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 5,
+          "n_gold": 7,
+          "f1": 0.3333333333333333
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 8,
+      "n_match": 1,
+      "precision": 0.16666666666666666,
+      "recall": 0.125,
+      "f1": 0.14285714285714288,
+      "pairs": [
+        {
+          "pred_i": 3,
+          "gold_j": 4,
+          "iou": 0.7657,
+          "pred_label": "Peel the onion skin",
+          "gold_label": "peel the red onion with a knife",
+          "id": "homer_33|p003|g004",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_33",
+      "subset": "homer",
+      "task": "dice an onion with a nice",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 4,
+          "n_gold": 5,
+          "f1": 0.4444444444444445
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 4,
+          "n_gold": 5,
+          "f1": 0.4444444444444445
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 4,
+          "n_gold": 5,
+          "f1": 0.6666666666666665
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 6,
+      "n_match": 1,
+      "precision": 0.2,
+      "recall": 0.16666666666666666,
+      "f1": 0.1818181818181818,
+      "pairs": [
+        {
+          "pred_i": 4,
+          "gold_j": 5,
+          "iou": 0.9371,
+          "pred_label": "Place the knife on the counter.",
+          "gold_label": "place the tomato in your hand to the bowl with others",
+          "id": "homer_37|p004|g005",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_37",
+      "subset": "homer",
+      "task": "chop the left tomato into dices on the cutting board",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 8,
+          "n_pred": 24,
+          "n_gold": 18,
+          "f1": 0.380952380952381
+        },
+        "1": {
+          "n_match": 14,
+          "n_pred": 24,
+          "n_gold": 18,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "n_match": 18,
+          "n_pred": 24,
+          "n_gold": 18,
+          "f1": 0.8571428571428571
+        }
+      },
+      "n_pred": 25,
+      "n_gold": 19,
+      "n_match": 7,
+      "precision": 0.28,
+      "recall": 0.3684210526315789,
+      "f1": 0.3181818181818182,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.928,
+          "pred_label": "Pick up a stack of plates from the counter",
+          "gold_label": "pick up the stack of white plates from the counter",
+          "id": "homer_38|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 3,
+          "gold_j": 2,
+          "iou": 0.7803,
+          "pred_label": "Place the second plate on the table",
+          "gold_label": "place the bottom white plate on the table in front of the nearest chair to the right",
+          "id": "homer_38|p003|g002",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 3,
+          "iou": 0.941,
+          "pred_label": "Place the third plate on the table",
+          "gold_label": "place the bottom white plate on the table in front of the nearest chair to the right",
+          "id": "homer_38|p004|g003",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 4,
+          "iou": 0.9388,
+          "pred_label": "Place the fourth plate on the table",
+          "gold_label": "place the bottom white plate to the head of table closer to you",
+          "id": "homer_38|p005|g004",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 10,
+          "gold_j": 7,
+          "iou": 0.797,
+          "pred_label": "Place the second glass on the table",
+          "gold_label": "place the glass in your left hand right next to the glass on the table",
+          "id": "homer_38|p010|g007",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 23,
+          "gold_j": 17,
+          "iou": 0.7721,
+          "pred_label": "Place the fourth set of cutlery",
+          "gold_label": "place a knife and a fork on either side of the plate  at the seating to your right",
+          "id": "homer_38|p023|g017",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 24,
+          "gold_j": 18,
+          "iou": 0.9287,
+          "pred_label": "Adjust the cutlery placement",
+          "gold_label": "place a knife and a fork on either side of the plate  at the seating to your right",
+          "id": "homer_38|p024|g018",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_38",
+      "subset": "homer",
+      "task": "set a table",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 9,
+          "n_pred": 12,
+          "n_gold": 35,
+          "f1": 0.3829787234042553
+        },
+        "1": {
+          "n_match": 10,
+          "n_pred": 12,
+          "n_gold": 35,
+          "f1": 0.42553191489361697
+        },
+        "2": {
+          "n_match": 12,
+          "n_pred": 12,
+          "n_gold": 35,
+          "f1": 0.5106382978723404
+        }
+      },
+      "n_pred": 13,
+      "n_gold": 36,
+      "n_match": 2,
+      "precision": 0.15384615384615385,
+      "recall": 0.05555555555555555,
+      "f1": 0.0816326530612245,
+      "pairs": [
+        {
+          "pred_i": 5,
+          "gold_j": 15,
+          "iou": 0.7687,
+          "pred_label": "Pick up a blue lid from the counter",
+          "gold_label": "pick up the metal container next to washer rack",
+          "id": "homer_39|p005|g015",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 12,
+          "gold_j": 35,
+          "iou": 0.9911,
+          "pred_label": "Wipe the edge of the counter with the sponge",
+          "gold_label": "wipe the granite countertop with a blue grey cloth",
+          "id": "homer_39|p012|g035",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_39",
+      "subset": "homer",
+      "task": "Spray and wipe countertop, clean stovetop, wipe dining table",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 5,
+          "n_pred": 8,
+          "n_gold": 14,
+          "f1": 0.45454545454545453
+        },
+        "1": {
+          "n_match": 7,
+          "n_pred": 8,
+          "n_gold": 14,
+          "f1": 0.6363636363636364
+        },
+        "2": {
+          "n_match": 8,
+          "n_pred": 8,
+          "n_gold": 14,
+          "f1": 0.7272727272727273
+        }
+      },
+      "n_pred": 9,
+      "n_gold": 15,
+      "n_match": 5,
+      "precision": 0.5555555555555556,
+      "recall": 0.3333333333333333,
+      "f1": 0.4166666666666667,
+      "pairs": [
+        {
+          "pred_i": 1,
+          "gold_j": 2,
+          "iou": 0.7718,
+          "pred_label": "Opening the top drawer of the table",
+          "gold_label": "open the nightstand drawer",
+          "id": "homer_4|p001|g002",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 3,
+          "iou": 0.9242,
+          "pred_label": "Wiping the inside of the open drawer with the cloth",
+          "gold_label": "wipe the inside of the nightstand drawer with a cloth",
+          "id": "homer_4|p002|g003",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 5,
+          "iou": 0.9281,
+          "pred_label": "Wiping the top surface of the table again",
+          "gold_label": "wipe the top surface of the wooden nightstand with a white cloth",
+          "id": "homer_4|p004|g005",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 6,
+          "iou": 0.9158,
+          "pred_label": "Unfolding and adjusting the white cloth",
+          "gold_label": "fold the cloth",
+          "id": "homer_4|p005|g006",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 7,
+          "gold_j": 9,
+          "iou": 0.8783,
+          "pred_label": "Wiping the front face of the table near the drawers",
+          "gold_label": "wipe the drawer handle of the wooden nightstand with a white cloth",
+          "id": "homer_4|p007|g009",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_4",
+      "subset": "homer",
+      "task": "Clean tables, desks, or shelves with a cloth",
+      "has_pred": true,
+      "n_sem": 3,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 5,
+          "n_gold": 12,
+          "f1": 0.11764705882352941
+        },
+        "1": {
+          "n_match": 5,
+          "n_pred": 5,
+          "n_gold": 12,
+          "f1": 0.5882352941176471
+        },
+        "2": {
+          "n_match": 5,
+          "n_pred": 5,
+          "n_gold": 12,
+          "f1": 0.5882352941176471
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 13,
+      "n_match": 2,
+      "precision": 0.3333333333333333,
+      "recall": 0.15384615384615385,
+      "f1": 0.21052631578947367,
+      "pairs": [
+        {
+          "pred_i": 4,
+          "gold_j": 10,
+          "iou": 0.9381,
+          "pred_label": "Wipe the table surface with the cloth.",
+          "gold_label": "wipe the round dining table with a paper towel",
+          "id": "homer_40|p004|g010",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 5,
+          "gold_j": 12,
+          "iou": 0.8292,
+          "pred_label": "Place the spray bottle and cloth on the table.",
+          "gold_label": "wipe the table surface with a paper towel",
+          "id": "homer_40|p005|g012",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_40",
+      "subset": "homer",
+      "task": "Spray and wipe countertop, clean stovetop, wipe dining table",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 9,
+          "n_gold": 6,
+          "f1": 0.13333333333333333
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 9,
+          "n_gold": 6,
+          "f1": 0.26666666666666666
+        },
+        "2": {
+          "n_match": 4,
+          "n_pred": 9,
+          "n_gold": 6,
+          "f1": 0.5333333333333333
+        }
+      },
+      "n_pred": 10,
+      "n_gold": 7,
+      "n_match": 1,
+      "precision": 0.1,
+      "recall": 0.14285714285714285,
+      "f1": 0.11764705882352941,
+      "pairs": [
+        {
+          "pred_i": 9,
+          "gold_j": 6,
+          "iou": 0.9291,
+          "pred_label": "Adjust the bottles on the sink counter",
+          "gold_label": "place the glass bottle with red liquid between the two bottles of water",
+          "id": "homer_41|p009|g006",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_41",
+      "subset": "homer",
+      "task": "",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 10,
+          "n_pred": 21,
+          "n_gold": 26,
+          "f1": 0.42553191489361697
+        },
+        "1": {
+          "n_match": 17,
+          "n_pred": 21,
+          "n_gold": 26,
+          "f1": 0.7234042553191489
+        },
+        "2": {
+          "n_match": 21,
+          "n_pred": 21,
+          "n_gold": 26,
+          "f1": 0.8936170212765957
+        }
+      },
+      "n_pred": 22,
+      "n_gold": 27,
+      "n_match": 4,
+      "precision": 0.18181818181818182,
+      "recall": 0.14814814814814814,
+      "f1": 0.16326530612244897,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9672,
+          "pred_label": "Pick up a green lid from the counter",
+          "gold_label": "pick up the plastic container with green lid",
+          "id": "homer_48|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.8187,
+          "pred_label": "Place the green lid on the counter",
+          "gold_label": "place the plastic container with green lid on the counter",
+          "id": "homer_48|p001|g001",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 14,
+          "gold_j": 15,
+          "iou": 0.8348,
+          "pred_label": "Pick up a third yellow lid",
+          "gold_label": "place the white transparent container next to the stack of clear containers",
+          "id": "homer_48|p014|g015",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 19,
+          "gold_j": 24,
+          "iou": 0.8164,
+          "pred_label": "Place the second small orange container on the counter",
+          "gold_label": "place the yellow lid container onto the clear plastic container with cookies",
+          "id": "homer_48|p019|g024",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_48",
+      "subset": "homer",
+      "task": "",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 4,
+          "n_pred": 14,
+          "n_gold": 9,
+          "f1": 0.34782608695652173
+        },
+        "1": {
+          "n_match": 5,
+          "n_pred": 14,
+          "n_gold": 9,
+          "f1": 0.43478260869565216
+        },
+        "2": {
+          "n_match": 6,
+          "n_pred": 14,
+          "n_gold": 9,
+          "f1": 0.5217391304347826
+        }
+      },
+      "n_pred": 15,
+      "n_gold": 10,
+      "n_match": 3,
+      "precision": 0.2,
+      "recall": 0.3,
+      "f1": 0.24,
+      "pairs": [
+        {
+          "pred_i": 11,
+          "gold_j": 7,
+          "iou": 0.9175,
+          "pred_label": "Wipe the top shelf surface with a cloth",
+          "gold_label": "wipe the white shelf surface around the decorative items with a purple cloth",
+          "id": "homer_5|p011|g007",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 12,
+          "gold_j": 8,
+          "iou": 0.9651,
+          "pred_label": "Wipe the middle shelf surface with a cloth",
+          "gold_label": "wipe the middle shelf of the white cabinet with a purple cloth",
+          "id": "homer_5|p012|g008",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 14,
+          "gold_j": 9,
+          "iou": 0.9712,
+          "pred_label": "Wipe the top shelf surface with a cloth",
+          "gold_label": "wipe the white shelf surface with a purple cloth",
+          "id": "homer_5|p014|g009",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_5",
+      "subset": "homer",
+      "task": "use a cloth to dust white shelf",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 11,
+          "n_pred": 14,
+          "n_gold": 26,
+          "f1": 0.55
+        },
+        "1": {
+          "n_match": 14,
+          "n_pred": 14,
+          "n_gold": 26,
+          "f1": 0.7000000000000001
+        },
+        "2": {
+          "n_match": 14,
+          "n_pred": 14,
+          "n_gold": 26,
+          "f1": 0.7000000000000001
+        }
+      },
+      "n_pred": 15,
+      "n_gold": 27,
+      "n_match": 5,
+      "precision": 0.3333333333333333,
+      "recall": 0.18518518518518517,
+      "f1": 0.23809523809523808,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8237,
+          "pred_label": "Pick up the toy car with the left hand",
+          "gold_label": "pick up the black tire",
+          "id": "homer_50|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 5,
+          "iou": 0.7964,
+          "pred_label": "Screw the wheel of the toy car with a screwdriver",
+          "gold_label": "use a green screwdriver to tighten the screw on the toy excavator's wheel",
+          "id": "homer_50|p002|g005",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 6,
+          "gold_j": 12,
+          "iou": 0.9906,
+          "pred_label": "Screw the wheel of the toy car with a screwdriver",
+          "gold_label": "use a green screwdriver to tighten the screw on the toy excavator's wheel",
+          "id": "homer_50|p006|g012",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 10,
+          "gold_j": 19,
+          "iou": 0.8294,
+          "pred_label": "Screw the wheel of the toy car with a screwdriver",
+          "gold_label": "use a green screwdriver to tighten the screw on the toy excavator's wheel",
+          "id": "homer_50|p010|g019",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 14,
+          "gold_j": 26,
+          "iou": 0.9876,
+          "pred_label": "Screw the wheel of the toy car with a screwdriver",
+          "gold_label": "tighten the screw on the wheel of the yellow toy excavator using a green screwdriver",
+          "id": "homer_50|p014|g026",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_50",
+      "subset": "homer",
+      "task": "",
+      "has_pred": true,
+      "n_sem": 3,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 5,
+          "f1": 0.25
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 6,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "homer_52",
+      "subset": "homer",
+      "task": "",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 11,
+          "f1": 0.14285714285714288
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 11,
+          "f1": 0.14285714285714288
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 11,
+          "f1": 0.14285714285714288
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 12,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "homer_53",
+      "subset": "homer",
+      "task": "",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 7,
+          "n_gold": 8,
+          "f1": 0.26666666666666666
+        },
+        "1": {
+          "n_match": 4,
+          "n_pred": 7,
+          "n_gold": 8,
+          "f1": 0.5333333333333333
+        },
+        "2": {
+          "n_match": 5,
+          "n_pred": 7,
+          "n_gold": 8,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 8,
+      "n_gold": 9,
+      "n_match": 2,
+      "precision": 0.25,
+      "recall": 0.2222222222222222,
+      "f1": 0.23529411764705882,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7959,
+          "pred_label": "Pick up the pink cloth from the table",
+          "gold_label": "pick up the pink towel",
+          "id": "homer_56|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 3,
+          "iou": 0.7512,
+          "pred_label": "Fold the cloth in half lengthwise",
+          "gold_label": "fold the pink towel in half on the table",
+          "id": "homer_56|p002|g003",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_56",
+      "subset": "homer",
+      "task": "",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 5,
+          "n_pred": 11,
+          "n_gold": 19,
+          "f1": 0.3333333333333333
+        },
+        "1": {
+          "n_match": 9,
+          "n_pred": 11,
+          "n_gold": 19,
+          "f1": 0.6
+        },
+        "2": {
+          "n_match": 10,
+          "n_pred": 11,
+          "n_gold": 19,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 12,
+      "n_gold": 20,
+      "n_match": 4,
+      "precision": 0.3333333333333333,
+      "recall": 0.2,
+      "f1": 0.25,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 1,
+          "iou": 0.756,
+          "pred_label": "Pick up a book from the table and place it on the upper shelf.",
+          "gold_label": "place them three books on to the empty shelf",
+          "id": "homer_59|p000|g001",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 7,
+          "iou": 0.7931,
+          "pred_label": "Pick up a fifth book from the table and place it on the upper shelf.",
+          "gold_label": "place the three books onto the shelf right next to existing books",
+          "id": "homer_59|p004|g007",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 8,
+          "gold_j": 13,
+          "iou": 0.756,
+          "pred_label": "Pick up a ninth book from the table and place it on the upper shelf.",
+          "gold_label": "place the three books onto the shelf right next to existing books",
+          "id": "homer_59|p008|g013",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 11,
+          "gold_j": 19,
+          "iou": 0.9511,
+          "pred_label": "Pick up a twelfth book from the table and place it on the upper shelf.",
+          "gold_label": "place the book onto the shelf right next to existing books",
+          "id": "homer_59|p011|g019",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "homer_59",
+      "subset": "homer",
+      "task": "Record yourself picking a single item from a home shelf, bookcase, or closet. Show the full reach-and-grab motion with your hands visible.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 5,
+          "n_pred": 6,
+          "n_gold": 17,
+          "f1": 0.4347826086956522
+        },
+        "1": {
+          "n_match": 6,
+          "n_pred": 6,
+          "n_gold": 17,
+          "f1": 0.5217391304347826
+        },
+        "2": {
+          "n_match": 6,
+          "n_pred": 6,
+          "n_gold": 17,
+          "f1": 0.5217391304347826
+        }
+      },
+      "n_pred": 7,
+      "n_gold": 18,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "homer_60",
+      "subset": "homer",
+      "task": "Record yourself placing items back onto shelves. Show the full approach, positioning, and placement motion with hands visible.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 9,
+          "f1": 0.19999999999999998
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 9,
+          "f1": 0.19999999999999998
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 9,
+          "f1": 0.19999999999999998
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 10,
+      "n_match": 1,
+      "precision": 0.5,
+      "recall": 0.1,
+      "f1": 0.16666666666666669,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8887,
+          "pred_label": "Pick up the pencil",
+          "gold_label": "pick up the pencil",
+          "id": "homer_7|p000|g000",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_7",
+      "subset": "homer",
+      "task": "draw simple beach and ocean scene using a pencil",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 7,
+          "n_gold": 19,
+          "f1": 0.15384615384615385
+        },
+        "1": {
+          "n_match": 3,
+          "n_pred": 7,
+          "n_gold": 19,
+          "f1": 0.23076923076923078
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 7,
+          "n_gold": 19,
+          "f1": 0.23076923076923078
+        }
+      },
+      "n_pred": 8,
+      "n_gold": 20,
+      "n_match": 1,
+      "precision": 0.125,
+      "recall": 0.05,
+      "f1": 0.07142857142857144,
+      "pairs": [
+        {
+          "pred_i": 1,
+          "gold_j": 4,
+          "iou": 0.7732,
+          "pred_label": "Wash the first glass with a sponge under running water",
+          "gold_label": "wash the inside of clear glass using a green dishcloth under",
+          "id": "homer_9|p001|g004",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "homer_9",
+      "subset": "homer",
+      "task": "wash the two glasses in the sink",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000001",
+      "subset": "robointer_droid",
+      "task": "Move the bowl to the right",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000002",
+      "subset": "robointer_droid",
+      "task": "Take the black lid from the top of the can and put it on the table",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000003",
+      "subset": "robointer_droid",
+      "task": "Move the bowl to the right",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.912,
+          "pred_label": "Approach the can and grasp the black lid from the top",
+          "gold_label": "pick up the black lid from the top of the can",
+          "id": "robointer_droid_000004|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.7686,
+          "pred_label": "Move the lid to the table and release it",
+          "gold_label": "place the black lid on the table right next to the can",
+          "id": "robointer_droid_000004|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000004",
+      "subset": "robointer_droid",
+      "task": "Take the black lid from the top of the can and put it on the table",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000005",
+      "subset": "robointer_droid",
+      "task": "Remove the pen from the mug and put it on the table",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000006",
+      "subset": "robointer_droid",
+      "task": "Remove the pen from the mug and put it on the table",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000007",
+      "subset": "robointer_droid",
+      "task": "Pick the bottle on the table and put it in the mug",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 1,
+          "iou": 0.765,
+          "pred_label": "Place the bottle into the mug",
+          "gold_label": "place the solid glue in the yellow cup",
+          "id": "robointer_droid_000008|p002|g001",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000008",
+      "subset": "robointer_droid",
+      "task": "Pick the bottle on the table and put it in the mug",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000009",
+      "subset": "robointer_droid",
+      "task": "Put the cloth on the countertop shield",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 2,
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7686,
+          "pred_label": "Approach and grasp the blue object on the table.",
+          "gold_label": "pick up the blue block from the table",
+          "id": "robointer_droid_000010|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 2,
+          "iou": 0.7647,
+          "pred_label": "Place the blue object inside the drawer and release.",
+          "gold_label": "push the drawer door to close the drawer",
+          "id": "robointer_droid_000010|p002|g002",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000010",
+      "subset": "robointer_droid",
+      "task": "Put the blue object inside the drawer.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000011",
+      "subset": "robointer_droid",
+      "task": "Put the rubber band around the jar.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.3333333333333333
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 3,
+      "n_match": 1,
+      "precision": 0.2,
+      "recall": 0.3333333333333333,
+      "f1": 0.25,
+      "pairs": [
+        {
+          "pred_i": 4,
+          "gold_j": 2,
+          "iou": 0.7647,
+          "pred_label": "Retract the arm from the drawer",
+          "gold_label": "push the bottom drawer closed",
+          "id": "robointer_droid_000012|p004|g002",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000012",
+      "subset": "robointer_droid",
+      "task": "Put the blue object inside the drawer.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000013",
+      "subset": "robointer_droid",
+      "task": "Move the silver cup to the right",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8821,
+          "pred_label": "Pick up the cloth from the table",
+          "gold_label": "pick up the cloth from the purple mat on the table",
+          "id": "robointer_droid_000014|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9045,
+          "pred_label": "Place the cloth on the countertop shield",
+          "gold_label": "place the white cloth on top of the plastic barrier",
+          "id": "robointer_droid_000014|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000014",
+      "subset": "robointer_droid",
+      "task": "Put the cloth on the countertop shield",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000015",
+      "subset": "robointer_droid",
+      "task": "Move the silver cup to the right",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 1,
+          "iou": 0.9811,
+          "pred_label": "Stretch and place the rubber band around the jar",
+          "gold_label": "pull the rubber band and release it",
+          "id": "robointer_droid_000016|p002|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000016",
+      "subset": "robointer_droid",
+      "task": "Put the rubber band around the jar.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000017",
+      "subset": "robointer_droid",
+      "task": "Pick the marker from the pot and put it on the table",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7919,
+          "pred_label": "Pick the marker from the pot",
+          "gold_label": "pick up the marker from the container",
+          "id": "robointer_droid_000019|p000|g000",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000019",
+      "subset": "robointer_droid",
+      "task": "Pick the marker from the pot and put it on the table",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 4,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 1,
+          "f1": 0.4
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 1,
+          "f1": 0.4
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000021",
+      "subset": "robointer_droid",
+      "task": "Put the tomato inside the silver bowl",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 1,
+          "iou": 0.9208,
+          "pred_label": "Place the stuffed pineapple beside the oven",
+          "gold_label": "place the soft pineapple beside the oven next to banana",
+          "id": "robointer_droid_000022|p002|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000022",
+      "subset": "robointer_droid",
+      "task": "Pick the stuffed pineapple and put it beside the oven",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000023",
+      "subset": "robointer_droid",
+      "task": "Move the cup lid to the right",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000024",
+      "subset": "robointer_droid",
+      "task": "Put the tomato inside the silver bowl",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000025",
+      "subset": "robointer_droid",
+      "task": "Move the cup lid to the right",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8599,
+          "pred_label": "Pick up the stuffed pineapple",
+          "gold_label": "pick up the soft pineapple from the table",
+          "id": "robointer_droid_000027|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.8381,
+          "pred_label": "Place the stuffed pineapple beside the oven",
+          "gold_label": "place the soft pineapple beside the oven",
+          "id": "robointer_droid_000027|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000027",
+      "subset": "robointer_droid",
+      "task": "Pick the stuffed pineapple and put it beside the oven",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000028",
+      "subset": "robointer_droid",
+      "task": "Pick up the piece of paper from the edge of the table and move it forward.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9935,
+          "pred_label": "Pick up the bottle from the tray",
+          "gold_label": "pick up the bottle from the wooden tray",
+          "id": "robointer_droid_000029|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9863,
+          "pred_label": "Put the bottle on the table",
+          "gold_label": "place the bottle and to the right of the wooden tray",
+          "id": "robointer_droid_000029|p001|g001",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000029",
+      "subset": "robointer_droid",
+      "task": "Pick up a bottle from the tray and put it on the table",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9924,
+          "pred_label": "Pick up the bottle from the tray",
+          "gold_label": "pick up the left-most bottle on the in the wooden tray",
+          "id": "robointer_droid_000030|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9811,
+          "pred_label": "Put the bottle on the table",
+          "gold_label": "place the bottle on the table to the bottom right of the tray",
+          "id": "robointer_droid_000030|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000030",
+      "subset": "robointer_droid",
+      "task": "Pick up a bottle from the tray and put it on the table",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000032",
+      "subset": "robointer_droid",
+      "task": "Pick up the pink and silver measuring spoon from the open drawer and put it on the kitchen counter",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 1,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 3,
+          "gold_j": 1,
+          "iou": 0.8668,
+          "pred_label": "Place the measuring spoon on the counter",
+          "gold_label": "place the red measuring spoon on the kitchen counter next to the grey measuring spoon",
+          "id": "robointer_droid_000033|p003|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000033",
+      "subset": "robointer_droid",
+      "task": "Pick up the pink and silver measuring spoon from the open drawer and put it on the kitchen counter",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000034",
+      "subset": "robointer_droid",
+      "task": "Remove the gray toy from the bowl and put in it in the toy sink",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 1,
+          "iou": 0.7928,
+          "pred_label": "Place the gray toy into the toy sink",
+          "gold_label": "drop the gray toy in the toy sink",
+          "id": "robointer_droid_000035|p002|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000035",
+      "subset": "robointer_droid",
+      "task": "Remove the gray toy from the bowl and put in it in the toy sink",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.3333333333333333
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.3333333333333333
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 3,
+      "n_match": 1,
+      "precision": 0.2,
+      "recall": 0.3333333333333333,
+      "f1": 0.25,
+      "pairs": [
+        {
+          "pred_i": 4,
+          "gold_j": 2,
+          "iou": 0.8107,
+          "pred_label": "Retract the arm",
+          "gold_label": "place the cleaning cloth next purple spray",
+          "id": "robointer_droid_000036|p004|g002",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000036",
+      "subset": "robointer_droid",
+      "task": "Clean the white lid",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000037",
+      "subset": "robointer_droid",
+      "task": "Put the small white drawer in the top drawer and then close the drawer",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 9,
+          "n_gold": 2,
+          "f1": 0.1818181818181818
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 9,
+          "n_gold": 2,
+          "f1": 0.3636363636363636
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 9,
+          "n_gold": 2,
+          "f1": 0.3636363636363636
+        }
+      },
+      "n_pred": 10,
+      "n_gold": 3,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000038",
+      "subset": "robointer_droid",
+      "task": "Clean the white lid",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.3333333333333333,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7725,
+          "pred_label": "Pick up the small white drawer",
+          "gold_label": "pick up the small white box from the shelf",
+          "id": "robointer_droid_000039|p000|g000",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000039",
+      "subset": "robointer_droid",
+      "task": "Put the small white drawer in the top drawer and then close the drawer",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "pairs": [
+        {
+          "pred_i": 2,
+          "gold_j": 1,
+          "iou": 0.9972,
+          "pred_label": "Place the glass cup on the table",
+          "gold_label": "place the glass cup on the white table to the right of a yellow sponge",
+          "id": "robointer_droid_000042|p002|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000042",
+      "subset": "robointer_droid",
+      "task": "Remove the glass cup from the grey plate.",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 1,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 2,
+      "n_match": 1,
+      "precision": 0.3333333333333333,
+      "recall": 0.5,
+      "f1": 0.4,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7943,
+          "pred_label": "Pick up the pot lid",
+          "gold_label": "pick up the glass lid from the table",
+          "id": "robointer_droid_000043|p000|g000",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000043",
+      "subset": "robointer_droid",
+      "task": "Cover the pot",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 1,
+          "n_gold": 1,
+          "f1": 1.0
+        }
+      },
+      "n_pred": 2,
+      "n_gold": 2,
+      "n_match": 2,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.9648,
+          "pred_label": "Pick up the pot lid",
+          "gold_label": "grasp the handle of the glass lid on the table",
+          "id": "robointer_droid_000044|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 1,
+          "gold_j": 1,
+          "iou": 0.9822,
+          "pred_label": "Place the lid on the pot",
+          "gold_label": "place the glass lid on top of the black pot",
+          "id": "robointer_droid_000044|p001|g001",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000044",
+      "subset": "robointer_droid",
+      "task": "Cover the pot",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 5,
+          "n_gold": 4,
+          "f1": 0.22222222222222224
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 5,
+          "n_gold": 4,
+          "f1": 0.22222222222222224
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 5,
+          "n_gold": 4,
+          "f1": 0.6666666666666665
+        }
+      },
+      "n_pred": 6,
+      "n_gold": 5,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000045",
+      "subset": "robointer_droid",
+      "task": "put the desktop items into the drawer and close the drawer",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 12,
+          "n_gold": 4,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 12,
+          "n_gold": 4,
+          "f1": 0.25
+        },
+        "2": {
+          "n_match": 4,
+          "n_pred": 12,
+          "n_gold": 4,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 13,
+      "n_gold": 5,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000046",
+      "subset": "robointer_droid",
+      "task": "put the desktop items into the drawer and close the drawer",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 7,
+          "f1": 0.4
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 7,
+          "f1": 0.4
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 7,
+          "f1": 0.4
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 8,
+      "n_match": 2,
+      "precision": 0.5,
+      "recall": 0.25,
+      "f1": 0.3333333333333333,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.7896,
+          "pred_label": "Pick up the blue building block and place it in the black bowl.",
+          "gold_label": "pick up the blue building block from the top of the cabinet",
+          "id": "robointer_droid_000047|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 2,
+          "gold_j": 4,
+          "iou": 0.7832,
+          "pred_label": "Pick up the red building block and place it in the black bowl.",
+          "gold_label": "pick up the red building block from the top of the cabinet",
+          "id": "robointer_droid_000047|p002|g004",
+          "semantic_match": true
+        }
+      ],
+      "episode_id": "robointer_droid_000047",
+      "subset": "robointer_droid",
+      "task": "Pick up the building block toys from the top of the cabinet and put them in the black bowl.",
+      "has_pred": true,
+      "n_sem": 2,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 7,
+          "n_gold": 7,
+          "f1": 0.14285714285714285
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 7,
+          "n_gold": 7,
+          "f1": 0.2857142857142857
+        },
+        "2": {
+          "n_match": 3,
+          "n_pred": 7,
+          "n_gold": 7,
+          "f1": 0.42857142857142855
+        }
+      },
+      "n_pred": 8,
+      "n_gold": 8,
+      "n_match": 1,
+      "precision": 0.125,
+      "recall": 0.125,
+      "f1": 0.125,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.826,
+          "pred_label": "Pick up the blue building block from the table",
+          "gold_label": "pick up the blue building block from the top of the cabinet",
+          "id": "robointer_droid_000050|p000|g000",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000050",
+      "subset": "robointer_droid",
+      "task": "Pick up the building block toys from the top of the cabinet and put them in the black bowl.",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 3,
+          "f1": 0.28571428571428575
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 3,
+          "f1": 0.28571428571428575
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 3,
+          "f1": 0.28571428571428575
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 4,
+      "n_match": 2,
+      "precision": 0.4,
+      "recall": 0.5,
+      "f1": 0.4444444444444445,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.8659,
+          "pred_label": "Pick up the spoon",
+          "gold_label": "pick up the spoon from the blue bowl",
+          "id": "robointer_droid_000055|p000|g000",
+          "semantic_match": true
+        },
+        {
+          "pred_i": 4,
+          "gold_j": 3,
+          "iou": 0.9795,
+          "pred_label": "Place the spoon on the table",
+          "gold_label": "place the spoon into the blue bowl",
+          "id": "robointer_droid_000055|p004|g003",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000055",
+      "subset": "robointer_droid",
+      "task": "Put half a spoon of the blue bowl's contents into the small crate",
+      "has_pred": true,
+      "n_sem": 1,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 3,
+          "f1": 0.3333333333333333
+        },
+        "1": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 3,
+          "f1": 0.6666666666666666
+        },
+        "2": {
+          "n_match": 2,
+          "n_pred": 3,
+          "n_gold": 3,
+          "f1": 0.6666666666666666
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 4,
+      "n_match": 2,
+      "precision": 0.5,
+      "recall": 0.5,
+      "f1": 0.5,
+      "pairs": [
+        {
+          "pred_i": 0,
+          "gold_j": 0,
+          "iou": 0.978,
+          "pred_label": "Pick up the spoon from the table",
+          "gold_label": "pick up the spoon from the blue bowl",
+          "id": "robointer_droid_000056|p000|g000",
+          "semantic_match": false
+        },
+        {
+          "pred_i": 3,
+          "gold_j": 3,
+          "iou": 0.925,
+          "pred_label": "Place the spoon back on the table",
+          "gold_label": "place the spoon in the bowl",
+          "id": "robointer_droid_000056|p003|g003",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000056",
+      "subset": "robointer_droid",
+      "task": "Put half a spoon of the blue bowl's contents into the small crate",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 1,
+          "n_pred": 13,
+          "n_gold": 7,
+          "f1": 0.1
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 13,
+          "n_gold": 7,
+          "f1": 0.1
+        },
+        "2": {
+          "n_match": 5,
+          "n_pred": 13,
+          "n_gold": 7,
+          "f1": 0.5
+        }
+      },
+      "n_pred": 14,
+      "n_gold": 8,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000057",
+      "subset": "robointer_droid",
+      "task": "move the object into the box",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 7,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 3,
+          "n_gold": 7,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 3,
+          "n_gold": 7,
+          "f1": 0.2
+        }
+      },
+      "n_pred": 4,
+      "n_gold": 8,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000058",
+      "subset": "robointer_droid",
+      "task": "move the object into the box",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.3333333333333333
+        },
+        "2": {
+          "n_match": 1,
+          "n_pred": 4,
+          "n_gold": 2,
+          "f1": 0.3333333333333333
+        }
+      },
+      "n_pred": 5,
+      "n_gold": 3,
+      "n_match": 1,
+      "precision": 0.2,
+      "recall": 0.3333333333333333,
+      "f1": 0.25,
+      "pairs": [
+        {
+          "pred_i": 4,
+          "gold_j": 2,
+          "iou": 0.9449,
+          "pred_label": "Release the plug and retract the arm",
+          "gold_label": "push the plug into the power strip on the table",
+          "id": "robointer_droid_000059|p004|g002",
+          "semantic_match": false
+        }
+      ],
+      "episode_id": "robointer_droid_000059",
+      "subset": "robointer_droid",
+      "task": "moving the plug from the table and inserting it into the power strip",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 2,
+          "n_gold": 2,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 3,
+      "n_gold": 3,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000060",
+      "subset": "robointer_droid",
+      "task": "moving the plug from the table and inserting it into the power strip",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 5,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 6,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000061",
+      "subset": "robointer_droid",
+      "task": "Spoon some contents from the white bowl into the green bowl twice",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    },
+    {
+      "boundary": {
+        "0.5": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "1": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 5,
+          "f1": 0.0
+        },
+        "2": {
+          "n_match": 0,
+          "n_pred": 0,
+          "n_gold": 5,
+          "f1": 0.0
+        }
+      },
+      "n_pred": 1,
+      "n_gold": 6,
+      "n_match": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "pairs": [],
+      "episode_id": "robointer_droid_000062",
+      "subset": "robointer_droid",
+      "task": "Spoon some contents from the white bowl into the green bowl twice",
+      "has_pred": true,
+      "n_sem": 0,
+      "unjudged": 0
+    }
+  ]
+}

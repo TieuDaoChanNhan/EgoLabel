@@ -1,0 +1,4 @@
+{
+  "chosen": "qwen36",
+  "rule": "fixed in advance: Qwen3.6-27B (AWQ INT4)"
+}

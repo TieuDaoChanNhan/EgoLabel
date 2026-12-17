@@ -1,0 +1,12 @@
+TIMING|base wall_s=215
+TIMING|human_s0_12000 wall_s=228
+TIMING|cleaned_s0_12000 wall_s=226
+TIMING|base wall_s=0
+TIMING|human_s0_24000 wall_s=624
+TIMING|cleaned_s0_24000 wall_s=633
+TIMING|base wall_s=0
+TIMING|human_s0_24000 wall_s=236
+TIMING|cleaned_s0_24000 wall_s=224
+TIMING|base wall_s=0
+TIMING|human_s0_16000 wall_s=229
+TIMING|cleaned_s0_16000 wall_s=224

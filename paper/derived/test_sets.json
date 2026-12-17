@@ -1,0 +1,12 @@
+{
+ "wgo": {
+  "segments": 743,
+  "gold_pick_start_pct": 31.6,
+  "gold_place_start_pct": 30.6
+ },
+ "fineart100": {
+  "segments": 1396,
+  "gold_pick_start_pct": 0.0,
+  "gold_place_start_pct": 85.9
+ }
+}

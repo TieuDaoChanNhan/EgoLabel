@@ -1,0 +1,34 @@
+{
+ "steps": 887,
+ "step_sentence_inside_task": 0,
+ "labeler_equals_dataset": 5,
+ "dataset_sentences_with_region_tag": 14,
+ "seconds": {
+  "robocerebra": {
+   "n": 887,
+   "p10": 2.2,
+   "median": 4.5,
+   "p90": 8.4
+  },
+  "train": {
+   "n": 33983,
+   "p10": 1.2,
+   "median": 5.4,
+   "p90": 18.3
+  },
+  "wgo": {
+   "n": 743,
+   "p10": 1.3,
+   "median": 3.6,
+   "p90": 12.0
+  },
+  "fineart": {
+   "n": 1396,
+   "p10": 4.0,
+   "median": 8.2,
+   "p90": 17.2
+  }
+ },
+ "policy_episodes": 887,
+ "policy_sentence_equals_labeler": 887
+}

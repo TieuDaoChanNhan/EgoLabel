@@ -1,0 +1,286 @@
+% Written by make_numbers.py from results/*.json. Do not edit by hand.
+\providecommand{\pending}{\textcolor{red}{[pending]}}
+\newcommand{\ScoreFloraNative}{33.9}
+\newcommand{\FloraPickStart}{85.5}
+\newcommand{\FloraNamesHand}{100.0}
+\newcommand{\FloraPickOnly}{30.2}
+\newcommand{\HumanN}{120}
+\newcommand{\HumanAgree}{86.7}
+\newcommand{\HumanKappa}{0.73}
+\newcommand{\HumanKappaWgo}{0.67}
+\newcommand{\HumanKappaFa}{0.80}
+\newcommand{\JudgeOnlyAccepts}{11}
+\newcommand{\HumanAgreeTwo}{84.2}
+\newcommand{\HumanKappaTwo}{0.68}
+\newcommand{\RaterAgree}{84.2}
+\newcommand{\RaterKappa}{0.68}
+\newcommand{\JudgeOnlyAcceptsTwo}{17}
+\newcommand{\PersonOnlyAcceptsTwo}{2}
+\newcommand{\PersonOnlyAccepts}{5}
+\newcommand{\RelChangedReal}{28.4}
+\newcommand{\RelShortened}{718}
+\newcommand{\RelAdded}{420}
+\newcommand{\TaskInWgo}{4}
+\newcommand{\TaskInFa}{0}
+\newcommand{\GoldPickWgo}{31.6}
+\newcommand{\GoldPlaceWgo}{30.6}
+\newcommand{\GoldPickFa}{0.0}
+\newcommand{\GoldPlaceFa}{85.9}
+\newcommand{\ScoreOurs}{35.7}
+\newcommand{\ScoreTeacher}{60.2}
+\newcommand{\ScoreBase}{19.1}
+\newcommand{\ScoreQwenTwentySeven}{34.7}
+\newcommand{\ScoreHuman}{29.3}
+\newcommand{\ScoreFloraFive}{18.5}
+\newcommand{\ScoreQwenThreeFiveFour}{31.9}
+\newcommand{\DiffBase}{+16.6}
+\newcommand{\DiffBaseCI}{[+12.6, +20.0]}
+\newcommand{\DiffTeacher}{-24.6}
+\newcommand{\DiffTeacherCI}{[-28.5, -20.8]}
+\newcommand{\DiffTwentySeven}{+1.0}
+\newcommand{\DiffTwentySevenCI}{[-3.3, +5.1]}
+\newcommand{\DiffOpenStudent}{+2.7}
+\newcommand{\DiffOpenStudentCI}{[-0.1, +5.5]}
+\newcommand{\ScoreOpenStudent}{32.9}
+\newcommand{\TeacherGain}{+25.5}
+\newcommand{\ScoreSFTTeacher}{24.4}
+\newcommand{\ScoreSFTMore}{25.5}
+\newcommand{\CleanVsHumanSFT}{+1.4}
+\newcommand{\CleanVsHumanSFTCI}{[-0.4, +3.1]}
+\newcommand{\CleanVsHumanGRPO}{+6.3}
+\newcommand{\CleanVsHumanGRPOCI}{[+3.8, +8.6]}
+\newcommand{\GRPOVsCtlHuman}{+6.2}
+\newcommand{\GRPOVsCtlHumanCI}{[+3.5, +8.9]}
+\newcommand{\GRPOVsCtlClean}{+10.2}
+\newcommand{\GRPOVsCtlCleanCI}{[+7.6, +12.4]}
+\newcommand{\DSHuman}{+0.0}
+\newcommand{\DSHumanCI}{[-0.9, +0.9]}
+\newcommand{\DSClean}{-0.2}
+\newcommand{\DSCleanCI}{[-1.4, +1.2]}
+\newcommand{\ValSeedZero}{43.05}
+\newcommand{\ValSeedOne}{43.62}
+\newcommand{\QThreeFiveVal}{42.39}
+\newcommand{\QThreeFiveTest}{36.1}
+\newcommand{\QThreeFiveZS}{31.9}
+\newcommand{\FramesSixteen}{39.8}
+\newcommand{\FramesEgoFive}{43.8}
+\newcommand{\FramesEgoSixteen}{45.6}
+\newcommand{\FramesEgoThirtyTwo}{45.6}
+\newcommand{\WgoOursVTwo}{50.2}
+\newcommand{\WgoFloraNative}{47.5}
+\newcommand{\WgoLerobot}{28.6}
+\newcommand{\WgoQwenTwentySeven}{48.7}
+\newcommand{\WgoFloraFive}{38.4}
+\newcommand{\WgoOursVsFlora}{+2.7}
+\newcommand{\WgoOursVsFloraCI}{[-3.2, +8.7]}
+\newcommand{\JudgeN}{79}
+\newcommand{\JudgeAgree}{89.9}
+\newcommand{\JudgeKappa}{0.76}
+\newcommand{\SpeedOurs}{7.58}
+\newcommand{\SpeedQThreeFive}{6.58}
+\newcommand{\SpeedSegments}{743}
+\newcommand{\LiberoGoalOrig}{92.2}
+\newcommand{\LiberoParaOrig}{63.2}
+\newcommand{\LiberoGoalOurs}{93.8}
+\newcommand{\LiberoParaOurs}{61.7}
+\newcommand{\RcDemos}{98}
+\newcommand{\RcSegments}{887}
+\newcommand{\RcBar}{60}
+\newcommand{\RcOurs}{34.7}
+\newcommand{\RcQwen}{32.0}
+\newcommand{\RcBase}{18.3}
+\newcommand{\RcDataSub}{10.0}
+\newcommand{\RcOursSub}{2.6}
+\newcommand{\RcDataSteps}{38/380}
+\newcommand{\RcOursSteps}{10/380}
+\newcommand{\RcInTask}{0}
+\newcommand{\RcSameAsData}{5}
+\newcommand{\RcTagged}{14}
+\newcommand{\RcPolicyOurs}{887}
+\newcommand{\RcSecLo}{2.2}
+\newcommand{\RcSecMed}{4.5}
+\newcommand{\RcSecHi}{8.4}
+\newcommand{\TrainSecLo}{1.2}
+\newcommand{\TrainSecMed}{5.4}
+\newcommand{\TrainSecHi}{18.3}
+\newcommand{\WgoSecLo}{1.3}
+\newcommand{\WgoSecMed}{3.6}
+\newcommand{\WgoSecHi}{12.0}
+\newcommand{\FaSecLo}{4.0}
+\newcommand{\FaSecMed}{8.2}
+\newcommand{\FaSecHi}{17.2}
+\newcommand{\RcRowLibero}{2.00 & 4.59 & 1.35 & 0.18 & 1.86 & 0.00 & 4.05}
+\newcommand{\RcRowTuned}{4.57 & 7.84 & 8.65 & 1.06 & 2.06 & 0.00 & 7.84}
+\newcommand{\RcRowPlanner}{16.04 & 18.63 & 19.45 & 8.04 & 16.69 & 11.48 & 21.92}
+\newcommand{\RcRowHier}{16.55 & 18.63 & 19.18 & 9.06 & 17.83 & 13.21 & 21.10}
+\newcommand{\RcRowGT}{25.16 & 26.85 & 30.68 & 19.47 & 23.48 & 19.26 & 31.23}
+\newcommand{\RcRowData}{13.6 & 13.7 & 13.0 & 14.3 & 12.5 & 18.3 & 10.0}
+\newcommand{\RcRowOurs}{9.0 & 8.9 & 11.5 & 12.1 & 5.8 & 13.3 & 2.6}
+\newcommand{\RcDataAvg}{13.6}
+\newcommand{\RcOursAvg}{9.0}
+\newcommand{\RcAvgLoss}{34}
+\newcommand{\RcTheirGT}{25.16}
+\newcommand{\RcSampleRatio}{27}
+\newcommand{\RcDataAll}{13.8}
+\newcommand{\RcOursAll}{9.2}
+\newcommand{\RcDiff}{7.4}
+\newcommand{\RcDiffCI}{[1.5, 14.4]}
+\newcommand{\RcWorse}{4}
+\newcommand{\RcBetter}{0}
+\newcommand{\RcCases}{10}
+\newcommand{\CostTeacherPerK}{28.35}
+\newcommand{\BenchLabels}{4{,}278}
+\newcommand{\TestSegments}{2{,}139}
+\newcommand{\BenchUSD}{121.27}
+\newcommand{\TrainLabels}{39{,}990}
+\newcommand{\TrainUSD}{1{,}028}
+\newcommand{\BreakEven}{36{,}000}
+\newcommand{\TrainGPUHours}{19.0}
+\newcommand{\SecPerK}{132}
+\newcommand{\CostPerKPerDollar}{0.037}
+\newcommand{\GpuPrice}{0.90}
+\newcommand{\CostPerKOurs}{0.033}
+\newcommand{\CostPerKQ}{0.038}
+\newcommand{\MinPerKOurs}{2.2}
+\newcommand{\MinPerKQ}{2.5}
+\newcommand{\CostPerKPerDollarQ}{0.042}
+\newcommand{\HoursPerMOurs}{37}
+\newcommand{\TeacherUSDPerM}{28{,}400}
+\newcommand{\VTwoZS}{36.4}
+\newcommand{\VTwoHuman}{43.5}
+\newcommand{\VTwoClean}{46.3}
+\newcommand{\VTwoGRPO}{50.2}
+\newcommand{\VTwoGRPONoDS}{48.8}
+\newcommand{\SizeEightVal}{43.09}
+\newcommand{\SizeEightTest}{34.6}
+\newcommand{\SizeTwoVal}{34.22}
+\newcommand{\SizeTwoTest}{32.8}
+\newcommand{\RewCtlVal}{37.07}
+\newcommand{\RewCtlTest}{31.8}
+\newcommand{\RewStuVal}{38.77}
+\newcommand{\RewStuTest}{35.2}
+\newcommand{\RewFullVal}{43.73}
+\newcommand{\RewFullTest}{43.2}
+\newcommand{\RJAgree}{90.6}
+\newcommand{\RJKappa}{0.76}
+\newcommand{\RJFalseAccept}{4.2}
+\newcommand{\SegFlora}{0.36}
+\newcommand{\SegQwen}{0.20}
+\newcommand{\WgoOursPrivate}{53.1}
+\newcommand{\RewFullVsBase}{+7.5}
+\newcommand{\RewVsMain}{+7.6}
+\newcommand{\RewVsMainCI}{[+5.3, +9.5]}
+\newcommand{\RewVsQwen}{+8.6}
+\newcommand{\RewVsQwenCI}{[+3.2, +13.0]}
+\newcommand{\RewVsTeacher}{-17.0}
+\newcommand{\RewVsTeacherCI}{[-22.1, -12.9]}
+\newcommand{\RewSmall}{+3.4}
+\newcommand{\RewSmallCI}{[+1.7, +5.0]}
+\newcommand{\RewCellWgoT}{52.1}
+\newcommand{\MainCellWgoT}{53.1}
+\newcommand{\RewCellWgoN}{38.9}
+\newcommand{\MainCellWgoN}{39.5}
+\newcommand{\RewCellFaT}{44.1}
+\newcommand{\MainCellFaT}{27.8}
+\newcommand{\RewCellFaN}{37.8}
+\newcommand{\MainCellFaN}{22.4}
+\newcommand{\PickOnlyMain}{28.1}
+\newcommand{\PickOnlyRew}{7.7}
+\newcommand{\RewDiffer}{38.5}
+\newcommand{\RewSegments}{31{,}819}
+\newcommand{\GapTeacher}{24.6}
+\newcommand{\RewGapTeacher}{17.0}
+\newcommand{\TeacherGainAbs}{25.5}
+\newcommand{\OpenGapAbs}{2.7}
+\newcommand{\EtoEGiven}{0.19}
+\newcommand{\EtoENone}{0.13}
+\newcommand{\EtoELabelAcc}{53.5}
+\newcommand{\SegHomer}{0.18}
+\newcommand{\SegGalaxea}{0.67}
+\newcommand{\RelSegments}{31{,}819}
+\newcommand{\RelChanged}{38.5}
+\newcommand{\RelPickToPlace}{1{,}138}
+\newcommand{\RelPlaceToPick}{19}
+\newcommand{\FaGoldPick}{1{,}396}
+\newcommand{\RelFixedWgo}{48}
+\newcommand{\RelBrokeWgo}{57}
+\newcommand{\RelFixedFa}{289}
+\newcommand{\RelBrokeFa}{56}
+\newcommand{\WordsOld}{10.5}
+\newcommand{\BothOld}{36.6}
+\newcommand{\WordsNew}{12.2}
+\newcommand{\BothNew}{68.3}
+\newcommand{\WordsRewRew}{9.7}
+\newcommand{\BothRewRew}{27.0}
+\newcommand{\WordsOpenOld}{11.2}
+\newcommand{\BothOpenOld}{47.9}
+\newcommand{\WordsOpenNew}{9.3}
+\newcommand{\BothOpenNew}{33.9}
+\newcommand{\MainScoreSeedZero}{35.9}
+\newcommand{\MainSZCellWgoT}{53.7}
+\newcommand{\MainSZCellWgoN}{40.4}
+\newcommand{\MainSZCellFaT}{27.4}
+\newcommand{\MainSZCellFaN}{22.1}
+\newcommand{\RewVsMainSZ}{+7.3}
+\newcommand{\RewVsMainSZCI}{[+5.0, +9.1]}
+\newcommand{\OpenDirectVal}{38.45}
+\newcommand{\OpenDirectTest}{36.2}
+\newcommand{\OpenRelVal}{40.19}
+\newcommand{\OpenRelTest}{39.7}
+\newcommand{\RelRewardVal}{41.68}
+\newcommand{\RelRewardTest}{40.1}
+\newcommand{\SizeTwentySevenVal}{42.37}
+\newcommand{\SizeTwentySevenTest}{33.1}
+\newcommand{\OpenRelVsDirect}{+3.4}
+\newcommand{\OpenRelVsDirectCI}{[+2.0, +5.2]}
+\newcommand{\OpenDirectVsMain}{+0.3}
+\newcommand{\OpenDirectVsMainCI}{[-1.7, +2.3]}
+\newcommand{\RewVsOpenRel}{+3.6}
+\newcommand{\RewVsOpenRelCI}{[+0.8, +5.9]}
+\newcommand{\OpenDirectVsQwen}{+1.6}
+\newcommand{\OpenDirectVsQwenCI}{[-2.6, +5.1]}
+\newcommand{\OpenRelVsQwen}{+5.0}
+\newcommand{\OpenRelVsQwenCI}{[+1.4, +8.3]}
+\newcommand{\RelRewardVsRew}{-3.1}
+\newcommand{\RelRewardVsRewCI}{[-4.9, -1.4]}
+\newcommand{\TwentySevenVsMain}{-2.8}
+\newcommand{\TwentySevenVsMainCI}{[-5.5, +0.2]}
+\newcommand{\TwentySevenVsQwen}{-1.6}
+\newcommand{\TwentySevenVsQwenCI}{[-5.1, +1.6]}
+\newcommand{\NeonDirectVsOpenDirect}{-0.3}
+\newcommand{\NeonDirectVsOpenDirectCI}{[-2.3, +1.7]}
+\newcommand{\OpenRelCellWgoT}{52.3}
+\newcommand{\OpenRelCellWgoN}{41.1}
+\newcommand{\OpenRelCellFaT}{35.5}
+\newcommand{\OpenRelCellFaN}{29.9}
+\newcommand{\OpenDirCellWgoT}{52.6}
+\newcommand{\OpenDirCellWgoN}{38.4}
+\newcommand{\OpenDirCellFaT}{29.2}
+\newcommand{\OpenDirCellFaN}{24.6}
+\newcommand{\RelRewardCellWgoT}{52.1}
+\newcommand{\RelRewardCellWgoN}{39.1}
+\newcommand{\RelRewardCellFaT}{38.0}
+\newcommand{\RelRewardCellFaN}{31.4}
+\newcommand{\RelOpenSegments}{31{,}827}
+\newcommand{\RelOpenKept}{73.6}
+\newcommand{\RelOpenChanged}{46.5}
+\newcommand{\RelOpenPickBefore}{31.0}
+\newcommand{\RelOpenPickAfter}{22.6}
+\newcommand{\RelPoolSegments}{5{,}529}
+\newcommand{\RelPoolKept}{67.5}
+\newcommand{\RelPoolChanged}{38.2}
+\newcommand{\RelPoolPickBefore}{24.1}
+\newcommand{\RelPoolPickAfter}{19.3}
+\newcommand{\RelFullPickBefore}{25.0}
+\newcommand{\RelFullPickAfter}{19.7}
+\newcommand{\RelRewardGapAbs}{3.1}
+\newcommand{\TwentySevenGapAbs}{2.8}
+\newcommand{\NeonDirectGapAbs}{0.3}
+\newcommand{\TvNeon}{70.7}
+\newcommand{\TvAstra}{69.4}
+\newcommand{\TvQwenBest}{43.9}
+\newcommand{\TvQwenOpen}{40.5}
+\newcommand{\TvNeonCost}{42.46}
+\newcommand{\TvAstraCost}{32.64}
+\newcommand{\TvGap}{1.3}
+\newcommand{\TvGapCI}{[-1.2, +3.8]}
