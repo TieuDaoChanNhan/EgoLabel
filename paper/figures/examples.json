@@ -1,49 +1,31 @@
 {
- "rule": "first three tasks in segments.jsonl order; segment 001 of each task's first episode; task given",
+ "rule": "FineART-100 segments where the final EgoLabel run is accepted by the judge and neither Qwen3-VL-4B (untrained) nor Qwen3.6-27B is (322 of 1,396); among these, the two with a locally stored clip; task given; frames: 5 evenly spaced in the segment",
+ "n_qualifying": 322,
  "examples": [
   {
-   "segment_id": "fineart_000760/001",
+   "segment_id": "fineart_000760/006",
    "task": "Stock candles on shelf",
-   "gold": "Put the bottom silver scented candle on the shelf",
+   "gold": "Put the bottom blue scented candle on the shelf",
    "seconds": [
-    18.4,
-    64.8
+    122.0,
+    133.4
    ],
    "labels": {
-    "teacher_private": "Place candle on shelf",
-    "ours_private": "Place the candle on the tray",
-    "ours_open": "Place the candle on the shelf.",
-    "base": "Place the can on the green tray."
+    "base": "Pick up a can from the green tray.",
+    "qwen36_27b": "Place the white candle on the green mat"
    }
   },
   {
-   "segment_id": "fineart_000793/001",
-   "task": "Pick & Place candle stick holders",
-   "gold": "Put the right gold candle holder on the shelf",
+   "segment_id": "fineart_005014/010",
+   "task": "Pick & Place Office items",
+   "gold": "Put the top green food coloring bottle into the bottom yellow bin",
    "seconds": [
-    9.3,
-    23.4
+    78.6,
+    84.6
    ],
    "labels": {
-    "teacher_private": "Place gold candlestick holder on green stand",
-    "ours_private": "Place the candlestick on the table.",
-    "ours_open": "Pick up the golden candle stick holder from the table and place it on the green tray.",
-    "base": "Place the golden candle stick holder on the green table."
-   }
-  },
-  {
-   "segment_id": "fineart_000965/001",
-   "task": "Stock candles and vases on shelf",
-   "gold": "Align the bottom gold candle holder with the other gold candle holder on the shelf",
-   "seconds": [
-    8.1,
-    21.9
-   ],
-   "labels": {
-    "teacher_private": "Place candle holder on the shelf",
-    "ours_private": "Pick up the candle from the table and place it in the vase on the shelf.",
-    "ours_open": "Pick up the candle from the table and place it on the green tray.",
-    "base": "Pick up the gold candle from the table."
+    "base": "Pick up the yellow object from the yellow tray.",
+    "qwen36_27b": "Move the yellow tray"
    }
   }
  ]

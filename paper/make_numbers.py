@@ -1,8 +1,8 @@
 """Write numbers.tex (one LaTeX macro per number) and tables/*.tex from results/*.json. No number in the paper is
 typed by hand: main.tex uses only these macros and tables. A result that is not committed yet prints as [pending].
 
-    python paper/collect.py        # copy the result files from their branches
-    python paper/make_numbers.py   # rebuild numbers.tex and tables/
+    python paper-egolabel2/collect.py        # copy the result files from their branches
+    python paper-egolabel2/make_numbers.py   # rebuild numbers.tex and tables/
 """
 
 import datetime
@@ -406,11 +406,11 @@ for i, e in enumerate(EX, 1):
                   "\\begin{tabularx}{\\linewidth}{@{\\hspace{3pt}}p{27mm}X@{}}\n"
                   f"Human & {esc(e['gold'])}\\\\\n"
                   f"\\textcolor{{black!55}}{{4B before training}} & \\textcolor{{black!55}}{{{esc(e['labels']['base'])}}}\\\\\n"
+                  f"\\textcolor{{black!55}}{{Qwen3.6-27B}} & \\textcolor{{black!55}}{{{esc(e['labels']['qwen36_27b'])}}}\\\\\n"
                   f"\\rowcolor{{blue!10}}\\textbf{{EgoLabel}} & \\textbf{{{esc(ours)}}}\\\\\n"
                   "\\end{tabularx}\\par")
-    lines = [("Human label", e["gold"]), ("Private teacher", e["labels"]["teacher_private"]),
-             ("4B before training", e["labels"]["base"]), ("4B, open teacher", e["labels"]["ours_open"]),
-             ("4B, private teacher", e["labels"]["ours_private"]), ("EgoLabel", ours)]
+    lines = [("Human label", e["gold"]), ("4B before training", e["labels"]["base"]),
+             ("Qwen3.6-27B", e["labels"]["qwen36_27b"]), ("EgoLabel", ours)]
     full.append(f"\\multicolumn{{2}}{{l}}{{\\textit{{Task: {esc(e['task'])}}}}}\\\\\n" +
                 "".join(f"\\quad {n} & {esc(t)}\\\\\n" for n, t in lines))
 examples = "\\vspace{5pt}\n".join(blocks)
