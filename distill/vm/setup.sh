@@ -1,11 +1,11 @@
 #!/usr/bin/env bash
-# Prepare a fresh VM for the distill pipeline. Run from a machine with the GitHub key in ssh-agent:
-#   ssh -A -p <port> -i <key> <user>@<IP> 'bash -s' < distill/vm/setup.sh
-# Installs tmux, clones or updates the `distill-v2` branch in /data/egolabel/repo, creates two virtual
+# Prepare a fresh VM for the distill pipeline:
+#   ssh -p <port> -i <key> <user>@<IP> 'bash -s' < distill/vm/setup.sh
+# Installs tmux, clones or updates the `main` branch in /data/egolabel/repo, creates two virtual
 # environments (vLLM for serving, transformers+peft for training) and checks the environment.
 # Safe to run again. Nothing secret is printed.
 set -e
-BRANCH=${BRANCH:-distill-v2}
+BRANCH=${BRANCH:-main}
 REPO=/data/egolabel/repo
 VLLM_VERSION=${VLLM_VERSION:-0.34.0}
 
@@ -17,11 +17,10 @@ if ! command -v tmux >/dev/null; then
     sudo DEBIAN_FRONTEND=noninteractive apt-get install -y -q tmux ffmpeg >/tmp/apt-tmux.log
 fi
 mkdir -p /data/egolabel /data/hf /data/work
-export GIT_SSH_COMMAND="ssh -o StrictHostKeyChecking=accept-new"
 if [ -d $REPO/.git ]; then
     git -C $REPO fetch -q && git -C $REPO checkout -q $BRANCH && git -C $REPO pull -q
 else
-    git clone -q -b $BRANCH git@github.com:HashBrake/egolabel.git $REPO
+    git clone -q -b $BRANCH https://github.com/TieuDaoChanNhan/EgoLabel.git $REPO
 fi
 
 # Serving: vLLM in its own environment.

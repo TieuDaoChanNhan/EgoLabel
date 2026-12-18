@@ -134,8 +134,8 @@ sentence that comes with each video in its dataset and states the goal of the wh
 candles on shelf'' for a video whose steps each move one item. It is shared by all segments of that video and does
 not say which step is being shown.
 
-The task names what the video is about, not which step is shown. The correct caption is written inside the task
-never in FineART-100 and for \TaskInWgo{} of 743 WGO-Bench segments, and every model is also tested with the task
+The task names what the video is about, not which step is shown. The correct caption is never written inside the task
+in FineART-100, and it is for \TaskInWgo{} of 743 WGO-Bench segments. Every model is also tested with the task
 hidden (Appendix~\ref{app:test}). All models receive the same input, except Flora in its native setting. The models we compare are from the
 Qwen3-VL \citep{qwen3vl}, Qwen3.5 \citep{qwen35}, Qwen3.6 \citep{qwen36}, InternVL3.5 \citep{internvl35}
 and Gemma~4 \citep{gemma4} families and Flora \citep{flora}.
@@ -308,9 +308,9 @@ times are not an exact comparison.
 \subsection{Downstream test: training a robot policy}
 \label{sec:libero}
 A good caption score matters only if a robot can learn from the captions. RoboCerebra \citep{robocerebra} has long
-table-top tasks in a simulator, each with a task instruction and a sequence of steps with one sentence each. We
-train the same small policy twice, once with the dataset's sentences and once with EgoLabel's, and test both on
-60 cases with the dataset's sentences (Table~\ref{tab:rc}; setup in Section~\ref{sec:rcsetup}).
+table-top tasks in a simulator, each with a task instruction and a sequence of steps, each with a one-sentence description, which we call its caption. We
+train the same small policy twice, once with the dataset's captions and once with EgoLabel's, and test both on
+60 cases with the dataset's captions (Table~\ref{tab:rc}; setup in Section~\ref{sec:rcsetup}).
 
 \begin{table}[H]
 \centering\scriptsize
@@ -318,7 +318,7 @@ train the same small policy twice, once with the dataset's sentences and once wi
 \caption{RoboCerebra: share of subtasks completed (\%), by case type (Random disturbance, Observation mismatch,
 memory Exploration and Execution, Mix, Ideal) and their mean (Avg). The first block is quoted from the benchmark's
 paper and is for context only: it uses a much larger model, trained far longer. The comparison of this
-paper is between our two rows, both tested with the dataset's sentences (10 trials for theirs, 5 for ours).}
+paper is between our two rows, both tested with the dataset's captions (10 trials per case for theirs, 5 for ours).}
 \label{tab:rc}
 \begin{tabular}{lccccccc}
 \toprule
@@ -329,21 +329,21 @@ Policy & Avg & Ran. & Obs. & Exp. & Exe. & Mix & Ideal \\
 \quad fine-tuned & \RcRowTuned \\
 \quad + their planner & \RcRowPlanner \\
 \quad + full hierarchy & \RcRowHier \\
-\quad + dataset sentences & \RcRowGT \\
+\quad + dataset captions & \RcRowGT \\
 \midrule
 \multicolumn{8}{l}{\textit{Ours: VLA-Adapter 0.5B, 30k steps}} \\
-\quad dataset sentences & \RcRowData \\
-\quad EgoLabel sentences & \RcRowOurs \\
+\quad dataset captions & \RcRowData \\
+\quad EgoLabel captions & \RcRowOurs \\
 \bottomrule
 \end{tabular}
 \end{table}
 
-The policy trained on EgoLabel's sentences completes \RcOursAvg\% of subtasks against \RcDataAvg\% (\RcAvgLoss\%
+The policy trained on EgoLabel's captions completes \RcOursAvg\% of subtasks against \RcDataAvg\% (\RcAvgLoss\%
 less), and is lower on every case type. The gap is largest on \texttt{Ideal}:
 \RcOursSub\% against \RcDataSub\% (difference \RcDiff{} points, 95\% interval \RcDiffCI{}, over \RcCases{} cases).
 
 The captions are still usable to a degree that is worth noting. EgoLabel saw no simulator data in training, yet its policy completes \RcOursAvg\% of subtasks, against \RcDataAvg\% with the dataset's captions (one run each). Compared
-sentence by sentence, \RcOurs\% of EgoLabel's captions are judged equivalent to the dataset's, against \RcQwen\% for
+caption by caption, \RcOurs\% of EgoLabel's captions are judged equivalent to the dataset's, against \RcQwen\% for
 the much larger Qwen3.6-27B and \RcBase\% for the 4B model before training. We did not train a policy on
 uninformative captions, so we cannot say how much of either policy's success comes from the captions at all.
 
@@ -351,7 +351,7 @@ Several points limit what these two rows say.
 \begin{itemize}
 \item Our policies are far smaller than the authors': theirs is OpenVLA
 with a 7B language model, trained for 200k steps of batch 64 on 8 A100 cards, about \RcSampleRatio{} times as many
-samples as ours. They report \RcTheirGT\% with the dataset's step sentences, and our rows compare sentences rather
+samples as ours. They report \RcTheirGT\% with the dataset's step captions, and our rows compare captions rather
 than aim at their score.
 \item There is one run per policy, and both do worst on \texttt{Ideal}, where the authors' does best, which we cannot
 explain, so single types should be read with care.
@@ -479,17 +479,17 @@ excludes zero.
 \label{sec:rcsetup}
 
 RoboCerebra \citep{robocerebra} has long table-top tasks in a simulator. Each task has a high-level instruction and
-a sequence of steps with one sentence each. A language model (GPT-o3-mini) wrote the tasks and steps; people then
-demonstrated them and marked where each step starts and ends. At test, a policy gets one step sentence at a time,
+a sequence of steps, each with a one-sentence description, which we call its caption. A language model (GPT-o3-mini) wrote the tasks and steps; people then
+demonstrated them and marked where each step starts and ends. At test, a policy gets one step caption at a time,
 for at most 150 control steps; the simulator checks whether the step's goal is met and then resets the scene to the
 demonstration before the next step. The 60 test cases come in six types: \texttt{Ideal} (nothing changes), objects
 moved during a step, a scene that differs from the plan, two kinds that need memory, and a mix.
 
-Our question is whether a robot can learn from EgoLabel's sentences instead of the dataset's.
-We take \RcDemos{} training demonstrations, which contain \RcSegments{} steps, and write each step's sentence in two
+Our question is whether a robot can learn from EgoLabel's captions instead of the dataset's.
+We take \RcDemos{} training demonstrations, which contain \RcSegments{} steps, and write each step's caption in two
 ways: the one that comes with the dataset, and the one EgoLabel writes after seeing 5 frames of the step and the task.
 We then train the same robot policy (VLA-Adapter Pro \citep{vlaadapter}, 30{,}000 steps) once on each. Images, actions
-and robot states are identical in the two training sets; only the sentence differs.
+and robot states are identical in the two training sets; only the caption differs.
 
 The setup matches EgoLabel's input and output; checks that the comparison is clean are in Appendix~\ref{app:robot}.
 
@@ -802,7 +802,7 @@ RoboCerebra fits EgoLabel well.
 \begin{itemize}
 \item Demonstrations come cut into steps and with a high-level task, which is exactly what EgoLabel takes: 5 frames
 of a step and the task.
-\item The policy consumes one sentence per step, so EgoLabel's sentences can replace the dataset's
+\item The policy consumes one caption per step, so EgoLabel's captions can replace the dataset's
 with nothing else changed.
 \item Steps last \RcSecMed{} s in the median (80\% between \RcSecLo{} and \RcSecHi{} s), inside
 the range of EgoLabel's training segments (\TrainSecMed{} s; \TrainSecLo--\TrainSecHi{} s).
@@ -817,17 +817,17 @@ cabinet, coffee table, \ldots'').
 
 We also checked that the comparison is clean.
 \begin{itemize}
-\item The task is one of EgoLabel's inputs, but the dataset's step sentence appears inside that task for
+\item The task is one of EgoLabel's inputs, but the dataset's step caption appears inside that task for
 \RcInTask{} of the \RcSegments{} steps, so there is nothing to copy.
 \item Reading back the training data of the second
-policy, \RcPolicyOurs{} of \RcSegments{} steps carry EgoLabel's sentence.
-\item The two sets of sentences are word for word
+policy, \RcPolicyOurs{} of \RcSegments{} steps carry EgoLabel's caption.
+\item The two sets of captions are word for word
 the same on only \RcSameAsData{} steps.
-\item One thing EgoLabel cannot write: \RcTagged{} of the dataset's sentences end
+\item One thing EgoLabel cannot write: \RcTagged{} of the dataset's captions end
 with a place name in square brackets, for example ``Open the microwave [heating region]''.
 \end{itemize}
 
-Before training any policy, the judge compared the two sentences step
+Before training any policy, the judge compared the two captions step
 by step. EgoLabel's meant the same as the dataset's for \RcOurs\% of steps (Qwen3.6-27B: \RcQwen\%; Qwen3-VL-4B before
 training: \RcBase\%). We had set ourselves a minimum of \RcBar\% before spending time on a policy. EgoLabel did not reach
 it; we trained the policy anyway, to measure how much this costs on the robot.
