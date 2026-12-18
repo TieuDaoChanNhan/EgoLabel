@@ -21,7 +21,8 @@ paper's numbers are computed from.
 The trained adapters, teacher labels, data splits, test predictions and judge verdicts are in the Hugging Face
 collection <https://huggingface.co/collections/TieuDaoChanNhan/egolabel>. Training and test videos come from their
 owners (HD-EPIC, RoboInter-Data, Galaxea Open-World Dataset, WGO-Bench, FineART-100, RoboCerebra) and are not
-redistributed; the scripts download them, some after access approval.
+redistributed, except the 5 frames of each of the 1,600 validation segments (`egolabel-val`), shared under the
+sources' licenses; the scripts download the rest, some after access approval.
 
 ## Quick check: recompute the paper's numbers (CPU, no network)
 
